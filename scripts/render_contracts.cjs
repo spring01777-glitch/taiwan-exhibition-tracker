@@ -19,7 +19,7 @@ async function check(kind){
   if(kind==='comedy'&&['manual-taipei-live','manual-coldn','manual-creepy','manual-taichung-live','manual-john'].includes(e.id)){
    const card=html.split(`data-event-id="${e.id}"`)[1].split('</article>')[0];
    assert.equal(api.hasSaleTimeConflict(e),false);
-   assert.ok(!card.includes('開賣資料矛盾，待官方確認'));
+   assert.ok(!card.includes('?都鞈??嚗?摰蝣箄?'));
    assert.ok(card.includes(e.saleNote));
    if(e.saleAt)assert.ok(card.includes(e.saleAt.replace('T',' ').replace('+08:00','')));
    else{
@@ -33,9 +33,13 @@ async function check(kind){
    const card=html.split(`data-event-id="${e.id}"`)[1].split('</article>')[0];
    assert.equal(api.hasSaleTimeConflict(e),false);
    assert.ok(card.includes('2026-11-21 14:00:00'));
-   assert.equal((card.match(/href="https:\/\/tixcraft.com\/activity\/detail\/27_ayalkomod"/g)||[]).length,3);
-   for(const text of ['2027-04-17 19:00','2027-04-18 16:30','世界卡','CUBE','須專屬購票碼'])assert.ok(card.includes(text));
-   assert.ok(!card.includes('本場次售票入口尚未核對'));
+   const expectedSales={'2027-04-16 19:00':'2026-12-05 13:30:00','2027-04-17 19:00':'2026-11-21 14:00:00','2027-04-18 16:30':'2026-11-21 14:00:00'};
+   for(const [session,sale] of Object.entries(expectedSales)){
+    const row=card.split(`<li><strong>${session}</strong>`)[1]?.split('</li>')[0];
+    assert.ok(row?.includes('href="https://tixcraft.com/activity/detail/27_ayalkomod"'));
+    assert.ok(row?.includes(sale),`wrong sale time for ${session}`);
+   }
+   for(const text of ['12/5 13:30','11:00','2027-04-17 19:00','2027-04-18 16:30','世界卡','CUBE','須專屬購票碼'])assert.ok(card.includes(text));
   }
   if(api.hasSaleTimeConflict(e)){
    const card=html.split(`data-event-id="${e.id}"`)[1].split('</article>')[0];

@@ -208,6 +208,26 @@ def build(kind, fetch, root=ROOT, now=None, manual_only=False):
         e['tickets']=normalize_tickets(e)
     events=reconcile(events)
     for e in events:
+        # Reconciliation combines records for the same URL. Apply explicitly
+        # reviewed sale windows afterwards so one date cannot inherit another.
+        for ref in e['sourceRefs']:
+            review = reviewed.get(ref.get('sourceUid'))
+            if not review or review['title'] != e['title'] or not safe_url(review['url']):
+                continue
+            if not any(s.get('saleAt') for s in review.get('sessions', [])):
+                continue
+            scoped = {}
+            for s in review['sessions']:
+                if s.get('venue') == e['venue']:
+                    scoped.setdefault(s.get('saleAt'), []).append(dict(date=s['date'], time=s.get('time')))
+            if not scoped:
+                continue
+            e['tickets'] = [t for t in e['tickets'] if t['url'] != review['url']]
+            e['tickets'].extend(
+                dict(url=review['url'], checkedAt=review['checkedAt'], sessions=sessions,
+                     **({'saleAt': sale_at} if sale_at else {}))
+                for sale_at, sessions in scoped.items()
+            )
         e['tickets']=normalize_tickets(e)
         if kind=='concerts':e['genre']=concert_genre(e)
     coverage=read(root/'data'/'live-platform-coverage.json', {'sources':[]})
