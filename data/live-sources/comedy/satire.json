@@ -56,16 +56,16 @@
     "id": "satire",
     "name": "薩泰爾官方主辦目錄",
     "url": "https://strnetwork.kktix.cc/",
-    "checkedAt": "2026-11-26T17:00:53+08:00",
+    "checkedAt": "2026-12-03T17:06:33+08:00",
     "mode": "daily-crawl",
     "discovered": 74,
     "included": 0,
-    "excluded": 68,
-    "pending": 6,
+    "excluded": 70,
+    "pending": 4,
     "failed": 0,
     "reasons": {
-      "INSUFFICIENT_STANDUP_EVIDENCE": 6,
-      "PAST_EVENT": 61,
+      "INSUFFICIENT_STANDUP_EVIDENCE": 4,
+      "PAST_EVENT": 63,
       "MULTI_DAY_PARENT_LISTING": 7
     },
     "coverageComplete": false,
@@ -73,11 +73,11 @@
     "pagesVisited": 1,
     "expectedPages": null,
     "status": "ok",
-    "lastSuccess": "2026-11-26T17:00:53+08:00",
+    "lastSuccess": "2026-12-03T17:06:33+08:00",
     "lastSuccessfulIncluded": 0,
-    "message": "每日公開資料自動更新完成；納入 0 筆，待分類 6 筆；不代表完整目錄。",
+    "message": "每日公開資料自動更新完成；納入 0 筆，待分類 4 筆；不代表完整目錄。",
     "retainedEventCount": 1,
-    "reviewedAt": "2026-11-26"
+    "reviewedAt": "2026-12-03"
   },
   "records": []
 }

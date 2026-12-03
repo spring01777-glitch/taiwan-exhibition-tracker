@@ -27,7 +27,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺東縣的演唱會，演出地點為臺東縣立體育館。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": []
     },
     {
@@ -54,7 +54,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": []
     },
     {
@@ -81,7 +81,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": []
     },
     {
@@ -108,7 +108,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "changed",
       "summary": "新北市的演唱會，演出地點為新北市五股工商展覽中心。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": [
         {
           "at": "2026-11-17T06:45:25+08:00",
@@ -151,34 +151,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
-      "revisions": []
-    },
-    {
-      "id": "3a13ea36dede363bca59",
-      "source": "moc",
-      "sourceUid": "6a18a65226b3243414cccc48",
-      "title": "【翁倩玉 陽光般的60週年演唱會-時間之歌】",
-      "performers": "",
-      "region": "臺中市",
-      "venue": "台中中興大學惠蓀堂",
-      "address": "臺中市南區興大路145號",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "15:00"
-        }
-      ],
-      "price": "5600、4800、4200、3600、3000、2400、1800、1200",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": []
     },
     {
@@ -197,6 +170,199 @@
         }
       ],
       "price": "6800、5800、4800、3800、2800、1800、1000、800",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
+      "verifiedAt": "2026-12-03",
+      "revisions": []
+    },
+    {
+      "id": "5154ef7083bf4284c680",
+      "source": "moc",
+      "sourceUid": "6ad658f626b3245efc7536b8",
+      "title": "陽帆《堅持再堅持》演唱會",
+      "performers": "",
+      "region": "臺中市",
+      "venue": "台中中興大學惠蓀堂",
+      "address": "臺中市南區興大路145號",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "time": "19:00"
+        }
+      ],
+      "price": "4200、3600、3000、2400、1800、1200、800",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
+      "verifiedAt": "2026-12-03",
+      "revisions": []
+    },
+    {
+      "id": "02251beb7baba08b5f4e",
+      "source": "moc",
+      "sourceUid": "6ae25e8726b3245efc753740",
+      "title": "AKINO GENESIS 台北個人演唱會 “新時代開啟.”",
+      "performers": "",
+      "region": "臺北市",
+      "venue": "CLAPPER STUDIO 展演廳(三創生活)",
+      "address": "臺北市中正區正守里市民大道三段2號5樓",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "18:00"
+        }
+      ],
+      "price": "3200、2600",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為CLAPPER STUDIO 展演廳(三創生活)。",
+      "verifiedAt": "2026-12-03",
+      "revisions": []
+    },
+    {
+      "id": "3d8058d6b8e6cebae518",
+      "source": "moc",
+      "sourceUid": "6aece9f126b3245efc753797",
+      "title": "寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會",
+      "performers": "",
+      "region": "臺北市",
+      "venue": "台北國際會議中心大會堂",
+      "address": "臺北市信義區信義路五段一號",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "19:00"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:00"
+        }
+      ],
+      "price": "4200、3800、3400、3000、2600、2200、1800",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
+      "verifiedAt": "2026-12-03",
+      "revisions": []
+    },
+    {
+      "id": "5f948d728d9c2eb9fb23",
+      "source": "moc",
+      "sourceUid": "6b007557eb43b0845c061f7f",
+      "title": "《我們在一起了，說自家的故事⋯⋯》音樂會",
+      "performers": "臺北市政府客家事務委員會",
+      "region": "地區未公布",
+      "venue": "《我們在一起了，說自家的故事⋯⋯》音樂會",
+      "address": "士林區劍潭路1號",
+      "sessions": [
+        {
+          "date": "2026-12-20",
+          "time": "15:30"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "地區未公布的演唱會，演出地點為《我們在一起了，說自家的故事⋯⋯》音樂會。",
+      "verifiedAt": "2026-12-03",
+      "revisions": []
+    },
+    {
+      "id": "d58c53b4e169347074ae",
+      "source": "moc",
+      "sourceUid": "6b0e8c4a26b3245efc7538d3",
+      "title": "豪記40周年演唱會",
+      "performers": "",
+      "region": "高雄市",
+      "venue": "高雄流行音樂中心 海音館",
+      "address": "高雄市鹽埕區真愛路1號",
+      "sessions": [
+        {
+          "date": "2027-04-03",
+          "time": "16:00"
+        }
+      ],
+      "price": "6800、6000、5200、4800、3800、3500、2200",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "高雄市的演唱會，演出地點為高雄流行音樂中心 海音館。",
+      "verifiedAt": "2026-12-03",
+      "revisions": []
+    },
+    {
+      "id": "9fafc0df61440bcc251f",
+      "source": "moc",
+      "sourceUid": "6b11285e26b3245efc7538eb",
+      "title": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL韓啦限定互動真人秀",
+      "performers": "",
+      "region": "臺北市",
+      "venue": "WESTAR",
+      "address": "臺北市萬華區漢中街116號8樓",
+      "sessions": [
+        {
+          "date": "2027-01-17",
+          "time": "14:00"
+        }
+      ],
+      "price": "1999",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為WESTAR。",
+      "verifiedAt": "2026-12-03",
+      "revisions": []
+    },
+    {
+      "id": "3a13ea36dede363bca59",
+      "source": "moc",
+      "sourceUid": "6a18a65226b3243414cccc48",
+      "title": "【翁倩玉 陽光般的60週年演唱會-時間之歌】",
+      "performers": "",
+      "region": "臺中市",
+      "venue": "台中中興大學惠蓀堂",
+      "address": "臺中市南區興大路145號",
+      "sessions": [
+        {
+          "date": "2026-11-28",
+          "time": "15:00"
+        }
+      ],
+      "price": "5600、4800、4200、3600、3000、2400、1800、1200",
       "saleAt": null,
       "saleNote": "開賣時間來源未提供；請至官方確認。",
       "ticketStatus": "來源未提供即時售票狀態",
@@ -232,91 +398,6 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為CLAPPER STUDIO 展演廳(三創生活)。",
-      "verifiedAt": "2026-11-26",
-      "revisions": []
-    },
-    {
-      "id": "5154ef7083bf4284c680",
-      "source": "moc",
-      "sourceUid": "6ad658f626b3245efc7536b8",
-      "title": "陽帆《堅持再堅持》演唱會",
-      "performers": "",
-      "region": "臺中市",
-      "venue": "台中中興大學惠蓀堂",
-      "address": "臺中市南區興大路145號",
-      "sessions": [
-        {
-          "date": "2027-01-09",
-          "time": "19:00"
-        }
-      ],
-      "price": "4200、3600、3000、2400、1800、1200、800",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
-      "revisions": []
-    },
-    {
-      "id": "02251beb7baba08b5f4e",
-      "source": "moc",
-      "sourceUid": "6ae25e8726b3245efc753740",
-      "title": "AKINO GENESIS 台北個人演唱會 “新時代開啟.”",
-      "performers": "",
-      "region": "臺北市",
-      "venue": "CLAPPER STUDIO 展演廳(三創生活)",
-      "address": "臺北市中正區正守里市民大道三段2號5樓",
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "time": "18:00"
-        }
-      ],
-      "price": "3200、2600",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺北市的演唱會，演出地點為CLAPPER STUDIO 展演廳(三創生活)。",
-      "verifiedAt": "2026-11-26",
-      "revisions": []
-    },
-    {
-      "id": "3d8058d6b8e6cebae518",
-      "source": "moc",
-      "sourceUid": "6aece9f126b3245efc753797",
-      "title": "寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會",
-      "performers": "",
-      "region": "臺北市",
-      "venue": "台北國際會議中心大會堂",
-      "address": "臺北市信義區信義路五段一號",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "19:00"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "19:00"
-        }
-      ],
-      "price": "4200、3800、3400、3000、2600、2200、1800",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
       "verifiedAt": "2026-11-26",
       "revisions": []
     },
@@ -432,21 +513,21 @@
   "status": {
     "name": "文化部・演唱會",
     "url": "https://data.gov.tw/dataset/6013",
-    "checkedAt": "2026-11-26T17:01:25+08:00",
-    "lastSuccess": "2026-11-26T17:01:25+08:00",
+    "checkedAt": "2026-12-03T17:08:24+08:00",
+    "lastSuccess": "2026-12-03T17:08:24+08:00",
     "id": "moc",
     "status": "ok",
-    "message": "授權 JSON 解析完成；納入 11 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",
-    "discovered": 11,
-    "included": 9,
+    "message": "授權 JSON 解析完成；納入 12 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",
+    "discovered": 12,
+    "included": 10,
     "excluded": 2,
     "pending": 0,
     "failed": 0,
     "reasons": {
-      "CONCERT_EVIDENCE": 9,
+      "CONCERT_EVIDENCE": 10,
       "FAN_MEETING_OR_UPGRADE": 2
     },
-    "eventCount": 11,
+    "eventCount": 12,
     "coverageComplete": false,
     "scope": "文化部 category 17 單次授權 JSON；不代表全台完整目錄",
     "pagesVisited": 1,

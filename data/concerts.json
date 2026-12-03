@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timezone": "Asia/Taipei",
-  "updatedAt": "2026-11-26T17:01:25+08:00",
+  "updatedAt": "2026-12-03T17:08:24+08:00",
   "events": [
     {
       "id": "manual-forever",
@@ -23634,7 +23634,7 @@
       "source": "taipei-arena",
       "address": "臺北市松山區南京東路四段2號",
       "id": "490a1fdc7c6861a151f5",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -23720,7 +23720,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "29127a5f83ff718586f3",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -23761,7 +23761,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "2fabf8806ab62af0a1e5",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -23849,7 +23849,7 @@
       ],
       "source": "taipei-arena",
       "id": "110598bc656f0025a748",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -23886,7 +23886,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "5fd2e6ccb558ca50b445",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -24128,7 +24128,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "cdf081b71dd024aee0c7",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -24187,7 +24187,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "4e75617750e2efcdbca4",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -24325,7 +24325,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "dd12d1dedb0fc2038d57",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -24362,7 +24362,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "6d3d4fc6430a9500cf0c",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -24399,12 +24399,86 @@
       "revisions": [],
       "source": "tmc",
       "id": "bf9b05209cb7bf7a2e56",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "sourceRefs": [
         {
           "source": "tmc",
           "sourceUid": "https://www.tmc.taipei/tw/blog/show/AKMU2027",
           "id": "bf9b05209cb7bf7a2e56"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "sourceUid": "https://www.tmc.taipei/tw/blog/show/TIZZYBAC20",
+      "title": "Tizzy Bac《我想你會變成20這樣都是我害的》演唱會",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "臺北流行音樂中心 表演廳",
+      "address": "臺北市南港區市民大道八段99號",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "19:30"
+        }
+      ],
+      "price": "NT. 3800 / 3600 / 3200 / 2800 / 2200 / 1600 身障席票價｜ 特區NT. 1900 / 二樓 NT. 1600 全場為對號座席",
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [],
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為臺北流行音樂中心 表演廳。",
+      "sourceUrl": "https://www.tmc.taipei/tw/blog/show/TIZZYBAC20",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "tmc",
+      "id": "335c6af49d98706e22d4",
+      "verifiedAt": "2026-12-03",
+      "sourceRefs": [
+        {
+          "source": "tmc",
+          "sourceUid": "https://www.tmc.taipei/tw/blog/show/TIZZYBAC20",
+          "id": "335c6af49d98706e22d4"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "sourceUid": "https://www.tmc.taipei/tw/blog/show/WendyWander2026",
+      "title": "THE HOUSE OF 溫蒂漫步 Wendy Wander 2026-2027 ASIA TOUR IN TAIPEI",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "臺北流行音樂中心 表演廳",
+      "address": "臺北市南港區市民大道八段99號",
+      "sessions": [
+        {
+          "date": "2027-03-27",
+          "time": "19:30"
+        }
+      ],
+      "price": "票 價｜ NT$2,500 (站席) / $2,300 / $2,000 / $1,500 身障席票價｜ 特區 NT$1,250 / 二樓 NT$1,000",
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [],
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為臺北流行音樂中心 表演廳。",
+      "sourceUrl": "https://www.tmc.taipei/tw/blog/show/WendyWander2026",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "tmc",
+      "id": "8b57581e4e680f0ca4d4",
+      "verifiedAt": "2026-12-03",
+      "sourceRefs": [
+        {
+          "source": "tmc",
+          "sourceUid": "https://www.tmc.taipei/tw/blog/show/WendyWander2026",
+          "id": "8b57581e4e680f0ca4d4"
         }
       ],
       "genre": "流行／搖滾演唱會"
@@ -24433,7 +24507,7 @@
       "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
       "status": "scheduled",
       "summary": "臺東縣的演唱會，演出地點為臺東縣立體育館。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": [],
       "tickets": [
         {
@@ -24481,7 +24555,7 @@
       "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": [],
       "tickets": [
         {
@@ -24529,7 +24603,7 @@
       "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": [],
       "tickets": [
         {
@@ -24577,7 +24651,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "changed",
       "summary": "新北市的演唱會，演出地點為新北市五股工商展覽中心。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": [
         {
           "at": "2026-11-17T06:45:25+08:00",
@@ -24629,7 +24703,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -24637,6 +24711,274 @@
           "source": "moc",
           "sourceUid": "6a10c26926b3243414cccad3",
           "id": "a81f1b7dd139799deed2"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "id": "10f109474c5b4e1703f3",
+      "source": "moc",
+      "sourceUid": "6a6928c526b32427d06042dd",
+      "title": "2026林淑容【您的經典．我的歌】世界巡迴演唱會台中場",
+      "performers": "",
+      "region": "臺中市",
+      "venue": "台中中興大學惠蓀堂",
+      "address": "臺中市南區興大路145號",
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "time": "19:00"
+        }
+      ],
+      "price": "6800、5800、4800、3800、2800、1800、1000、800",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2",
+      "ticketVerifiedAt": "2026-10-06",
+      "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2",
+      "status": "scheduled",
+      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
+      "verifiedAt": "2026-12-03",
+      "revisions": [],
+      "tickets": [
+        {
+          "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2",
+          "checkedAt": "2026-10-06",
+          "sessions": [
+            {
+              "date": "2026-12-05",
+              "time": "19:00"
+            }
+          ],
+          "platform": "年代 ERA"
+        }
+      ],
+      "sourceRefs": [
+        {
+          "source": "moc",
+          "sourceUid": "6a6928c526b32427d06042dd",
+          "id": "10f109474c5b4e1703f3"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "id": "5154ef7083bf4284c680",
+      "source": "moc",
+      "sourceUid": "6ad658f626b3245efc7536b8",
+      "title": "陽帆《堅持再堅持》演唱會",
+      "performers": "",
+      "region": "臺中市",
+      "venue": "台中中興大學惠蓀堂",
+      "address": "臺中市南區興大路145號",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "time": "19:00"
+        }
+      ],
+      "price": "4200、3600、3000、2400、1800、1200、800",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
+      "verifiedAt": "2026-12-03",
+      "revisions": [],
+      "tickets": [],
+      "sourceRefs": [
+        {
+          "source": "moc",
+          "sourceUid": "6ad658f626b3245efc7536b8",
+          "id": "5154ef7083bf4284c680"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "id": "02251beb7baba08b5f4e",
+      "source": "moc",
+      "sourceUid": "6ae25e8726b3245efc753740",
+      "title": "AKINO GENESIS 台北個人演唱會 “新時代開啟.”",
+      "performers": "",
+      "region": "臺北市",
+      "venue": "CLAPPER STUDIO 展演廳(三創生活)",
+      "address": "臺北市中正區正守里市民大道三段2號5樓",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "18:00"
+        }
+      ],
+      "price": "3200、2600",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為CLAPPER STUDIO 展演廳(三創生活)。",
+      "verifiedAt": "2026-12-03",
+      "revisions": [],
+      "tickets": [],
+      "sourceRefs": [
+        {
+          "source": "moc",
+          "sourceUid": "6ae25e8726b3245efc753740",
+          "id": "02251beb7baba08b5f4e"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "id": "3d8058d6b8e6cebae518",
+      "source": "moc",
+      "sourceUid": "6aece9f126b3245efc753797",
+      "title": "寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會",
+      "performers": "",
+      "region": "臺北市",
+      "venue": "台北國際會議中心大會堂",
+      "address": "臺北市信義區信義路五段一號",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "time": "19:00"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:00"
+        }
+      ],
+      "price": "4200、3800、3400、3000、2600、2200、1800",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
+      "verifiedAt": "2026-12-03",
+      "revisions": [],
+      "tickets": [],
+      "sourceRefs": [
+        {
+          "source": "moc",
+          "sourceUid": "6aece9f126b3245efc753797",
+          "id": "3d8058d6b8e6cebae518"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "id": "5f948d728d9c2eb9fb23",
+      "source": "moc",
+      "sourceUid": "6b007557eb43b0845c061f7f",
+      "title": "《我們在一起了，說自家的故事⋯⋯》音樂會",
+      "performers": "臺北市政府客家事務委員會",
+      "region": "地區未公布",
+      "venue": "《我們在一起了，說自家的故事⋯⋯》音樂會",
+      "address": "士林區劍潭路1號",
+      "sessions": [
+        {
+          "date": "2026-12-20",
+          "time": "15:30"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "地區未公布的演唱會，演出地點為《我們在一起了，說自家的故事⋯⋯》音樂會。",
+      "verifiedAt": "2026-12-03",
+      "revisions": [],
+      "tickets": [],
+      "sourceRefs": [
+        {
+          "source": "moc",
+          "sourceUid": "6b007557eb43b0845c061f7f",
+          "id": "5f948d728d9c2eb9fb23"
+        }
+      ],
+      "genre": "其他音樂會"
+    },
+    {
+      "id": "d58c53b4e169347074ae",
+      "source": "moc",
+      "sourceUid": "6b0e8c4a26b3245efc7538d3",
+      "title": "豪記40周年演唱會",
+      "performers": "",
+      "region": "高雄市",
+      "venue": "高雄流行音樂中心 海音館",
+      "address": "高雄市鹽埕區真愛路1號",
+      "sessions": [
+        {
+          "date": "2027-04-03",
+          "time": "16:00"
+        }
+      ],
+      "price": "6800、6000、5200、4800、3800、3500、2200",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "高雄市的演唱會，演出地點為高雄流行音樂中心 海音館。",
+      "verifiedAt": "2026-12-03",
+      "revisions": [],
+      "tickets": [],
+      "sourceRefs": [
+        {
+          "source": "moc",
+          "sourceUid": "6b0e8c4a26b3245efc7538d3",
+          "id": "d58c53b4e169347074ae"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "id": "9fafc0df61440bcc251f",
+      "source": "moc",
+      "sourceUid": "6b11285e26b3245efc7538eb",
+      "title": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL韓啦限定互動真人秀",
+      "performers": "",
+      "region": "臺北市",
+      "venue": "WESTAR",
+      "address": "臺北市萬華區漢中街116號8樓",
+      "sessions": [
+        {
+          "date": "2027-01-17",
+          "time": "14:00"
+        }
+      ],
+      "price": "1999",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為WESTAR。",
+      "verifiedAt": "2026-12-03",
+      "revisions": [],
+      "tickets": [],
+      "sourceRefs": [
+        {
+          "source": "moc",
+          "sourceUid": "6b11285e26b3245efc7538eb",
+          "id": "9fafc0df61440bcc251f"
         }
       ],
       "genre": "流行／搖滾演唱會"
@@ -24690,54 +25032,6 @@
       "genre": "流行／搖滾演唱會"
     },
     {
-      "id": "10f109474c5b4e1703f3",
-      "source": "moc",
-      "sourceUid": "6a6928c526b32427d06042dd",
-      "title": "2026林淑容【您的經典．我的歌】世界巡迴演唱會台中場",
-      "performers": "",
-      "region": "臺中市",
-      "venue": "台中中興大學惠蓀堂",
-      "address": "臺中市南區興大路145號",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "19:00"
-        }
-      ],
-      "price": "6800、5800、4800、3800、2800、1800、1000、800",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2",
-      "ticketVerifiedAt": "2026-10-06",
-      "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2",
-      "status": "scheduled",
-      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
-      "revisions": [],
-      "tickets": [
-        {
-          "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2",
-          "checkedAt": "2026-10-06",
-          "sessions": [
-            {
-              "date": "2026-12-05",
-              "time": "19:00"
-            }
-          ],
-          "platform": "年代 ERA"
-        }
-      ],
-      "sourceRefs": [
-        {
-          "source": "moc",
-          "sourceUid": "6a6928c526b32427d06042dd",
-          "id": "10f109474c5b4e1703f3"
-        }
-      ],
-      "genre": "流行／搖滾演唱會"
-    },
-    {
       "id": "6b888a009ea04178eec6",
       "source": "moc",
       "sourceUid": "6aac3bc626b324165c32e4ec",
@@ -24781,118 +25075,6 @@
           "source": "moc",
           "sourceUid": "6aac3bc626b324165c32e4ec",
           "id": "6b888a009ea04178eec6"
-        }
-      ],
-      "genre": "流行／搖滾演唱會"
-    },
-    {
-      "id": "5154ef7083bf4284c680",
-      "source": "moc",
-      "sourceUid": "6ad658f626b3245efc7536b8",
-      "title": "陽帆《堅持再堅持》演唱會",
-      "performers": "",
-      "region": "臺中市",
-      "venue": "台中中興大學惠蓀堂",
-      "address": "臺中市南區興大路145號",
-      "sessions": [
-        {
-          "date": "2027-01-09",
-          "time": "19:00"
-        }
-      ],
-      "price": "4200、3600、3000、2400、1800、1200、800",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-11-26",
-      "revisions": [],
-      "tickets": [],
-      "sourceRefs": [
-        {
-          "source": "moc",
-          "sourceUid": "6ad658f626b3245efc7536b8",
-          "id": "5154ef7083bf4284c680"
-        }
-      ],
-      "genre": "流行／搖滾演唱會"
-    },
-    {
-      "id": "02251beb7baba08b5f4e",
-      "source": "moc",
-      "sourceUid": "6ae25e8726b3245efc753740",
-      "title": "AKINO GENESIS 台北個人演唱會 “新時代開啟.”",
-      "performers": "",
-      "region": "臺北市",
-      "venue": "CLAPPER STUDIO 展演廳(三創生活)",
-      "address": "臺北市中正區正守里市民大道三段2號5樓",
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "time": "18:00"
-        }
-      ],
-      "price": "3200、2600",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺北市的演唱會，演出地點為CLAPPER STUDIO 展演廳(三創生活)。",
-      "verifiedAt": "2026-11-26",
-      "revisions": [],
-      "tickets": [],
-      "sourceRefs": [
-        {
-          "source": "moc",
-          "sourceUid": "6ae25e8726b3245efc753740",
-          "id": "02251beb7baba08b5f4e"
-        }
-      ],
-      "genre": "流行／搖滾演唱會"
-    },
-    {
-      "id": "3d8058d6b8e6cebae518",
-      "source": "moc",
-      "sourceUid": "6aece9f126b3245efc753797",
-      "title": "寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會",
-      "performers": "",
-      "region": "臺北市",
-      "venue": "台北國際會議中心大會堂",
-      "address": "臺北市信義區信義路五段一號",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "19:00"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "19:00"
-        }
-      ],
-      "price": "4200、3800、3400、3000、2600、2200、1800",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-11-26",
-      "revisions": [],
-      "tickets": [],
-      "sourceRefs": [
-        {
-          "source": "moc",
-          "sourceUid": "6aece9f126b3245efc753797",
-          "id": "3d8058d6b8e6cebae518"
         }
       ],
       "genre": "流行／搖滾演唱會"
@@ -25082,21 +25264,21 @@
     {
       "name": "文化部・演唱會",
       "url": "https://data.gov.tw/dataset/6013",
-      "checkedAt": "2026-11-26T17:01:25+08:00",
-      "lastSuccess": "2026-11-26T17:01:25+08:00",
+      "checkedAt": "2026-12-03T17:08:24+08:00",
+      "lastSuccess": "2026-12-03T17:08:24+08:00",
       "id": "moc",
       "status": "ok",
-      "message": "授權 JSON 解析完成；納入 11 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",
-      "discovered": 11,
-      "included": 9,
+      "message": "授權 JSON 解析完成；納入 12 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",
+      "discovered": 12,
+      "included": 10,
       "excluded": 2,
       "pending": 0,
       "failed": 0,
       "reasons": {
-        "CONCERT_EVIDENCE": 9,
+        "CONCERT_EVIDENCE": 10,
         "FAN_MEETING_OR_UPGRADE": 2
       },
-      "eventCount": 11,
+      "eventCount": 12,
       "coverageComplete": false,
       "scope": "文化部 category 17 單次授權 JSON；不代表全台完整目錄",
       "pagesVisited": 1,
@@ -25436,7 +25618,7 @@
       "id": "opentix",
       "name": "OPENTIX",
       "url": "https://www.opentix.life/",
-      "checkedAt": "2026-11-26T17:00:53+08:00",
+      "checkedAt": "2026-12-03T17:06:33+08:00",
       "mode": "daily-crawl",
       "discovered": 0,
       "included": 0,
@@ -25454,14 +25636,14 @@
       "lastSuccessfulIncluded": 229,
       "message": "每日自動更新失敗；保留最後成功資料。",
       "retainedEventCount": 385,
-      "pendingPages": 23,
-      "listedPages": 833,
+      "pendingPages": 33,
+      "listedPages": 760,
       "reason": "response too large",
-      "dailyBudgetUsed": 1,
+      "dailyBudgetUsed": 46,
       "dailyLimit": 100,
       "dailyRefreshAttempts": 0,
-      "sitemapReadAt": "2026-11-26",
-      "budgetDate": "2026-11-26",
+      "sitemapReadAt": "2026-12-03",
+      "budgetDate": "2026-12-03",
       "dailyReserved": 0,
       "reasonCode": "CRAWL_FAILED",
       "verifiedScopes": [
@@ -25508,7 +25690,7 @@
       "id": "taipei-arena",
       "name": "臺北小巨蛋官方活動資料",
       "url": "https://www.arena.taipei/",
-      "checkedAt": "2026-11-26T17:00:53+08:00",
+      "checkedAt": "2026-12-03T17:06:33+08:00",
       "mode": "daily-crawl",
       "discovered": 7,
       "included": 6,
@@ -25516,16 +25698,16 @@
       "pending": 1,
       "failed": 0,
       "reasons": {
-        "INSUFFICIENT_CONCERT_EVIDENCE": 1,
-        "CONCERT_EVIDENCE": 6
+        "CONCERT_EVIDENCE": 6,
+        "INSUFFICIENT_CONCERT_EVIDENCE": 1
       },
       "coverageComplete": false,
       "scope": "臺北小巨蛋「已公開(售票/派票)活動」政府開放資料 JSON",
       "pagesVisited": 1,
       "expectedPages": null,
-      "reviewedAt": "2026-11-26",
+      "reviewedAt": "2026-12-03",
       "status": "ok",
-      "lastSuccess": "2026-11-26T17:00:53+08:00",
+      "lastSuccess": "2026-12-03T17:06:33+08:00",
       "lastSuccessfulIncluded": 6,
       "message": "每日公開資料自動更新完成；納入 6 筆，待分類 1 筆；不代表完整目錄。",
       "retainedEventCount": 14,
@@ -25578,30 +25760,30 @@
       "id": "tmc",
       "name": "臺北流行音樂中心官方活動資料",
       "url": "https://www.tmc.taipei/",
-      "checkedAt": "2026-11-26T17:00:53+08:00",
+      "checkedAt": "2026-12-03T17:06:33+08:00",
       "mode": "daily-crawl",
       "discovered": 12,
-      "included": 7,
-      "excluded": 3,
+      "included": 8,
+      "excluded": 2,
       "pending": 2,
       "failed": 0,
       "reasons": {
-        "OTHER_REVIEWED_FORMAT": 3,
+        "OTHER_REVIEWED_FORMAT": 2,
         "DATE_RANGE_WITHOUT_SESSIONS": 1,
-        "OFFICIAL_REVIEWED_FORMAT": 6,
         "CONCERT_EVIDENCE": 1,
-        "INSUFFICIENT_CONCERT_EVIDENCE": 1
+        "INSUFFICIENT_CONCERT_EVIDENCE": 1,
+        "OFFICIAL_REVIEWED_FORMAT": 7
       },
       "coverageComplete": false,
       "scope": "北流官網「最近活動」公開頁；長日期區間不推定場次",
-      "pagesVisited": 9,
+      "pagesVisited": 10,
       "expectedPages": null,
-      "reviewedAt": "2026-11-26",
+      "reviewedAt": "2026-12-03",
       "status": "ok",
-      "lastSuccess": "2026-11-26T17:00:53+08:00",
-      "lastSuccessfulIncluded": 7,
-      "message": "每日公開資料自動更新完成；納入 7 筆，待分類 2 筆；不代表完整目錄。",
-      "retainedEventCount": 13,
+      "lastSuccess": "2026-12-03T17:06:33+08:00",
+      "lastSuccessfulIncluded": 8,
+      "message": "每日公開資料自動更新完成；納入 8 筆，待分類 2 筆；不代表完整目錄。",
+      "retainedEventCount": 15,
       "verifiedScopes": [
         {
           "kind": "concerts",
