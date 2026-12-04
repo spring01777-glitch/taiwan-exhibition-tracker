@@ -235,17 +235,14 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-03",
-      "attempted": [
-        "https://www.songshanculturalpark.org/exhibition/activity/dd0bf795-0f9c-4ddc-979f-a397f8533556",
-        "https://www.songshanculturalpark.org/exhibition/activity/5347b3aa-5d53-4148-8834-0176847b6e24"
-      ],
+      "date": "2026-12-04",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-03",
-    "listedPages": 16,
+    "listReadAt": "2026-12-04",
+    "listedPages": 15,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -425,55 +422,201 @@
       "https://www.huashan1914.com/exhibition/%E7%AC%AC%E5%85%AB%E5%B1%86%20ESG%E6%8F%90%E6%A1%88%E5%AF%A6%E4%BD%9C%E8%A1%8C%E5%8B%95%20%E5%92%8C%E6%B3%B0%E5%85%AC%E7%9B%8A%E5%A4%A2%E6%83%B3%E5%AE%B6": {
         "id": "huashan-54933cdd764716cd",
         "readAt": "2026-11-26T17:00:30+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/Hello%20Kitty%E5%8F%B0%E7%81%A3%E6%84%9F%E6%80%A7%20%E5%BF%AB%E9%96%83%E5%BA%97": {
+        "id": "huashan-3e3a1cb120f34286",
+        "readAt": "2026-12-04T09:35:07+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E4%B8%89%E6%98%8E%E6%B2%BB%E7%94%9F%E6%B4%BB%E7%AF%80-%E5%B0%8F%E9%84%B0%E9%87%8C%E5%A4%A7%E7%85%A7%E9%A1%A7": {
+        "id": "huashan-b70abcb5b6d40d2e",
+        "readAt": "2026-12-04T09:35:07+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/Camp%20de%20Amigo%20%E6%88%B6%E5%A4%96%E9%9F%B3%E6%A8%82%E7%A5%AD": {
+        "id": "huashan-99f40eb33ba576ac",
+        "readAt": "2026-12-04T09:35:07+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E3%80%8C%E8%A3%82%E7%B8%AB%E4%B8%AD%E7%9A%84%E5%BE%AE%E5%85%89%E3%80%8D%E5%8F%B0%E7%81%A3%E8%87%AA%E6%AE%BA%E9%98%B2%E6%B2%BB20%E5%B9%B4%E7%89%B9%E5%B1%95": {
+        "id": "huashan-358b2f5b9364c168",
+        "readAt": "2026-12-04T09:35:07+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/YOU%20MEAT": {
+        "id": "huashan-a129f6697892390f",
+        "readAt": "2026-12-04T09:35:07+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E6%97%A5%E6%9C%AC%E6%9D%B1%E5%8C%97%E9%81%8A%E6%A8%82%E6%97%A5": {
+        "id": "huashan-64a7be1704448878",
+        "readAt": "2026-12-04T09:35:07+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5": {
+        "id": "huashan-97f10da11841c864",
+        "readAt": "2026-12-04T09:35:07+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "attempted": [
+        "https://www.huashan1914.com/exhibition/Hello%20Kitty%E5%8F%B0%E7%81%A3%E6%84%9F%E6%80%A7%20%E5%BF%AB%E9%96%83%E5%BA%97",
+        "https://www.huashan1914.com/exhibition/%E4%B8%89%E6%98%8E%E6%B2%BB%E7%94%9F%E6%B4%BB%E7%AF%80-%E5%B0%8F%E9%84%B0%E9%87%8C%E5%A4%A7%E7%85%A7%E9%A1%A7",
+        "https://www.huashan1914.com/exhibition/Camp%20de%20Amigo%20%E6%88%B6%E5%A4%96%E9%9F%B3%E6%A8%82%E7%A5%AD",
+        "https://www.huashan1914.com/exhibition/%E3%80%8C%E8%A3%82%E7%B8%AB%E4%B8%AD%E7%9A%84%E5%BE%AE%E5%85%89%E3%80%8D%E5%8F%B0%E7%81%A3%E8%87%AA%E6%AE%BA%E9%98%B2%E6%B2%BB20%E5%B9%B4%E7%89%B9%E5%B1%95",
+        "https://www.huashan1914.com/exhibition/YOU%20MEAT",
+        "https://www.huashan1914.com/exhibition/%E6%97%A5%E6%9C%AC%E6%9D%B1%E5%8C%97%E9%81%8A%E6%A8%82%E6%97%A5",
+        "https://www.huashan1914.com/exhibition/%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5",
         "https://www.huashan1914.com/exhibition/%E7%B4%99%E5%8D%9A%20in%20%E5%8F%B0%E5%8C%97%20vol.2"
       ],
       "reserved": 0
     },
     "pending": {
-      "https://www.huashan1914.com/exhibition/%E4%B8%89%E6%98%8E%E6%B2%BB%E7%94%9F%E6%B4%BB%E7%AF%80-%E5%B0%8F%E9%84%B0%E9%87%8C%E5%A4%A7%E7%85%A7%E9%A1%A7": {
-        "title": "三明治生活節-小鄰里大照顧",
-        "venue": "中2館",
-        "badge": ""
-      },
-      "https://www.huashan1914.com/exhibition/Camp%20de%20Amigo%20%E6%88%B6%E5%A4%96%E9%9F%B3%E6%A8%82%E7%A5%AD": {
-        "title": "Camp de Amigo 戶外音樂祭",
-        "venue": "忠孝三角 / 華山劇場",
-        "badge": ""
-      },
-      "https://www.huashan1914.com/exhibition/%E3%80%8C%E8%A3%82%E7%B8%AB%E4%B8%AD%E7%9A%84%E5%BE%AE%E5%85%89%E3%80%8D%E5%8F%B0%E7%81%A3%E8%87%AA%E6%AE%BA%E9%98%B2%E6%B2%BB20%E5%B9%B4%E7%89%B9%E5%B1%95": {
-        "title": "「裂縫中的微光」台灣自殺防治20年特展",
-        "venue": "中4A館 紅酒作業場",
-        "badge": ""
-      },
-      "https://www.huashan1914.com/exhibition/YOU%20MEAT": {
-        "title": "YOU MEAT",
-        "venue": "中4B館 米酒作業場",
-        "badge": ""
-      },
-      "https://www.huashan1914.com/exhibition/%E6%97%A5%E6%9C%AC%E6%9D%B1%E5%8C%97%E9%81%8A%E6%A8%82%E6%97%A5": {
-        "title": "日本東北遊樂日",
-        "venue": "東2A館 / 東2B館 / 東2C館 / 東2D館",
-        "badge": ""
-      },
-      "https://www.huashan1914.com/exhibition/%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5": {
-        "title": "華山文旅學《淡水河流域共創》",
-        "venue": "中3館 2樓拱廳",
-        "badge": ""
-      },
       "https://www.huashan1914.com/exhibition/%E7%B4%99%E5%8D%9A%20in%20%E5%8F%B0%E5%8C%97%20vol.2": {
         "title": "紙博 in 台北 vol.2",
         "venue": "西1館 第二乾餾場",
         "badge": ""
       }
     },
-    "completed": {},
-    "listReadAt": "2026-12-03",
-    "listedPages": 8,
+    "completed": {
+      "https://www.huashan1914.com/exhibition/Hello%20Kitty%E5%8F%B0%E7%81%A3%E6%84%9F%E6%80%A7%20%E5%BF%AB%E9%96%83%E5%BA%97": {
+        "id": "huashan-3e3a1cb120f34286",
+        "title": "Hello Kitty台灣感性 快閃店",
+        "start": "2026-11-09",
+        "end": "2026-12-12",
+        "region": "臺北市",
+        "venue": "華山1914 · 中5B館 鍋爐室",
+        "address": "臺北市中正區八德路一段1號",
+        "park": "huashan",
+        "price": "官網未提供結構化票價，請查官方",
+        "category": "展演",
+        "summary": "於中5B館 鍋爐室舉辦的展演活動，日期為2026-11-09至2026-12-12。開放時段與入場條件請查官方。",
+        "url": "https://www.huashan1914.com/exhibition/Hello%20Kitty%E5%8F%B0%E7%81%A3%E6%84%9F%E6%80%A7%20%E5%BF%AB%E9%96%83%E5%BA%97",
+        "source": "huashan",
+        "sourceVersion": "official-public-incremental",
+        "firstSeen": "2026-12-04T09:35:07+08:00",
+        "lastSeen": "2026-12-04T09:35:07+08:00",
+        "missingFromSource": false,
+        "revisions": []
+      },
+      "https://www.huashan1914.com/exhibition/%E4%B8%89%E6%98%8E%E6%B2%BB%E7%94%9F%E6%B4%BB%E7%AF%80-%E5%B0%8F%E9%84%B0%E9%87%8C%E5%A4%A7%E7%85%A7%E9%A1%A7": {
+        "id": "huashan-b70abcb5b6d40d2e",
+        "title": "三明治生活節-小鄰里大照顧",
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "region": "臺北市",
+        "venue": "華山1914 · 中2館",
+        "address": "臺北市中正區八德路一段1號",
+        "park": "huashan",
+        "price": "官網未提供結構化票價，請查官方",
+        "category": "展演",
+        "summary": "於中2館舉辦的展演活動，日期為2026-12-05至2026-12-06。開放時段與入場條件請查官方。",
+        "url": "https://www.huashan1914.com/exhibition/%E4%B8%89%E6%98%8E%E6%B2%BB%E7%94%9F%E6%B4%BB%E7%AF%80-%E5%B0%8F%E9%84%B0%E9%87%8C%E5%A4%A7%E7%85%A7%E9%A1%A7",
+        "source": "huashan",
+        "sourceVersion": "official-public-incremental",
+        "firstSeen": "2026-12-04T09:35:07+08:00",
+        "lastSeen": "2026-12-04T09:35:07+08:00",
+        "missingFromSource": false,
+        "revisions": []
+      },
+      "https://www.huashan1914.com/exhibition/Camp%20de%20Amigo%20%E6%88%B6%E5%A4%96%E9%9F%B3%E6%A8%82%E7%A5%AD": {
+        "id": "huashan-99f40eb33ba576ac",
+        "title": "Camp de Amigo 戶外音樂祭",
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "region": "臺北市",
+        "venue": "華山1914 · 忠孝三角 / 華山劇場",
+        "address": "臺北市中正區八德路一段1號",
+        "park": "huashan",
+        "price": "官網未提供結構化票價，請查官方",
+        "category": "展演",
+        "summary": "於忠孝三角 / 華山劇場舉辦的展演活動，日期為2026-12-05至2026-12-06。開放時段與入場條件請查官方。",
+        "url": "https://www.huashan1914.com/exhibition/Camp%20de%20Amigo%20%E6%88%B6%E5%A4%96%E9%9F%B3%E6%A8%82%E7%A5%AD",
+        "source": "huashan",
+        "sourceVersion": "official-public-incremental",
+        "firstSeen": "2026-12-04T09:35:07+08:00",
+        "lastSeen": "2026-12-04T09:35:07+08:00",
+        "missingFromSource": false,
+        "revisions": []
+      },
+      "https://www.huashan1914.com/exhibition/%E3%80%8C%E8%A3%82%E7%B8%AB%E4%B8%AD%E7%9A%84%E5%BE%AE%E5%85%89%E3%80%8D%E5%8F%B0%E7%81%A3%E8%87%AA%E6%AE%BA%E9%98%B2%E6%B2%BB20%E5%B9%B4%E7%89%B9%E5%B1%95": {
+        "id": "huashan-358b2f5b9364c168",
+        "title": "「裂縫中的微光」台灣自殺防治20年特展",
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "region": "臺北市",
+        "venue": "華山1914 · 中4A館 紅酒作業場",
+        "address": "臺北市中正區八德路一段1號",
+        "park": "huashan",
+        "price": "官網未提供結構化票價，請查官方",
+        "category": "展演",
+        "summary": "於中4A館 紅酒作業場舉辦的展演活動，日期為2026-12-05至2026-12-06。開放時段與入場條件請查官方。",
+        "url": "https://www.huashan1914.com/exhibition/%E3%80%8C%E8%A3%82%E7%B8%AB%E4%B8%AD%E7%9A%84%E5%BE%AE%E5%85%89%E3%80%8D%E5%8F%B0%E7%81%A3%E8%87%AA%E6%AE%BA%E9%98%B2%E6%B2%BB20%E5%B9%B4%E7%89%B9%E5%B1%95",
+        "source": "huashan",
+        "sourceVersion": "official-public-incremental",
+        "firstSeen": "2026-12-04T09:35:07+08:00",
+        "lastSeen": "2026-12-04T09:35:07+08:00",
+        "missingFromSource": false,
+        "revisions": []
+      },
+      "https://www.huashan1914.com/exhibition/YOU%20MEAT": {
+        "id": "huashan-a129f6697892390f",
+        "title": "YOU MEAT",
+        "start": "2026-11-15",
+        "end": "2026-12-06",
+        "region": "臺北市",
+        "venue": "華山1914 · 中4B館 米酒作業場",
+        "address": "臺北市中正區八德路一段1號",
+        "park": "huashan",
+        "price": "官網未提供結構化票價，請查官方",
+        "category": "展演",
+        "summary": "於中4B館 米酒作業場舉辦的展演活動，日期為2026-11-15至2026-12-06。開放時段與入場條件請查官方。",
+        "url": "https://www.huashan1914.com/exhibition/YOU%20MEAT",
+        "source": "huashan",
+        "sourceVersion": "official-public-incremental",
+        "firstSeen": "2026-12-04T09:35:07+08:00",
+        "lastSeen": "2026-12-04T09:35:07+08:00",
+        "missingFromSource": false,
+        "revisions": []
+      },
+      "https://www.huashan1914.com/exhibition/%E6%97%A5%E6%9C%AC%E6%9D%B1%E5%8C%97%E9%81%8A%E6%A8%82%E6%97%A5": {
+        "id": "huashan-64a7be1704448878",
+        "title": "日本東北遊樂日",
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "region": "臺北市",
+        "venue": "華山1914 · 東2A館 / 東2B館 / 東2C館 / 東2D館",
+        "address": "臺北市中正區八德路一段1號",
+        "park": "huashan",
+        "price": "官網未提供結構化票價，請查官方",
+        "category": "展演",
+        "summary": "於東2A館 / 東2B館 / 東2C館 / 東2D館舉辦的展演活動，日期為2026-12-05至2026-12-06。開放時段與入場條件請查官方。",
+        "url": "https://www.huashan1914.com/exhibition/%E6%97%A5%E6%9C%AC%E6%9D%B1%E5%8C%97%E9%81%8A%E6%A8%82%E6%97%A5",
+        "source": "huashan",
+        "sourceVersion": "official-public-incremental",
+        "firstSeen": "2026-12-04T09:35:07+08:00",
+        "lastSeen": "2026-12-04T09:35:07+08:00",
+        "missingFromSource": false,
+        "revisions": []
+      },
+      "https://www.huashan1914.com/exhibition/%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5": {
+        "id": "huashan-97f10da11841c864",
+        "title": "華山文旅學《淡水河流域共創》",
+        "start": "2026-12-12",
+        "end": "2026-12-12",
+        "region": "臺北市",
+        "venue": "華山1914 · 中3館 2樓拱廳",
+        "address": "臺北市中正區八德路一段1號",
+        "park": "huashan",
+        "price": "官網未提供結構化票價，請查官方",
+        "category": "展演",
+        "summary": "於中3館 2樓拱廳舉辦的展演活動，日期為2026-12-12至2026-12-12。開放時段與入場條件請查官方。",
+        "url": "https://www.huashan1914.com/exhibition/%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5",
+        "source": "huashan",
+        "sourceVersion": "official-public-incremental",
+        "firstSeen": "2026-12-04T09:35:07+08:00",
+        "lastSeen": "2026-12-04T09:35:07+08:00",
+        "missingFromSource": false,
+        "revisions": []
+      }
+    },
+    "listReadAt": "2026-12-04",
+    "listedPages": 9,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "pier2": {
@@ -584,7 +727,7 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "attempted": [],
       "reserved": 0
     },
