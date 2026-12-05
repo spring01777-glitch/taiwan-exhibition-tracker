@@ -37084,59 +37084,1024 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2117864584484851713": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "悠然弦樂團2027冬季音樂會【就是愛經典】",
+          "venue": "高雄市音樂館",
+          "address": "高雄市 鹽埕區河西路99號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-01-17",
+              "time": "15:00"
+            }
+          ],
+          "price": "NT$200",
+          "saleAt": "2026-12-05T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2118254361495748609": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "2026嘉義市國際管樂節-泰國拉維尼特邦卡奧管樂團",
+          "venue": "嘉義市政府文化局音樂廳",
+          "address": "嘉義市 東區忠孝路275號",
+          "region": "嘉義市",
+          "sessions": [
+            {
+              "date": "2026-12-23",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$200–500",
+          "saleAt": "2026-12-04T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2118260772912214017": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "2026嘉義市國際管樂節-美國德州三一大學交響管樂團",
+          "venue": "嘉義市政府文化局音樂廳",
+          "address": "嘉義市 東區忠孝路275號",
+          "region": "嘉義市",
+          "sessions": [
+            {
+              "date": "2026-12-20",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$200–500",
+          "saleAt": "2026-12-04T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2118270559072845825": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "2026嘉義市國際管樂節-日本早稻田大學爵士大樂隊",
+          "venue": "嘉義市政府文化局音樂廳",
+          "address": "嘉義市 東區忠孝路275號",
+          "region": "嘉義市",
+          "sessions": [
+            {
+              "date": "2026-12-20",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$200–500",
+          "saleAt": "2026-12-04T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2118541754777317377": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "2026嘉義市國際管樂節-日本八王子學園八王子高等學校吹奏樂部",
+          "venue": "嘉義市政府文化局音樂廳",
+          "address": "嘉義市 東區忠孝路275號",
+          "region": "嘉義市",
+          "sessions": [
+            {
+              "date": "2026-12-21",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$200–500",
+          "saleAt": "2026-12-04T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2122620797158326272": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 首席指揮】里柏瑞契、阿布杜萊默夫與TSO",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-19",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–1,200",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2123336407426465793": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "動見体Ｘ紀蔚然《走入那良夜》",
+          "venue": "水源劇場",
+          "address": "臺北市 中正區羅斯福路四段92號10樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-16",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-04-17",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-04-17",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-04-18",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$950–1,800",
+          "saleAt": "2026-12-06T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2123354658994851840": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 名家系列】艾爾茲、莫瑟與TSO",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-13",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300–1,200",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2123607825917612032": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 名家系列】金善昱與TSO",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-09-24",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–1,200",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2123615906470760449": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 首席指揮】里柏瑞契、佛絲特與TSO",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-06-04",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–1,200",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125154613187727361": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 大師系列】殷巴爾、比爾曼與TSO",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-14",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–2,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125427284867649536": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第四號",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-23",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–2,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125443920689467393": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第三",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-05-07",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–2,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125498826546151425": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 首席指揮】里柏瑞契與TSO之曼修靈安魂曲臺灣首演",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-05-28",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–2,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125504174219431937": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 首席指揮】里柏瑞契、魯伊斯與TSO",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-12-19",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–2,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125837326865162241": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "百年回聲 —向史蒂芬·福斯特致敬—",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$750",
+          "saleAt": "2026-12-05T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125850803377823745": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 室內沙龍】比爾曼、簡佩盈與TSO獨奏家",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-17",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125859554350960640": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 夏日音樂漫步】梁喬信、張凱閔與TSO獨奏家",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-12",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125870844685082625": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 夏日音樂漫步】梁喬信與TSO音樂家",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-13",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125875296908431361": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 夏日音樂漫步】莊東杰、艾維塔與TSO",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-21",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126133816421351425": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO大師系列】殷巴爾、曾宇謙與TSO",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-11-19",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–1,200",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126155559865253889": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO大師系列】殷巴爾與TSO─藍鬍子公爵的城堡",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-12-10",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–2,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126169492416450561": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【表演工作坊】《彈琴說愛》",
+          "venue": "基隆表演藝術中心演藝廳",
+          "address": "基隆市 中正區信一路181號",
+          "region": "基隆市",
+          "sessions": [
+            {
+              "date": "2027-01-23",
+              "time": "17:00"
+            }
+          ],
+          "price": "NT$600–2,500",
+          "saleAt": "2026-12-04T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126224108666851329": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 夏日音樂漫步】艾維塔與TSO音樂家",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-22",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126229906772557825": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第二號",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-11-28",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–2,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126241827139964929": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲與TSO獨奏家 I",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-26",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127603807209902081": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "Wow! SING! 2026 華新聖誕音樂會",
+          "venue": "新北市藝文中心演藝廳",
+          "address": "新北市 板橋區莊敬路62號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2026-12-24",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–1,000",
+          "saleAt": "2026-12-01T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127690670944055296": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "《星夜旅人》方舟藝術2026樂季音樂會",
+          "venue": "米倉劇場",
+          "address": "桃園市 桃園區新生路169號",
+          "region": "桃園市",
+          "sessions": [
+            {
+              "date": "2026-12-26",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300",
+          "saleAt": "2026-12-02T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127692992170143744": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲與TSO獨奏家II",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-27",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127698873024753665": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲貝多芬小提琴奏鳴曲全本獨奏會 I",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-09-01",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–1,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127961363429564417": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲貝多芬小提琴奏鳴曲全本獨奏會 II",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-09-02",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–1,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127964758872408065": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲貝多芬小提琴奏鳴曲全本獨奏會 III",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-09-03",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–1,000",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127967493285613568": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "【2027 TSO 特別企劃】維特哈絲與TSO",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-09-04",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–1,600",
+          "saleAt": "2026-12-04T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128315004944961536": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "蜂樂團 聖誕~聽見幸福的聲音",
+          "venue": "新竹縣政府文化局演藝廳",
+          "address": "新竹縣 竹北市縣政九路146號",
+          "region": "新竹縣",
+          "sessions": [
+            {
+              "date": "2026-12-20",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300",
+          "saleAt": "2026-12-04T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
-    "pendingPages": 35,
+    "pendingPages": 1,
     "listed": 770,
     "dailyBudget": {
       "date": "2026-12-05",
       "attempted": [
         "https://www.opentix.life/event/2117808553117966336",
-        "https://www.opentix.life/event/2102714000624623617"
+        "https://www.opentix.life/event/2102714000624623617",
+        "https://www.opentix.life/event/2117864584484851713",
+        "https://www.opentix.life/event/2118254361495748609",
+        "https://www.opentix.life/event/2118260772912214017",
+        "https://www.opentix.life/event/2118270559072845825",
+        "https://www.opentix.life/event/2118541754777317377",
+        "https://www.opentix.life/event/2122620797158326272",
+        "https://www.opentix.life/event/2123336407426465793",
+        "https://www.opentix.life/event/2123354658994851840",
+        "https://www.opentix.life/event/2123607825917612032",
+        "https://www.opentix.life/event/2123615906470760449",
+        "https://www.opentix.life/event/2125154613187727361",
+        "https://www.opentix.life/event/2125427284867649536",
+        "https://www.opentix.life/event/2125443920689467393",
+        "https://www.opentix.life/event/2125498826546151425",
+        "https://www.opentix.life/event/2125504174219431937",
+        "https://www.opentix.life/event/2125837326865162241",
+        "https://www.opentix.life/event/2125850803377823745",
+        "https://www.opentix.life/event/2125859554350960640",
+        "https://www.opentix.life/event/2125870844685082625",
+        "https://www.opentix.life/event/2125875296908431361",
+        "https://www.opentix.life/event/2126133816421351425",
+        "https://www.opentix.life/event/2126155559865253889",
+        "https://www.opentix.life/event/2126169492416450561",
+        "https://www.opentix.life/event/2126224108666851329",
+        "https://www.opentix.life/event/2126229906772557825",
+        "https://www.opentix.life/event/2126241827139964929",
+        "https://www.opentix.life/event/2127603807209902081",
+        "https://www.opentix.life/event/2127690670944055296",
+        "https://www.opentix.life/event/2127692992170143744",
+        "https://www.opentix.life/event/2127698873024753665",
+        "https://www.opentix.life/event/2127961363429564417",
+        "https://www.opentix.life/event/2127964758872408065",
+        "https://www.opentix.life/event/2127967493285613568",
+        "https://www.opentix.life/event/2128315004944961536"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 2,
+    "dailyBudgetUsed": 36,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [
-      "https://www.opentix.life/event/2117864584484851713",
-      "https://www.opentix.life/event/2118254361495748609",
-      "https://www.opentix.life/event/2118260772912214017",
-      "https://www.opentix.life/event/2118270559072845825",
-      "https://www.opentix.life/event/2118541754777317377",
-      "https://www.opentix.life/event/2122620797158326272",
-      "https://www.opentix.life/event/2123336407426465793",
-      "https://www.opentix.life/event/2123354658994851840",
-      "https://www.opentix.life/event/2123607825917612032",
-      "https://www.opentix.life/event/2123615906470760449",
-      "https://www.opentix.life/event/2125154613187727361",
-      "https://www.opentix.life/event/2125427284867649536",
-      "https://www.opentix.life/event/2125443920689467393",
-      "https://www.opentix.life/event/2125498826546151425",
-      "https://www.opentix.life/event/2125504174219431937",
-      "https://www.opentix.life/event/2125837326865162241",
-      "https://www.opentix.life/event/2125850803377823745",
-      "https://www.opentix.life/event/2125859554350960640",
-      "https://www.opentix.life/event/2125870844685082625",
-      "https://www.opentix.life/event/2125875296908431361",
-      "https://www.opentix.life/event/2126133816421351425",
-      "https://www.opentix.life/event/2126155559865253889",
-      "https://www.opentix.life/event/2126169492416450561",
-      "https://www.opentix.life/event/2126224108666851329",
-      "https://www.opentix.life/event/2126229906772557825",
-      "https://www.opentix.life/event/2126241827139964929",
-      "https://www.opentix.life/event/2127603807209902081",
-      "https://www.opentix.life/event/2127690670944055296",
-      "https://www.opentix.life/event/2127692992170143744",
-      "https://www.opentix.life/event/2127698873024753665",
-      "https://www.opentix.life/event/2127961363429564417",
-      "https://www.opentix.life/event/2127964758872408065",
-      "https://www.opentix.life/event/2127967493285613568",
-      "https://www.opentix.life/event/2128315004944961536",
       "https://www.opentix.life/event/2102714000624623617"
     ],
     "sitemapReadAt": "2026-12-05",
-    "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order"
+    "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
+    "deferredDetails": {}
   }
 }
