@@ -37056,56 +37056,87 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2117808553117966336": {
+        "readAt": "2026-12-05",
+        "facts": {
+          "title": "映承。續",
+          "venue": "臺中市中山堂",
+          "address": "臺中市 北區學士路98號",
+          "region": "臺中市",
+          "sessions": [
+            {
+              "date": "2027-01-28",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$200–300",
+          "saleAt": "2026-12-05T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
-    "pendingPages": 1,
-    "listed": 753,
+    "pendingPages": 35,
+    "listed": 770,
     "dailyBudget": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "attempted": [
-        "https://www.opentix.life/event/2122143497472122880",
-        "https://www.opentix.life/event/2122147248267710465",
-        "https://www.opentix.life/event/2122151903568650241",
-        "https://www.opentix.life/event/2122176205308985345",
-        "https://www.opentix.life/event/2122181410750668800",
-        "https://www.opentix.life/event/2122183038318268417",
-        "https://www.opentix.life/event/2122202788246515712",
-        "https://www.opentix.life/event/2122259408183001089",
-        "https://www.opentix.life/event/2122263619952898049",
-        "https://www.opentix.life/event/2122264830827491329",
-        "https://www.opentix.life/event/2122593635530641409",
-        "https://www.opentix.life/event/2122605880834723841",
-        "https://www.opentix.life/event/2122609284295954433",
-        "https://www.opentix.life/event/2122880813390893057",
-        "https://www.opentix.life/event/2123253505472794625",
-        "https://www.opentix.life/event/2123583825694883841",
-        "https://www.opentix.life/event/2124097829039013889",
-        "https://www.opentix.life/event/2124784896723058688",
-        "https://www.opentix.life/event/2125046322663149569",
-        "https://www.opentix.life/event/2125137176361050112",
-        "https://www.opentix.life/event/2125148215066382337",
-        "https://www.opentix.life/event/2125435012744892417",
-        "https://www.opentix.life/event/2125502578204278785",
-        "https://www.opentix.life/event/2125767392604741633",
-        "https://www.opentix.life/event/2125771824423436289",
-        "https://www.opentix.life/event/2125781856103006209",
-        "https://www.opentix.life/event/2125849788414623745",
-        "https://www.opentix.life/event/2125863999089233921",
-        "https://www.opentix.life/event/2126141164560220161",
-        "https://www.opentix.life/event/2126200085372665857",
-        "https://www.opentix.life/event/2127278691775963137",
-        "https://www.opentix.life/event/2127967757282078721",
+        "https://www.opentix.life/event/2117808553117966336",
         "https://www.opentix.life/event/2102714000624623617"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 33,
+    "dailyBudgetUsed": 2,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [
+      "https://www.opentix.life/event/2117864584484851713",
+      "https://www.opentix.life/event/2118254361495748609",
+      "https://www.opentix.life/event/2118260772912214017",
+      "https://www.opentix.life/event/2118270559072845825",
+      "https://www.opentix.life/event/2118541754777317377",
+      "https://www.opentix.life/event/2122620797158326272",
+      "https://www.opentix.life/event/2123336407426465793",
+      "https://www.opentix.life/event/2123354658994851840",
+      "https://www.opentix.life/event/2123607825917612032",
+      "https://www.opentix.life/event/2123615906470760449",
+      "https://www.opentix.life/event/2125154613187727361",
+      "https://www.opentix.life/event/2125427284867649536",
+      "https://www.opentix.life/event/2125443920689467393",
+      "https://www.opentix.life/event/2125498826546151425",
+      "https://www.opentix.life/event/2125504174219431937",
+      "https://www.opentix.life/event/2125837326865162241",
+      "https://www.opentix.life/event/2125850803377823745",
+      "https://www.opentix.life/event/2125859554350960640",
+      "https://www.opentix.life/event/2125870844685082625",
+      "https://www.opentix.life/event/2125875296908431361",
+      "https://www.opentix.life/event/2126133816421351425",
+      "https://www.opentix.life/event/2126155559865253889",
+      "https://www.opentix.life/event/2126169492416450561",
+      "https://www.opentix.life/event/2126224108666851329",
+      "https://www.opentix.life/event/2126229906772557825",
+      "https://www.opentix.life/event/2126241827139964929",
+      "https://www.opentix.life/event/2127603807209902081",
+      "https://www.opentix.life/event/2127690670944055296",
+      "https://www.opentix.life/event/2127692992170143744",
+      "https://www.opentix.life/event/2127698873024753665",
+      "https://www.opentix.life/event/2127961363429564417",
+      "https://www.opentix.life/event/2127964758872408065",
+      "https://www.opentix.life/event/2127967493285613568",
+      "https://www.opentix.life/event/2128315004944961536",
       "https://www.opentix.life/event/2102714000624623617"
     ],
-    "sitemapReadAt": "2026-12-04",
+    "sitemapReadAt": "2026-12-05",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order"
   }
 }
