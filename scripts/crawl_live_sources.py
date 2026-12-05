@@ -448,6 +448,7 @@ def refresh_opentix(entry, fetch, today, state, checkpoint=None):
         reserved = limit if budget is None and cache else 0
         budget = state['dailyBudget'] = dict(date=today, attempted=[], reserved=reserved)
     attempted = set(budget['attempted'])
+    deferred = state.setdefault('deferredDetails', {})
     reader = fetch(c['base'])
     pages = 0
 
@@ -484,6 +485,8 @@ def refresh_opentix(entry, fetch, today, state, checkpoint=None):
                 queued.append(new[i])
             if i < len(pending):
                 queued.append(pending[i])
+        for url in deferred.keys() - set(queued):
+            del deferred[url]
         state.update(pendingUrls=queued, listed=len(listed), sitemapReadAt=today,
                      discoveryOrder='new discoveries interleaved with FIFO backlog; no publication order')
         save()
@@ -509,10 +512,15 @@ def refresh_opentix(entry, fetch, today, state, checkpoint=None):
                 facts = None  # packages/closed pages without structured events
             cache[url] = dict(readAt=today, facts=facts)
             state['pendingUrls'].remove(url)
+            deferred.pop(url, None)
             save()
-        except Exception:
+        except SourceError as error:
+            if str(error) != 'response too large':
+                raise
+            # The byte limit is unchanged. Publish other successful reads while
+            # this URL remains queued and uses one attempt for the day.
+            deferred[url] = dict(attemptedAt=today, reason=str(error))
             save()
-            raise  # keep last published snapshot; successful cache work survives
     save()
     return pages
 
@@ -608,6 +616,7 @@ def persist(root, kind, entry, events, counter, pages, now, error=None, extra=No
               'mode': 'daily-crawl', **counter.stats, 'coverageComplete': False, 'scope': entry['crawler']['scope'],
               'pagesVisited': pages, 'expectedPages': None}
     status.pop('reasonCode', None)
+    status.pop('reason', None)
     if extra:
         status.update(extra)
     today = now[:10]
@@ -626,6 +635,9 @@ def persist(root, kind, entry, events, counter, pages, now, error=None, extra=No
             if sid == 'opentix':
                 status['message'] = (f'增量進度：當日活動頁額度 {status.get("dailyBudgetUsed", 0)}/100，'
                                      f'待讀 {status.get("pendingPages", 0)} 頁；沿用已讀資料，不代表即時完整目錄。')
+                deferred_count = status.get('deferredDetailCount', 0)
+                if deferred_count:
+                    status['message'] = f'部分更新：{deferred_count} 頁超過大小限制，留待重試。' + status['message']
             status['retainedEventCount'] = len(merged)
             write(path, {'schemaVersion': 1, 'sourceId': sid, 'kind': kind, 'events': merged, 'status': status,
                          'records': old.get('records', [])})
@@ -672,7 +684,8 @@ def run(root=ROOT, only=None, fetch=Fetcher, now=None):
                          ('pendingPages', 'dailyBudgetUsed', 'dailyLimit', 'dailyRefreshAttempts', 'sitemapReadAt')}
                 extra.update(listedPages=source_state.get('listed'),
                              budgetDate=source_state.get('dailyBudget', {}).get('date'),
-                             dailyReserved=source_state.get('dailyBudget', {}).get('reserved', 0))
+                             dailyReserved=source_state.get('dailyBudget', {}).get('reserved', 0),
+                             deferredDetailCount=len(source_state.get('deferredDetails', {})))
             try:
                 if shared_error:
                     raise shared_error

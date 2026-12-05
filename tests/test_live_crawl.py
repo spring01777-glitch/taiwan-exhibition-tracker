@@ -280,6 +280,38 @@ class OpentixScheduleTests(unittest.TestCase):
         self.assertEqual((len(state['pages']), state['pendingPages']), (104, 0))
         self.assertEqual(self.reads().count(bad), 2)
 
+    def test_oversized_detail_does_not_block_both_snapshots_or_spend_extra_budget(self):
+        entry = self.setup_feed(range(1, 105))
+        bad = self.url(10)
+        body = FakeFetcher.routes[bad]
+        FakeFetcher.routes[bad] = crawl.SourceError('response too large')
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources.write(root / 'data/live-source-registry.json', {'schemaVersion': 1, 'sources': [entry]})
+            self.assertTrue(crawl.run(root, fetch=FakeFetcher, now=NOW))
+            state_path = root / 'data/live-sources/crawl-state.json'
+            state = sources.read(state_path, {})['opentix']
+            self.assertEqual(state['dailyBudgetUsed'], 100)
+            self.assertEqual(len(state['pages']), 99)
+            self.assertIn(self.url(100), state['pages'])
+            self.assertIn(bad, state['pendingUrls'])
+            self.assertEqual(state['deferredDetails'][bad], {'attemptedAt': TODAY, 'reason': 'response too large'})
+            paths = [sources.snapshot_path(root, kind, 'opentix') for kind in ('concerts', 'comedy')]
+            for path in paths:
+                snapshot = sources.read(path, {})
+                self.assertEqual(snapshot['status']['deferredDetailCount'], 1)
+                self.assertIn('部分更新', snapshot['status']['message'])
+            self.assertTrue(sources.read(paths[0], {})['events'])
+            self.assertTrue(crawl.run(root, fetch=FakeFetcher, now=NOW))
+            self.assertEqual(len(self.reads()), 100)
+            self.assertEqual(self.reads().count(bad), 1)
+            FakeFetcher.routes[bad] = body
+            self.assertTrue(crawl.run(root, fetch=FakeFetcher, now='2026-10-11T09:00:00+08:00'))
+            state = sources.read(state_path, {})['opentix']
+            self.assertEqual(len(state['pages']), 104)
+            self.assertEqual(state['deferredDetails'], {})
+            self.assertEqual(self.reads().count(bad), 2)
+
     def test_new_discoveries_get_priority_without_starving_backlog(self):
         entry = self.setup_feed(range(1, 301))
         state = {}
