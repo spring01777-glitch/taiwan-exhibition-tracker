@@ -38048,60 +38048,117 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2127365738163011585": {
+        "readAt": "2026-12-06",
+        "facts": {
+          "title": "武俠新篇章《俠虎征途》",
+          "venue": "恆春文化中心劇場館表演廳",
+          "address": "屏東縣 恆春鎮東門路1巷18號1樓",
+          "region": "屏東縣",
+          "sessions": [
+            {
+              "date": "2027-01-23",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$200",
+          "saleAt": "2026-12-06T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127728757512794112": {
+        "readAt": "2026-12-06",
+        "facts": {
+          "title": "上西園掌中劇團《古城會》",
+          "venue": "恆春文化中心劇場館表演廳",
+          "address": "屏東縣 恆春鎮東門路1巷18號1樓",
+          "region": "屏東縣",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$200",
+          "saleAt": "2026-12-06T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127976958694891521": {
+        "readAt": "2026-12-06",
+        "facts": {
+          "title": "《西遊記—陷空山》恆春場",
+          "venue": "恆春文化中心劇場館表演廳",
+          "address": "屏東縣 恆春鎮東門路1巷18號1樓",
+          "region": "屏東縣",
+          "sessions": [
+            {
+              "date": "2027-01-16",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$200",
+          "saleAt": "2026-12-06T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 1,
-    "listed": 770,
+    "listed": 741,
     "dailyBudget": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "attempted": [
-        "https://www.opentix.life/event/2117808553117966336",
+        "https://www.opentix.life/event/2127365738163011585",
         "https://www.opentix.life/event/2102714000624623617",
-        "https://www.opentix.life/event/2117864584484851713",
-        "https://www.opentix.life/event/2118254361495748609",
-        "https://www.opentix.life/event/2118260772912214017",
-        "https://www.opentix.life/event/2118270559072845825",
-        "https://www.opentix.life/event/2118541754777317377",
-        "https://www.opentix.life/event/2122620797158326272",
-        "https://www.opentix.life/event/2123336407426465793",
-        "https://www.opentix.life/event/2123354658994851840",
-        "https://www.opentix.life/event/2123607825917612032",
-        "https://www.opentix.life/event/2123615906470760449",
-        "https://www.opentix.life/event/2125154613187727361",
-        "https://www.opentix.life/event/2125427284867649536",
-        "https://www.opentix.life/event/2125443920689467393",
-        "https://www.opentix.life/event/2125498826546151425",
-        "https://www.opentix.life/event/2125504174219431937",
-        "https://www.opentix.life/event/2125837326865162241",
-        "https://www.opentix.life/event/2125850803377823745",
-        "https://www.opentix.life/event/2125859554350960640",
-        "https://www.opentix.life/event/2125870844685082625",
-        "https://www.opentix.life/event/2125875296908431361",
-        "https://www.opentix.life/event/2126133816421351425",
-        "https://www.opentix.life/event/2126155559865253889",
-        "https://www.opentix.life/event/2126169492416450561",
-        "https://www.opentix.life/event/2126224108666851329",
-        "https://www.opentix.life/event/2126229906772557825",
-        "https://www.opentix.life/event/2126241827139964929",
-        "https://www.opentix.life/event/2127603807209902081",
-        "https://www.opentix.life/event/2127690670944055296",
-        "https://www.opentix.life/event/2127692992170143744",
-        "https://www.opentix.life/event/2127698873024753665",
-        "https://www.opentix.life/event/2127961363429564417",
-        "https://www.opentix.life/event/2127964758872408065",
-        "https://www.opentix.life/event/2127967493285613568",
-        "https://www.opentix.life/event/2128315004944961536"
+        "https://www.opentix.life/event/2127728757512794112",
+        "https://www.opentix.life/event/2127976958694891521"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 36,
+    "dailyBudgetUsed": 4,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [
       "https://www.opentix.life/event/2102714000624623617"
     ],
-    "sitemapReadAt": "2026-12-05",
+    "sitemapReadAt": "2026-12-06",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
-    "deferredDetails": {}
+    "deferredDetails": {
+      "https://www.opentix.life/event/2102714000624623617": {
+        "attemptedAt": "2026-12-06",
+        "reason": "response too large"
+      }
+    }
   }
 }

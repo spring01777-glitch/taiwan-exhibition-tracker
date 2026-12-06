@@ -235,14 +235,14 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-05",
-    "listedPages": 15,
+    "listReadAt": "2026-12-06",
+    "listedPages": 14,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -453,7 +453,7 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "attempted": [
         "https://www.huashan1914.com/exhibition/%E7%B4%99%E5%8D%9A%20in%20%E5%8F%B0%E5%8C%97%20vol.2"
       ],
@@ -467,7 +467,7 @@
       }
     },
     "completed": {},
-    "listReadAt": "2026-12-05",
+    "listReadAt": "2026-12-06",
     "listedPages": 9,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -579,7 +579,7 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "attempted": [],
       "reserved": 0
     },
