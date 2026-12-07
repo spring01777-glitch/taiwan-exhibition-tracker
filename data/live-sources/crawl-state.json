@@ -38132,31 +38132,317 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2090705365525647360": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "巴迪好拾光—巴迪2027年度公演I",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-01",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300–1,500",
+          "saleAt": "2026-11-01T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2118641415731224576": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "面白放送",
+          "venue": "光啟社（光啟社攝影棚）",
+          "address": "臺北市 大安區敦化南路一段233巷20號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2026-12-16",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500",
+          "saleAt": "2026-12-09T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125122693187174401": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "來自美國辛辛那提交響樂團的樂音–小提琴、大提琴、鋼琴三重奏",
+          "venue": "涴莎藝術展演中心-藝術館A",
+          "address": "臺南市 中西區永華一街59號",
+          "region": "臺南市",
+          "sessions": [
+            {
+              "date": "2027-01-29",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–1,500",
+          "saleAt": "2026-12-07T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125141129494147073": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "楓聆女聲2027年度音樂會《楓告訴我》",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-24",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$500–1,000",
+          "saleAt": "2026-12-07T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125787245388861440": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "《呂泉生～榮星一脈・薪火相續》",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-08",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600–1,200",
+          "saleAt": "2026-12-07T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126123074125385729": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "國立臺南大學戲劇創作與應用學系116級畢業製作展演組《單身租隊友》",
+          "venue": "國立臺南大學榮譽校區D203多功能實驗劇場",
+          "address": "臺南市 東區榮譽街67號",
+          "region": "臺南市",
+          "sessions": [
+            {
+              "date": "2027-03-19",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-26",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$450",
+          "saleAt": "2026-12-07T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126228395618832385": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "2027女高音王秋雯獨唱會 | 世紀末的餘韻 –跨世紀的義式詠嘆",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-20",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$600–1,000",
+          "saleAt": "2026-12-07T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128772393469005825": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "愛在脊時2026慈善音樂會",
+          "venue": "陽明交通大學陽明校區表演廳",
+          "address": "臺北市 北投區立農街二段155號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2026-12-20",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$500",
+          "saleAt": "2026-12-04T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129817192099614720": {
+        "readAt": "2026-12-07",
+        "facts": {
+          "title": "新竹SOGO喜劇節-大型兒童魔術劇《怪盜神偷》",
+          "venue": "遠東SOGO百貨新竹店演藝廳B廳",
+          "address": "新竹市 東區中央路239號",
+          "region": "新竹市",
+          "sessions": [
+            {
+              "date": "2027-01-16",
+              "time": "13:30"
+            }
+          ],
+          "price": "NT$1,000",
+          "saleAt": "2026-12-09T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "excluded",
+              "OTHER_PERFORMANCE_FORMAT"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 1,
-    "listed": 741,
+    "listed": 740,
     "dailyBudget": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "attempted": [
-        "https://www.opentix.life/event/2127365738163011585",
+        "https://www.opentix.life/event/2090705365525647360",
         "https://www.opentix.life/event/2102714000624623617",
-        "https://www.opentix.life/event/2127728757512794112",
-        "https://www.opentix.life/event/2127976958694891521"
+        "https://www.opentix.life/event/2118641415731224576",
+        "https://www.opentix.life/event/2125122693187174401",
+        "https://www.opentix.life/event/2125141129494147073",
+        "https://www.opentix.life/event/2125787245388861440",
+        "https://www.opentix.life/event/2126123074125385729",
+        "https://www.opentix.life/event/2126228395618832385",
+        "https://www.opentix.life/event/2128772393469005825",
+        "https://www.opentix.life/event/2129817192099614720"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 4,
+    "dailyBudgetUsed": 10,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [
       "https://www.opentix.life/event/2102714000624623617"
     ],
-    "sitemapReadAt": "2026-12-06",
+    "sitemapReadAt": "2026-12-07",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {
       "https://www.opentix.life/event/2102714000624623617": {
-        "attemptedAt": "2026-12-06",
+        "attemptedAt": "2026-12-07",
         "reason": "response too large"
       }
     }

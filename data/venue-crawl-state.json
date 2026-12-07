@@ -232,17 +232,28 @@
       "https://www.songshanculturalpark.org/exhibition/activity/5347b3aa-5d53-4148-8834-0176847b6e24": {
         "id": "songshan-2535057b86cb2fbf",
         "readAt": "2026-12-03T17:06:16+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a": {
+        "id": "songshan-cffde3f6aff7bfc5",
+        "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6": {
+        "id": "songshan-1510f7d9f427dc44",
+        "readAt": "2026-12-07T17:10:49+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-06",
-      "attempted": [],
+      "date": "2026-12-07",
+      "attempted": [
+        "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
+        "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-06",
-    "listedPages": 14,
+    "listReadAt": "2026-12-07",
+    "listedPages": 16,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -450,25 +461,53 @@
       "https://www.huashan1914.com/exhibition/%E6%B7%A1%E6%B0%B4%E6%B2%B3%E6%B5%81%E5%9F%9F%E5%85%B1%E5%89%B5": {
         "id": "huashan-97f10da11841c864",
         "readAt": "2026-12-04T09:35:07+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E4%BA%BA%E7%94%9F%E4%B8%80%E5%AE%9A%E8%A6%81%E5%81%9A%E7%9A%84%E4%B8%80%E4%BB%B6%E5%A5%BD%E4%BA%8B%20%20%20%E9%9D%92%E5%B9%B4%E5%85%AC%E7%9B%8A%E5%AF%A6%E8%B8%90%E8%A8%88%E7%95%AB%20%C3%97%20%E5%9C%8B%E9%9A%9B%E9%9D%92%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%B9%B4%E6%9C%83": {
+        "id": "huashan-b2a6dfe37ef1bc5c",
+        "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/Garmin%20Playground": {
+        "id": "huashan-232bd53ac67e5979",
+        "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/2026%20GAMFORCE": {
+        "id": "huashan-ab9d6c08e00e2bb7",
+        "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E5%AE%B6%E6%89%B6%E5%9F%BA%E9%87%91%E6%9C%83%E5%AE%B6%E5%BA%AD%E5%AF%84%E9%A4%8A%E5%AE%89%E7%BD%AE%E6%9C%8D%E5%8B%9945%E9%80%B1%E5%B9%B4%E7%89%B9%E5%B1%95": {
+        "id": "huashan-3434318ae2fd65f2",
+        "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E9%86%B2%E8%92%B8%E9%A4%BE%E6%89%80": {
+        "id": "huashan-328af86fe76b2b1b",
+        "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E6%9C%AA%E4%BE%86%E5%B8%82%20X%20%20%E9%85%B7%E6%AF%94%E4%BA%BACubebot": {
+        "id": "huashan-5536497ffc090237",
+        "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E6%9C%AA%E4%BE%86%E5%B8%82%20X%20MUCHAT": {
+        "id": "huashan-3633192651256490",
+        "readAt": "2026-12-07T17:10:49+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "attempted": [
-        "https://www.huashan1914.com/exhibition/%E7%B4%99%E5%8D%9A%20in%20%E5%8F%B0%E5%8C%97%20vol.2"
+        "https://www.huashan1914.com/exhibition/%E4%BA%BA%E7%94%9F%E4%B8%80%E5%AE%9A%E8%A6%81%E5%81%9A%E7%9A%84%E4%B8%80%E4%BB%B6%E5%A5%BD%E4%BA%8B%20%20%20%E9%9D%92%E5%B9%B4%E5%85%AC%E7%9B%8A%E5%AF%A6%E8%B8%90%E8%A8%88%E7%95%AB%20%C3%97%20%E5%9C%8B%E9%9A%9B%E9%9D%92%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%B9%B4%E6%9C%83",
+        "https://www.huashan1914.com/exhibition/Garmin%20Playground",
+        "https://www.huashan1914.com/exhibition/2026%20GAMFORCE",
+        "https://www.huashan1914.com/exhibition/%E5%AE%B6%E6%89%B6%E5%9F%BA%E9%87%91%E6%9C%83%E5%AE%B6%E5%BA%AD%E5%AF%84%E9%A4%8A%E5%AE%89%E7%BD%AE%E6%9C%8D%E5%8B%9945%E9%80%B1%E5%B9%B4%E7%89%B9%E5%B1%95",
+        "https://www.huashan1914.com/exhibition/%E9%86%B2%E8%92%B8%E9%A4%BE%E6%89%80",
+        "https://www.huashan1914.com/exhibition/%E6%9C%AA%E4%BE%86%E5%B8%82%20X%20%20%E9%85%B7%E6%AF%94%E4%BA%BACubebot",
+        "https://www.huashan1914.com/exhibition/%E6%9C%AA%E4%BE%86%E5%B8%82%20X%20MUCHAT"
       ],
       "reserved": 0
     },
-    "pending": {
-      "https://www.huashan1914.com/exhibition/%E7%B4%99%E5%8D%9A%20in%20%E5%8F%B0%E5%8C%97%20vol.2": {
-        "title": "紙博 in 台北 vol.2",
-        "venue": "西1館 第二乾餾場",
-        "badge": ""
-      }
-    },
+    "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-06",
-    "listedPages": 9,
+    "listReadAt": "2026-12-07",
+    "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "pier2": {
@@ -579,7 +618,7 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "attempted": [],
       "reserved": 0
     },

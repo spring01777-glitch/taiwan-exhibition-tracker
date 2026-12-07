@@ -232,7 +232,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "cdf081b71dd024aee0c7",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -290,7 +290,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "4e75617750e2efcdbca4",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -461,7 +461,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "a55cf05a75f6b9f6356c",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -605,7 +605,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "bf9b05209cb7bf7a2e56",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -641,7 +641,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "335c6af49d98706e22d4",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -677,7 +677,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "8b57581e4e680f0ca4d4",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -713,12 +713,52 @@
       "revisions": [],
       "source": "tmc",
       "id": "36061a17005812252629",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-07",
       "sourceRefs": [
         {
           "source": "tmc",
           "sourceUid": "https://www.tmc.taipei/tw/blog/show/tiger2027",
           "id": "36061a17005812252629"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://www.tmc.taipei/tw/blog/show/GLAY2027Taipei",
+      "title": "GLAY Taipei LIVE 2027 “EXOFIRE”",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "臺北流行音樂中心 表演廳",
+      "address": "臺北市南港區市民大道八段99號",
+      "sessions": [
+        {
+          "date": "2027-03-06",
+          "time": "19:00"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "18:00"
+        }
+      ],
+      "price": "NT$5800/NT$4800 / NT$4200/NT$3800 / NT$3000 / NT$2400(1樓身障席) / NT$2100(2樓身障席)",
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [],
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為臺北流行音樂中心 表演廳。",
+      "sourceUrl": "https://www.tmc.taipei/tw/blog/show/GLAY2027Taipei",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "tmc",
+      "id": "839eebac8e8e24099a6b",
+      "verifiedAt": "2026-12-07",
+      "sourceRefs": [
+        {
+          "source": "tmc",
+          "sourceUid": "https://www.tmc.taipei/tw/blog/show/GLAY2027Taipei",
+          "id": "839eebac8e8e24099a6b"
         }
       ]
     }
@@ -727,27 +767,27 @@
     "id": "tmc",
     "name": "臺北流行音樂中心官方活動資料",
     "url": "https://www.tmc.taipei/",
-    "checkedAt": "2026-12-06T16:22:10+08:00",
+    "checkedAt": "2026-12-07T17:11:24+08:00",
     "mode": "daily-crawl",
-    "discovered": 10,
-    "included": 7,
+    "discovered": 11,
+    "included": 8,
     "excluded": 3,
     "pending": 0,
     "failed": 0,
     "reasons": {
       "OTHER_REVIEWED_FORMAT": 3,
-      "OFFICIAL_REVIEWED_FORMAT": 7
+      "OFFICIAL_REVIEWED_FORMAT": 8
     },
     "coverageComplete": false,
     "scope": "北流官網「最近活動」公開頁；長日期區間不推定場次",
-    "pagesVisited": 8,
+    "pagesVisited": 9,
     "expectedPages": null,
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-07",
     "status": "ok",
-    "lastSuccess": "2026-12-06T16:22:10+08:00",
-    "lastSuccessfulIncluded": 7,
-    "message": "每日公開資料自動更新完成；納入 7 筆，待分類 0 筆；不代表完整目錄。",
-    "retainedEventCount": 16
+    "lastSuccess": "2026-12-07T17:11:24+08:00",
+    "lastSuccessfulIncluded": 8,
+    "message": "每日公開資料自動更新完成；納入 8 筆，待分類 0 筆；不代表完整目錄。",
+    "retainedEventCount": 17
   },
   "records": [
     {
