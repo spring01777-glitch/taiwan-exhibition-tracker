@@ -232,7 +232,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "cdf081b71dd024aee0c7",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -290,7 +290,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "4e75617750e2efcdbca4",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -461,7 +461,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "a55cf05a75f6b9f6356c",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -605,7 +605,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "bf9b05209cb7bf7a2e56",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -641,7 +641,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "335c6af49d98706e22d4",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -677,7 +677,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "8b57581e4e680f0ca4d4",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -713,7 +713,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "36061a17005812252629",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -753,7 +753,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "839eebac8e8e24099a6b",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -767,7 +767,7 @@
     "id": "tmc",
     "name": "臺北流行音樂中心官方活動資料",
     "url": "https://www.tmc.taipei/",
-    "checkedAt": "2026-12-08T19:27:29+08:00",
+    "checkedAt": "2026-12-09T20:08:13+08:00",
     "mode": "daily-crawl",
     "discovered": 11,
     "included": 8,
@@ -782,9 +782,9 @@
     "scope": "北流官網「最近活動」公開頁；長日期區間不推定場次",
     "pagesVisited": 9,
     "expectedPages": null,
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-09",
     "status": "ok",
-    "lastSuccess": "2026-12-08T19:27:29+08:00",
+    "lastSuccess": "2026-12-09T20:08:13+08:00",
     "lastSuccessfulIncluded": 8,
     "message": "每日公開資料自動更新完成；納入 8 筆，待分類 0 筆；不代表完整目錄。",
     "retainedEventCount": 17

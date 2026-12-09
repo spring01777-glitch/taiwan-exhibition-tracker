@@ -243,14 +243,14 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-08",
-    "listedPages": 16,
+    "listReadAt": "2026-12-09",
+    "listedPages": 15,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -486,16 +486,22 @@
       "https://www.huashan1914.com/exhibition/%E6%9C%AA%E4%BE%86%E5%B8%82%20X%20MUCHAT": {
         "id": "huashan-3633192651256490",
         "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/Uber%20East%20%E5%8D%81%E9%80%B1%E5%B9%B4": {
+        "id": "huashan-148085949aec78ee",
+        "readAt": "2026-12-09T20:07:55+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-08",
-      "attempted": [],
+      "date": "2026-12-09",
+      "attempted": [
+        "https://www.huashan1914.com/exhibition/Uber%20East%20%E5%8D%81%E9%80%B1%E5%B9%B4"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-08",
+    "listReadAt": "2026-12-09",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -607,7 +613,7 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "attempted": [],
       "reserved": 0
     },

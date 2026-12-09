@@ -41272,39 +41272,79 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2123370535141773313": {
+        "readAt": "2026-12-09",
+        "facts": {
+          "title": "謝列波夫鋼琴獨奏會─葛令卡如是說",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-31",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–2,500",
+          "saleAt": "2026-12-09T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127316666197835777": {
+        "readAt": "2026-12-09",
+        "facts": {
+          "title": "《璀璨新星》児玉隼人與高雄市管樂團",
+          "venue": "衛武營國家藝術文化中心音樂廳",
+          "address": "高雄市 鳳山區三多一路1號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-03-27",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$600–2,500",
+          "saleAt": "2026-12-14T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
     "listed": 753,
     "dailyBudget": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "attempted": [
-        "https://www.opentix.life/event/2112807762577281025",
-        "https://www.opentix.life/event/2102714000624623617",
-        "https://www.opentix.life/event/2122219396624228353",
-        "https://www.opentix.life/event/2122541482163834881",
-        "https://www.opentix.life/event/2125498422440333313",
-        "https://www.opentix.life/event/2127333339092385792",
-        "https://www.opentix.life/event/2127338730417913857",
-        "https://www.opentix.life/event/2127342850433638401",
-        "https://www.opentix.life/event/2127659912860512257",
-        "https://www.opentix.life/event/2127660131463446528",
-        "https://www.opentix.life/event/2127665142188720129",
-        "https://www.opentix.life/event/2127666003478867969",
-        "https://www.opentix.life/event/2127674348400787457",
-        "https://www.opentix.life/event/2127690908586717185",
-        "https://www.opentix.life/event/2127958393192820737",
-        "https://www.opentix.life/event/2127964149242904577",
-        "https://www.opentix.life/event/2127968337651146753",
-        "https://www.opentix.life/event/2128039137048248321"
+        "https://www.opentix.life/event/2123370535141773313",
+        "https://www.opentix.life/event/2127316666197835777"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 18,
+    "dailyBudgetUsed": 2,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-08",
+    "sitemapReadAt": "2026-12-09",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

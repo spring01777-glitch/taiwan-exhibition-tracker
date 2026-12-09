@@ -3683,5 +3683,25 @@
     "lastSeen": "2026-12-07T17:10:49+08:00",
     "missingFromSource": false,
     "revisions": []
+  },
+  {
+    "id": "huashan-148085949aec78ee",
+    "title": "Uber East 十週年",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "region": "臺北市",
+    "venue": "華山1914 · 金八廣場 / 華山劇場 / 忠孝三角 / 中三前廣場 / 樹前草地",
+    "address": "臺北市中正區八德路一段1號",
+    "park": "huashan",
+    "price": "官網未提供結構化票價，請查官方",
+    "category": "展演",
+    "summary": "於金八廣場 / 華山劇場 / 忠孝三角 / 中三前廣場 / 樹前草地舉辦的展演活動，日期為2026-12-12至2026-12-13。開放時段與入場條件請查官方。",
+    "url": "https://www.huashan1914.com/exhibition/Uber%20East%20%E5%8D%81%E9%80%B1%E5%B9%B4",
+    "source": "huashan",
+    "sourceVersion": "official-public-incremental",
+    "firstSeen": "2026-12-09T20:07:55+08:00",
+    "lastSeen": "2026-12-09T20:07:55+08:00",
+    "missingFromSource": false,
+    "revisions": []
   }
 ]

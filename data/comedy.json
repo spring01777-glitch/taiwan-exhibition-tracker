@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timezone": "Asia/Taipei",
-  "updatedAt": "2026-12-08T19:28:30+08:00",
+  "updatedAt": "2026-12-09T20:08:40+08:00",
   "events": [
     {
       "id": "manual-lan-1008",
@@ -3031,7 +3031,7 @@
       "address": "高雄市前金區六合二路 145 號 B1",
       "verificationMethod": "daily-crawl",
       "id": "325e8cc1167687631bce",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3180,7 +3180,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "52ca097d540e73a137c7",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3228,7 +3228,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "dd215d70f82db1b31827",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3276,7 +3276,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "7af6544edcc894966e1e",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3324,7 +3324,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2cd4108a1ee80db57a01",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3372,7 +3372,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "ab64aa6c6b39911aa78e",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3420,7 +3420,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "4d721bc93436a5a78c5f",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3468,7 +3468,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "0ad7f5aeaa2b7575df79",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3516,7 +3516,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "09542c0f90ff356c384e",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3756,7 +3756,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "80977479f62d57f3c973",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3804,7 +3804,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "64bf7ffc776b2962a67c",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3852,7 +3852,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "ea845922270c1b7bee95",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3900,7 +3900,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "1c38d5bb5b6fe4ad18a5",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3948,7 +3948,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2fc67a544c759fe7eca0",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3996,7 +3996,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "d8b84e6e306d6c327d35",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4044,7 +4044,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "fed4be01ae42955f0b03",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4092,7 +4092,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2e7142143a8b1dede408",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4140,7 +4140,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "9e4076ea2d9899d1af02",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4679,7 +4679,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "9dbb285c9c78a3f70ca6",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4727,7 +4727,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "36b9c8bc0d1dc988d106",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4823,7 +4823,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "983d3cb6af624fc97004",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -5515,8 +5515,8 @@
     {
       "name": "文化部・綜藝（僅明確單口／脫口秀）",
       "url": "https://data.gov.tw/dataset/6009",
-      "checkedAt": "2026-12-08T19:28:30+08:00",
-      "lastSuccess": "2026-12-08T19:28:30+08:00",
+      "checkedAt": "2026-12-09T20:08:40+08:00",
+      "lastSuccess": "2026-12-09T20:08:40+08:00",
       "id": "moc",
       "status": "ok",
       "message": "授權 JSON 解析完成；納入 0 個活動／場館，待分類 1 筆；不是全平台完整涵蓋。",
@@ -5638,29 +5638,29 @@
       "id": "comedyclub",
       "name": "卡米地官方主辦目錄",
       "url": "https://comedyclub.kktix.cc/",
-      "checkedAt": "2026-12-08T19:27:29+08:00",
+      "checkedAt": "2026-12-09T20:08:13+08:00",
       "mode": "daily-crawl",
       "discovered": 100,
-      "included": 24,
-      "excluded": 58,
+      "included": 21,
+      "excluded": 61,
       "pending": 18,
       "failed": 0,
       "reasons": {
-        "OTHER_PERFORMANCE_FORMAT": 8,
-        "MULTIFIELD_STANDUP_EVIDENCE": 24,
+        "OTHER_PERFORMANCE_FORMAT": 10,
+        "MULTIFIELD_STANDUP_EVIDENCE": 21,
         "INSUFFICIENT_STANDUP_EVIDENCE": 18,
-        "MULTI_DAY_PARENT_LISTING": 16,
-        "PAST_EVENT": 34
+        "MULTI_DAY_PARENT_LISTING": 15,
+        "PAST_EVENT": 36
       },
       "coverageComplete": false,
       "scope": "卡米地 KKTIX 主辦公開 events.json（最新100筆）；僅收明確單口／脫口秀，其餘待分類",
       "pagesVisited": 1,
       "expectedPages": null,
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-09",
       "status": "ok",
-      "lastSuccess": "2026-12-08T19:27:29+08:00",
-      "lastSuccessfulIncluded": 24,
-      "message": "每日公開資料自動更新完成；納入 24 筆，待分類 18 筆；不代表完整目錄。",
+      "lastSuccess": "2026-12-09T20:08:13+08:00",
+      "lastSuccessfulIncluded": 21,
+      "message": "每日公開資料自動更新完成；納入 21 筆，待分類 18 筆；不代表完整目錄。",
       "retainedEventCount": 74,
       "verifiedScopes": [
         {
@@ -5726,7 +5726,7 @@
       "id": "satire",
       "name": "薩泰爾官方主辦目錄",
       "url": "https://strnetwork.kktix.cc/",
-      "checkedAt": "2026-12-08T19:27:29+08:00",
+      "checkedAt": "2026-12-09T20:08:13+08:00",
       "mode": "daily-crawl",
       "discovered": 74,
       "included": 0,
@@ -5743,11 +5743,11 @@
       "pagesVisited": 1,
       "expectedPages": null,
       "status": "ok",
-      "lastSuccess": "2026-12-08T19:27:29+08:00",
+      "lastSuccess": "2026-12-09T20:08:13+08:00",
       "lastSuccessfulIncluded": 0,
       "message": "每日公開資料自動更新完成；納入 0 筆，待分類 4 筆；不代表完整目錄。",
       "retainedEventCount": 1,
-      "reviewedAt": "2026-12-08",
+      "reviewedAt": "2026-12-09",
       "verifiedScopes": [],
       "catalogTotal": null,
       "unreviewedCatalogItems": null,
@@ -5843,37 +5843,37 @@
       "id": "opentix",
       "name": "OPENTIX",
       "url": "https://www.opentix.life/",
-      "checkedAt": "2026-12-08T19:27:29+08:00",
+      "checkedAt": "2026-12-09T20:08:13+08:00",
       "mode": "daily-crawl",
-      "discovered": 707,
+      "discovered": 708,
       "included": 0,
-      "excluded": 104,
-      "pending": 603,
+      "excluded": 103,
+      "pending": 605,
       "failed": 0,
       "reasons": {
-        "INSUFFICIENT_STANDUP_EVIDENCE": 603,
-        "COURSE_OR_MUSICAL": 73,
+        "INSUFFICIENT_STANDUP_EVIDENCE": 605,
+        "COURSE_OR_MUSICAL": 72,
         "OTHER_PERFORMANCE_FORMAT": 25,
         "NO_STRUCTURED_EVENT": 5,
         "FAN_MEETING_OR_UPGRADE": 1
       },
       "coverageComplete": false,
       "scope": "OPENTIX 公開 sitemap 及活動頁 schema.org 場次；新增URL與未完成佇列優先；每日最多100次新活動頁嘗試，已讀URL不重抓；後續改期或取消不主動更新，不代表即時完整目錄",
-      "pagesVisited": 19,
+      "pagesVisited": 3,
       "expectedPages": null,
       "pendingPages": 0,
       "status": "ok",
-      "lastSuccess": "2026-12-08T19:27:29+08:00",
+      "lastSuccess": "2026-12-09T20:08:13+08:00",
       "lastSuccessfulIncluded": 0,
-      "message": "增量進度：當日活動頁額度 18/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
+      "message": "增量進度：當日活動頁額度 2/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
       "retainedEventCount": 0,
       "listedPages": 753,
-      "reviewedAt": "2026-12-08",
-      "dailyBudgetUsed": 18,
+      "reviewedAt": "2026-12-09",
+      "dailyBudgetUsed": 2,
       "dailyLimit": 100,
       "dailyRefreshAttempts": 0,
-      "sitemapReadAt": "2026-12-08",
-      "budgetDate": "2026-12-08",
+      "sitemapReadAt": "2026-12-09",
+      "budgetDate": "2026-12-09",
       "dailyReserved": 0,
       "deferredDetailCount": 0,
       "verifiedScopes": [],
