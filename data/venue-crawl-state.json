@@ -240,17 +240,28 @@
       "https://www.songshanculturalpark.org/exhibition/activity/60092425-ca17-4841-a059-23974460d8f6": {
         "id": "songshan-1510f7d9f427dc44",
         "readAt": "2026-12-07T17:10:49+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/4064e462-7c2d-4d5c-9762-1673752c9bda": {
+        "id": "songshan-364a476c5b8111c3",
+        "readAt": "2026-12-10T22:55:35+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603": {
+        "id": "songshan-5f7c2c47e479a50f",
+        "readAt": "2026-12-10T22:55:35+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-09",
-      "attempted": [],
+      "date": "2026-12-10",
+      "attempted": [
+        "https://www.songshanculturalpark.org/exhibition/activity/4064e462-7c2d-4d5c-9762-1673752c9bda",
+        "https://www.songshanculturalpark.org/exhibition/activity/ad6921e1-0fa6-4f2b-8b0f-e78a16bbc603"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-09",
-    "listedPages": 15,
+    "listReadAt": "2026-12-10",
+    "listedPages": 17,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -493,15 +504,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-09",
-      "attempted": [
-        "https://www.huashan1914.com/exhibition/Uber%20East%20%E5%8D%81%E9%80%B1%E5%B9%B4"
-      ],
+      "date": "2026-12-10",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-09",
+    "listReadAt": "2026-12-10",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -613,7 +622,7 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "attempted": [],
       "reserved": 0
     },

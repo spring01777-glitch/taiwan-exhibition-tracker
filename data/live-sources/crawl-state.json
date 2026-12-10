@@ -41328,23 +41328,269 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2115283923164205057": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "2027吳奇叡首場創作音樂會",
+          "venue": "誠品表演廳",
+          "address": "臺北市 信義區菸廠路88號B1",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-20",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$300",
+          "saleAt": "2026-12-10T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127613880251867137": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "台大交響樂團2027冬季公演《暗夜晨光》",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-21",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–1,000",
+          "saleAt": "2026-12-09T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127730866382942209": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "KSAF《當是貝多芬III：晴光之境》",
+          "venue": "大東文化藝術中心",
+          "address": "高雄市 鳳山區光遠路161號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-03-21",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300–1,500",
+          "saleAt": "2026-12-22T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127737790930202624": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "KSAF《山河．長歌》柯容軒&高雄市國樂團",
+          "venue": "衛武營國家藝術文化中心音樂廳",
+          "address": "高雄市 鳳山區三多一路1號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-03-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300–1,500",
+          "saleAt": "2026-12-22T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128009918010650625": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "KSAF 《馴龍高手2》電影草地音樂會",
+          "venue": "高美館草坡",
+          "address": "高雄市 鼓山區美術館路80號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-03-06",
+              "time": "19:00"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$499",
+          "saleAt": "2026-12-22T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128065636324192257": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "KSAF《麻雀變公主》電影草地音樂會",
+          "venue": "高美館草坡",
+          "address": "高雄市 鼓山區美術館路80號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-03-13",
+              "time": "19:00"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$499",
+          "saleAt": "2026-12-22T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128371150787457024": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "時之迴響-弦樂室內樂音樂會",
+          "venue": "誠品表演廳",
+          "address": "臺北市 信義區菸廠路88號B1",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300",
+          "saleAt": "2026-12-10T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130248328231653377": {
+        "readAt": "2026-12-10",
+        "facts": {
+          "title": "《有你的所在》人間條件音樂劇 讀劇音樂會",
+          "venue": "PLAY HUB 玩・劇 創意基地",
+          "address": "臺北市 大安區建國南路一段177號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-20",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$800",
+          "saleAt": "2026-12-14T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 753,
+    "listed": 750,
     "dailyBudget": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "attempted": [
-        "https://www.opentix.life/event/2123370535141773313",
-        "https://www.opentix.life/event/2127316666197835777"
+        "https://www.opentix.life/event/2115283923164205057",
+        "https://www.opentix.life/event/2127613880251867137",
+        "https://www.opentix.life/event/2127730866382942209",
+        "https://www.opentix.life/event/2127737790930202624",
+        "https://www.opentix.life/event/2128009918010650625",
+        "https://www.opentix.life/event/2128065636324192257",
+        "https://www.opentix.life/event/2128371150787457024",
+        "https://www.opentix.life/event/2130248328231653377"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 2,
+    "dailyBudgetUsed": 8,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-09",
+    "sitemapReadAt": "2026-12-10",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }
