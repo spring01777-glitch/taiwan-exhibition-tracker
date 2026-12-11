@@ -41748,26 +41748,50 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2128424154873999361": {
+        "readAt": "2026-12-12",
+        "facts": {
+          "title": "《巾幗樂章》—2027台北愛樂少年管樂團定期音樂會",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-21",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$400–1,000",
+          "saleAt": "2026-12-10T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 755,
+    "listed": 743,
     "dailyBudget": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "attempted": [
-        "https://www.opentix.life/event/2112472786987970561",
-        "https://www.opentix.life/event/2126202155173961729",
-        "https://www.opentix.life/event/2128405884502786049",
-        "https://www.opentix.life/event/2130283291750363137",
-        "https://www.opentix.life/event/2130591376126324736"
+        "https://www.opentix.life/event/2128424154873999361"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 5,
+    "dailyBudgetUsed": 1,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-11",
+    "sitemapReadAt": "2026-12-12",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

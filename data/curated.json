@@ -1632,6 +1632,26 @@
     "revisions": []
   },
   {
+    "id": "songshan-5dc49d19af7555f3",
+    "title": "《進擊的巨人 The Final Season》快閃店",
+    "start": "2026-12-30",
+    "end": "2027-03-01",
+    "region": "臺北市",
+    "venue": "松山文創園區 · 松山文創園區 南向製菸工廠東側",
+    "address": "臺北市信義區光復南路133號",
+    "park": "songshan",
+    "price": "官網未提供結構化票價，請查官方",
+    "category": "展演",
+    "summary": "於松山文創園區 南向製菸工廠東側舉辦的展演活動，日期為2026-12-30至2027-03-01。開放時段與入場條件請查官方。",
+    "url": "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e",
+    "source": "songshan",
+    "sourceVersion": "official-public-incremental",
+    "firstSeen": "2026-12-12T04:41:04+08:00",
+    "lastSeen": "2026-12-12T04:41:04+08:00",
+    "missingFromSource": false,
+    "revisions": []
+  },
+  {
     "id": "huashan-75ff3ed2f92b3a7e",
     "title": "2026 ITSPORT 體感科技挑戰賽",
     "start": "2026-11-20",

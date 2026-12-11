@@ -252,19 +252,23 @@
       "https://www.songshanculturalpark.org/exhibition/activity/acfe80fb-c56a-4af1-aee2-7f074c4c580b": {
         "id": "songshan-1fc26fba2b6f3faa",
         "readAt": "2026-12-11T13:24:48+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e": {
+        "id": "songshan-5dc49d19af7555f3",
+        "readAt": "2026-12-12T04:41:04+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "attempted": [
-        "https://www.songshanculturalpark.org/exhibition/activity/acfe80fb-c56a-4af1-aee2-7f074c4c580b"
+        "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e"
       ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-11",
-    "listedPages": 18,
+    "listReadAt": "2026-12-12",
+    "listedPages": 19,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -507,13 +511,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-11",
+    "listReadAt": "2026-12-12",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -641,18 +645,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-11",
-      "attempted": [
-        "https://pier2.khcc.gov.tw/exhibition/info/2051/",
-        "https://pier2.khcc.gov.tw/exhibition/info/2049/",
-        "https://pier2.khcc.gov.tw/exhibition/info/2045/",
-        "https://pier2.khcc.gov.tw/exhibition/info/2052/"
-      ],
+      "date": "2026-12-12",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-11",
+    "listReadAt": "2026-12-12",
     "listedPages": 15,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }
