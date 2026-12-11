@@ -1,11 +1,6 @@
 name: Update exhibitions and deploy Pages
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 1 * * *' # 09:00 Asia/Taipei; GitHub scheduling may be delayed
-  push:
-    branches: [main]
-    paths-ignore: ['data/**', 'docs/**', 'README.md']
 permissions:
   contents: read
 concurrency:
