@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 松山文創園區 | [展演資訊](https://www.songshanculturalpark.org/exhibition) 的活動連結及已收錄未結束詳情 | [robots](https://www.songshanculturalpark.org/robots.txt)允許公開頁面；[政策](https://www.songshanculturalpark.org/privacy)保留文案與圖像等權利，使用範圍為個人及非商業；本站沒有商業服務，不搬運文案、圖片或原列表排版 |
 | 華山1914 | [公開首頁](https://www.huashan1914.com/exhibition) 可見活動及已收錄的無 query 詳情 | [robots](https://www.huashan1914.com/robots.txt)禁止 query、API、搜尋與會員頁；不讀第二頁 query，因此不保證新活動完整。官方實際 href 可能含尾端空白，保留其正確百分比編碼，不自行猜網址 |
-| 駁二藝術特區 | [展演清單](https://pier2.org/exhibition/)正常瀏覽器渲染及官方詳情 | robots 回404表示沒有提供該檔案，不據此推定API授權。正常瀏覽公開頁面，不直接呼叫內部API；[隱私政策](https://pier2.org/privacy/)未列禁止此類正常公開閱讀，文案與圖像仍保留權利 |
+| 駁二藝術特區 | [展演清單](https://pier2.khcc.gov.tw/exhibition/)正常瀏覽器渲染及官方詳情 | robots 回404表示沒有提供該檔案，不據此推定API授權。正常瀏覽公開頁面，不直接呼叫內部API；[隱私政策](https://pier2.khcc.gov.tw/privacy/)未列禁止此類正常公開閱讀，文案與圖像仍保留權利 |
 
 只收錄名稱、明確起迄日期、地點、票價標示及官方連結，摘要以基本欄位自行產生。駁二票務標籤明示免票／售票時才記錄；松菸、華山沒有可靠結構化票價時明示未提供或前次人工核對，不把舊票價冒充每日確認。保留首次收錄、歷史活動、改期紀錄與原有「狀態待確認」提示。
 

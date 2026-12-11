@@ -19,7 +19,7 @@ UA='TaiwanExhibitionTracker/0.4 (+https://github.com/spring01777-glitch/taiwan-e
 SOURCES={
     'songshan':{'base':'https://www.songshanculturalpark.org','list':'/exhibition','privacy':'/privacy','name':'松山文創園區','region':'臺北市','address':'臺北市信義區光復南路133號','prefix':'/exhibition/activity/'},
     'huashan':{'base':'https://www.huashan1914.com','list':'/exhibition','privacy':'/privacy','name':'華山1914','region':'臺北市','address':'臺北市中正區八德路一段1號','prefix':'/exhibition/'},
-    'pier2':{'base':'https://pier2.org','list':'/exhibition/','privacy':'/privacy/','name':'駁二藝術特區','region':'高雄市','address':'高雄市鹽埕區大勇路1號','prefix':'/exhibition/info/'},
+    'pier2':{'base':'https://pier2.khcc.gov.tw','list':'/exhibition/','privacy':'/privacy/','name':'駁二藝術特區','region':'高雄市','address':'高雄市鹽埕區大勇路1號','prefix':'/exhibition/info/'},
 }
 MAX_DETAILS=100
 MAX_SKIP_RATIO=.2

@@ -5,7 +5,7 @@ import update_venue_sources as venues
 from update import atomic
 
 ROOT=Path(__file__).resolve().parents[1]
-URL='https://pier2.org/exhibition/info/2000/'
+URL='https://pier2.khcc.gov.tw/exhibition/info/2000/'
 
 class ReviewedForumTests(unittest.TestCase):
     def event(self):
@@ -27,7 +27,7 @@ class ReviewedForumTests(unittest.TestCase):
             def prepare(self,p):pass
             def get(self,u):
                 calls.append(u)
-                if u!='https://pier2.org/exhibition/':raise AssertionError('Known forum detail must not be fetched')
+                if u!='https://pier2.khcc.gov.tw/exhibition/':raise AssertionError('Known forum detail must not be fetched')
                 return '<div id="event_list"><a href="/exhibition/info/2000/"><div class="thename">剛質潮汐</div></a></div>'
             def close(self):pass
         with tempfile.TemporaryDirectory() as t:
