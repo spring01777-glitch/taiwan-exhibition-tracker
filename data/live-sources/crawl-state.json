@@ -41568,29 +41568,206 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2112472786987970561": {
+        "readAt": "2026-12-11",
+        "facts": {
+          "title": "國光劇團2027【永恆時尚：春分】演出",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市 士林區文林路751號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-19",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$400–3,000",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2126202155173961729": {
+        "readAt": "2026-12-11",
+        "facts": {
+          "title": "2027富瑜室內樂集《繁花三稜鏡》",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-27",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–1,000",
+          "saleAt": "2026-12-11T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128405884502786049": {
+        "readAt": "2026-12-11",
+        "facts": {
+          "title": "C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
+          "venue": "臺北表演藝術中心 球劇場",
+          "address": "臺北市 士林區劍潭路1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-20",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-25",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-26",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$1,200–3,000",
+          "saleAt": "2026-12-11T15:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130283291750363137": {
+        "readAt": "2026-12-11",
+        "facts": {
+          "title": "《走進配樂森林》夢幻交響音樂會",
+          "venue": "臺北市中山堂光復廳",
+          "address": "臺北市 中正區延平南路98號-秀山門入場",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-14",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$600–1,500",
+          "saleAt": "2026-12-11T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130591376126324736": {
+        "readAt": "2026-12-11",
+        "facts": {
+          "title": "當我們一起走過",
+          "venue": "屏東演藝廳音樂廳",
+          "address": "屏東縣 屏東市民生路4-17號",
+          "region": "屏東縣",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$200",
+          "saleAt": "2026-12-07T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 750,
+    "listed": 755,
     "dailyBudget": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "attempted": [
-        "https://www.opentix.life/event/2115283923164205057",
-        "https://www.opentix.life/event/2127613880251867137",
-        "https://www.opentix.life/event/2127730866382942209",
-        "https://www.opentix.life/event/2127737790930202624",
-        "https://www.opentix.life/event/2128009918010650625",
-        "https://www.opentix.life/event/2128065636324192257",
-        "https://www.opentix.life/event/2128371150787457024",
-        "https://www.opentix.life/event/2130248328231653377"
+        "https://www.opentix.life/event/2112472786987970561",
+        "https://www.opentix.life/event/2126202155173961729",
+        "https://www.opentix.life/event/2128405884502786049",
+        "https://www.opentix.life/event/2130283291750363137",
+        "https://www.opentix.life/event/2130591376126324736"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 8,
+    "dailyBudgetUsed": 5,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-10",
+    "sitemapReadAt": "2026-12-11",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

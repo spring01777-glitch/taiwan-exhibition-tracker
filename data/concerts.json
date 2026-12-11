@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timezone": "Asia/Taipei",
-  "updatedAt": "2026-12-10T22:56:29+08:00",
+  "updatedAt": "2026-12-11T13:25:29+08:00",
   "events": [
     {
       "id": "manual-forever",
@@ -3691,7 +3691,7 @@
       "address": "高雄市 鳳山區三多一路1號",
       "verificationMethod": "daily-crawl",
       "id": "95bee9886c18396fc6d9",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -3748,7 +3748,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e12efcaff1aa370bca66",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -4311,7 +4311,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "847012143f74d9a912aa",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -4507,7 +4507,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "0f5949f398c2c9e00d92",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -4809,7 +4809,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "ee654b998b5bd8907a67",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -5617,7 +5617,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "778f41e2c094b03e8d55",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -5813,7 +5813,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e468b0741133eee4f006",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -5862,7 +5862,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "f1f436a699580de5bc54",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -5960,7 +5960,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "532e0662e8e28b4802bf",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -6009,7 +6009,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "2373de77528aeb3e2bb2",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -6156,7 +6156,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d17d10cad94c9fad4d9e",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -6368,7 +6368,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "296f6dd806b8a861ea29",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -6564,7 +6564,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5dc56989e7729f56fc3f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -6613,7 +6613,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "60770561cd1757cc699d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -6784,7 +6784,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "7e42e114d2d3536d862d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -6988,7 +6988,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "8067af824d0923ef6b08",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -7233,7 +7233,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5952e8976ad6e81d647e",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -7380,7 +7380,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "7d9eef3cc29df7b6030c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -7527,7 +7527,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "ffe621da6083dfc3009d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -7723,7 +7723,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "53667dc722287e188891",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -8066,7 +8066,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "31c1253068229122e1ad",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -8164,7 +8164,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "87814e3b9b7a31093e76",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -8360,7 +8360,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "83ea0202e91305f1a61e",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -8507,7 +8507,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e8cb3a2a39f79293004b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -8556,7 +8556,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "f8260bfc38788f40a2e4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -8775,7 +8775,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "51ddf325d93bf4a22174",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -9191,7 +9191,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "497e74439e70fc7d64a5",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -9289,7 +9289,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "3ca59a95f620314cd883",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -9485,7 +9485,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5ede1c7147c19af15e1e",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -9779,7 +9779,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "dc78a9e89e52678e6c72",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -9828,7 +9828,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c61c2df206869ebe13ac",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -10032,7 +10032,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "4b338c1b026939f15bd0",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -10130,7 +10130,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "225f23b67cc1cb60f548",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -10816,7 +10816,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "b6088abb42be5b56233c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -11159,7 +11159,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a34211eab14952ec7ac8",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -11208,7 +11208,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a34ebaf0e06fa78cad6a",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -11306,7 +11306,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "00efd0b1126765205ceb",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -11355,7 +11355,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "f6f340ecb692af1b16fa",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -11559,7 +11559,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "1ab3c8fd8950f3885c06",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -12098,7 +12098,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c3e27d471bed4f380130",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -12245,7 +12245,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "134b45ff5e7251ab20f4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -12686,7 +12686,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5147a53afd85657a489e",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -13176,7 +13176,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "50198379f339d03d1fad",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -13225,7 +13225,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "8914c761ea893475b4c7",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -13323,7 +13323,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "58d28f1741784a4c10a0",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -13617,7 +13617,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "ec0854edde02b9202191",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -14009,7 +14009,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "f20bb3d56894371fd31d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -14303,7 +14303,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a742ff8fbcf4dd5475c3",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -14352,7 +14352,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6b05bb3f641da157036b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -14401,7 +14401,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "480e56c9baa18b2ed8c0",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -14662,7 +14662,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "295215850fed838e4d23",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -14809,7 +14809,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "9f28ffe1f57570a3c180",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -14956,7 +14956,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "43ae3a40bb406f8cd9a6",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15160,7 +15160,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d8b9e12871f7955c8681",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15209,7 +15209,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "617598505a1afa1a22b1",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15258,7 +15258,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "da0235436f276f3bf490",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15413,7 +15413,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "832dc3369486870ce61d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15462,7 +15462,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5b0add4d33b8bbfcc8f1",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15511,7 +15511,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "52c830d84f17514c70ed",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15560,7 +15560,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "aee2e0f287b11284fe65",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -15756,7 +15756,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "85ef64a5f4998834cf20",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16148,7 +16148,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6a7e18153831a0b4b025",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16246,7 +16246,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "9725dfa5bfdb995e7498",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16393,7 +16393,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "348a2989d63e314cec58",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16442,7 +16442,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c1ad36ef7720619b656d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16491,7 +16491,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "0a6a67c9cbf13f3b324a",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16638,7 +16638,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "183933cebf874ea72616",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16834,7 +16834,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "1e8fe26374186ebfc52d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -16883,7 +16883,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "fd086b4f7b349d2af30b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17030,7 +17030,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "3172f78a50f8766d246a",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17079,7 +17079,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "30c73d72c985e4d74c9d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17128,7 +17128,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a3594e64da91292c3ce9",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17177,7 +17177,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "0001e00bba9b25f37e07",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17226,7 +17226,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a59df3137e4d62bac7ba",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17422,7 +17422,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "206f80dc0b8cde75dc2c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17471,7 +17471,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "eec72054842973998c94",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17520,7 +17520,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "292ccae55edfeb176ff4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17577,7 +17577,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "69186a1ad9f927c646fa",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17626,7 +17626,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "707826133933d2e55da4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17683,7 +17683,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d7b7042148060b8fdc48",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17789,7 +17789,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "fd8a3de8b644a9982603",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17838,7 +17838,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "72d43f4233e4de96d6c1",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17887,7 +17887,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6daf47f95207bd08e1f6",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -17985,7 +17985,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "090ff911bb30abdd2103",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18034,7 +18034,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "fdbfd840dec6ff8d5033",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18132,7 +18132,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "8ca1cf6d61fe4b4d171b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18181,7 +18181,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "2933a08c31285dd3df5d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18230,7 +18230,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "7361fb4735e0c94df175",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18279,7 +18279,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "77a6e1ec2555fd46f031",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18328,7 +18328,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a462e11dee3d59700461",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18426,7 +18426,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "05aa1f45079a918105a2",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18475,7 +18475,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "b1082afccb802937998c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18524,7 +18524,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "163731be4fba2b5229c6",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18573,7 +18573,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "81f5cc1f0430ddce1afc",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18622,7 +18622,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "bf9114b9702a62132aaa",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18671,7 +18671,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "ad84980b351a1031e15f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18720,7 +18720,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "7aafb305bf5ea3580a9f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18883,7 +18883,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "1e94cbe59a004f78bf6e",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18932,7 +18932,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d6fa132932a76d7450f7",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -18981,7 +18981,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "39b9344970f9ad22ea83",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19030,7 +19030,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "1a1cf579ed0e42bc566c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19079,7 +19079,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "edccd71891529e7aa914",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19128,7 +19128,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "70dc4659adfb9b73c845",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19177,7 +19177,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "26c407b0a10227b34445",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19226,7 +19226,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a3e413f53518da62993b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19275,7 +19275,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a450bd8d16d9883f9c9f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19324,7 +19324,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "b4cd70292d9d0a111084",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19373,7 +19373,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "740f39afdce21e2bab30",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19422,7 +19422,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a71ad0413e977d715524",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19479,7 +19479,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a4255cab32bed8b8f202",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19536,7 +19536,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5dafc23f3ab9a894d7f9",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19585,7 +19585,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "4ad774f9a96b3bb41d49",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19642,7 +19642,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "845612be7dcf4c8a1bd6",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19691,7 +19691,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "183f44b5d87dd8dbec2a",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19740,7 +19740,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6a9ee23cc6c79d700714",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19838,7 +19838,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "173744de5981a0d46ab0",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -19936,7 +19936,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "069d96421eeaf03f96ba",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20083,7 +20083,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "8908a224553d99949979",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20132,7 +20132,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "f4c71371af1bd965418c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20181,7 +20181,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "f2c3a5388e1e47a9b0b0",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20230,7 +20230,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d5fbbac2d763ff93e3f2",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20328,7 +20328,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "9a59748d863786dba0af",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20426,7 +20426,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "137202bc0308b6d6605b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20540,7 +20540,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6ba8497891d0d0b402f2",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20589,7 +20589,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "16c82de43fafdf8c863b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20638,7 +20638,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c285ecd506db2fbed4ce",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20736,7 +20736,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c98c0cafa8a6676b5360",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20785,7 +20785,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "413f409213302f40072e",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20834,7 +20834,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "334b7c1ea697c4baf500",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20883,7 +20883,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "cb4005339ae3cff2b553",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20932,7 +20932,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "2bdbac942f219579ec24",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -20981,7 +20981,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "df97cdc8f230dab4461b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21079,7 +21079,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d7c49a8b4207870a9321",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21177,7 +21177,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "11d74f455d788e031f62",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21226,7 +21226,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "689d02bc1de7d7547a05",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21275,7 +21275,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6de281e20a680d8834c3",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21373,7 +21373,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "0ac8b9b061af09d6de3a",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21422,7 +21422,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "0d502ea9bac6e16a3edc",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21471,7 +21471,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "132c68913de11a6a11e3",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21520,7 +21520,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "da23e005a3ac98480688",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21569,7 +21569,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "3b6a9559d7a5fe15edae",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21618,7 +21618,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "2d1988941ec548c65ad4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21667,7 +21667,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "66cf617cd1bf441ecc62",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21716,7 +21716,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "ced89d26d8a6c20d0abb",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21765,7 +21765,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "37854774aa6f06ed3595",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21814,7 +21814,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "cd66174f83a151df3420",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21863,7 +21863,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c1d1eb4d2089e7b38170",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21912,7 +21912,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e605f6eb480d9e431988",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -21961,7 +21961,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "598c06c9a76d21a731df",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22010,7 +22010,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "59487e7083a30a6817f2",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22059,7 +22059,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "90ad6e03b04f82671f9f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22108,7 +22108,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e3959552cf434c257345",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22157,7 +22157,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c8de8d78cfadacf7358b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22206,7 +22206,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "4352e757db71caa272ae",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22255,7 +22255,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "b8171032f1f2a8b27b33",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22304,7 +22304,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "394b17b4aa7ca277f0a7",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22353,7 +22353,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "363a7f59414bbf3c38bc",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22402,7 +22402,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "49832126e795628582ee",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22451,7 +22451,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "88185852ac993cb424c4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22500,7 +22500,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "b442e48cffd927152bb5",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22549,7 +22549,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "a05869280109a8c2a518",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22598,7 +22598,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "3fcd51c1c142ad448a2c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22647,7 +22647,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5b837363bd4a3972041d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22696,7 +22696,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e2f547806ebf5d8a1c91",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22745,7 +22745,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "f229f57d32a754e2fe4d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22794,7 +22794,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "940dad6fac8dd023c16f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22843,7 +22843,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "78ac14620cdb12add35d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22892,7 +22892,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d2c54334b673bef9ce70",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22941,7 +22941,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "091ea957fba9d0f5d59f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -22990,7 +22990,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c370f9cba0f3d1442cad",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23039,7 +23039,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "0604f43824641d66ab98",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23088,7 +23088,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "208e52eaa82d1c7341fb",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23137,7 +23137,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "476b14155f8b3e756241",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23186,7 +23186,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e09d92f96f7fa4bd83f5",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23259,7 +23259,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "108f2fb923f043ce2621",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23308,7 +23308,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "5f926c25ffe8b0d07b6d",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23357,7 +23357,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "af86308e996e66173711",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23406,7 +23406,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "1de6142845a323f15183",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23455,7 +23455,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "724504323fb418dee2f8",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23504,7 +23504,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "9e252ff9ab84d6518440",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23553,7 +23553,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "cffb16de360564223222",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23602,7 +23602,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "8fece975f57fc5c3a773",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23651,7 +23651,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "d219156f2cfe4d491f2f",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23700,7 +23700,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6327f2c635c7efe3e758",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23749,7 +23749,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "509da2a9556dd07b1ff8",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23798,7 +23798,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "ea3d7b19613f04448ed5",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23847,7 +23847,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c685ddd7582a06b67769",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23896,7 +23896,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "721cd2eaacd92302cfef",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -23945,7 +23945,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "7a98ffc64a66e1c52107",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24002,7 +24002,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "20d218fcaf7bdc42b0c8",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24051,7 +24051,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "871cb35591cfe47be6f7",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24100,7 +24100,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "dda54d512ee8e19c4760",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24149,7 +24149,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "08e75b4cc5e403583aef",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24198,7 +24198,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "3b48716908a1687cb530",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24247,7 +24247,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "e14f4f9bfcc12c10c3e4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24296,7 +24296,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "956d464020f5c2ebd713",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24345,7 +24345,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "aa7caed5b1d7219888b3",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24394,7 +24394,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "2214f673274249ef13c5",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24443,7 +24443,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "3f873899f98fa9492682",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24492,7 +24492,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "403f6ec5ce2daea1ea6c",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24541,7 +24541,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "6fd7b8b3f1bb1bfa9c80",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24598,7 +24598,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "2016323a332c369c4395",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24655,7 +24655,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "262153714ab80569e378",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -24704,12 +24704,61 @@
       "revisions": [],
       "source": "opentix",
       "id": "e6a6901b782ae1ac7315",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "opentix",
           "sourceUid": "https://www.opentix.life/event/2128371150787457024",
           "id": "e6a6901b782ae1ac7315"
+        }
+      ],
+      "genre": "古典／室內樂"
+    },
+    {
+      "sourceUid": "https://www.opentix.life/event/2130283291750363137",
+      "title": "《走進配樂森林》夢幻交響音樂會",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "臺北市中山堂光復廳",
+      "address": "臺北市 中正區延平南路98號-秀山門入場",
+      "sessions": [
+        {
+          "date": "2027-02-14",
+          "time": "14:30"
+        }
+      ],
+      "price": "NT$600–1,500",
+      "saleAt": "2026-12-11T12:00:00+08:00",
+      "saleNote": "開賣時間取自 OPENTIX 結構化資料；請以官方頁面為準。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "OPENTIX",
+          "url": "https://www.opentix.life/event/2130283291750363137",
+          "checkedAt": "2026-12-11",
+          "sessions": [
+            {
+              "date": "2027-02-14",
+              "time": "14:30"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為臺北市中山堂光復廳。",
+      "sourceUrl": "https://www.opentix.life/event/2130283291750363137",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "opentix",
+      "id": "ae01c6ec2c8b7de0c83e",
+      "verifiedAt": "2026-12-11",
+      "sourceRefs": [
+        {
+          "source": "opentix",
+          "sourceUid": "https://www.opentix.life/event/2130283291750363137",
+          "id": "ae01c6ec2c8b7de0c83e"
         }
       ],
       "genre": "古典／室內樂"
@@ -25201,7 +25250,7 @@
       "source": "taipei-arena",
       "address": "臺北市松山區南京東路四段2號",
       "id": "490a1fdc7c6861a151f5",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -25287,7 +25336,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "29127a5f83ff718586f3",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -25328,7 +25377,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "2fabf8806ab62af0a1e5",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -25416,7 +25465,7 @@
       ],
       "source": "taipei-arena",
       "id": "110598bc656f0025a748",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -25494,12 +25543,49 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "1b405c309ac80b159d86",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "taipei-arena",
           "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=778790326EA66443",
           "id": "1b405c309ac80b159d86"
+        }
+      ],
+      "genre": "流行／搖滾演唱會"
+    },
+    {
+      "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C3E11509C9FDB6BA",
+      "title": "TAEMIN WORLD TOUR〈LiMiNaL〉in TAIPEI",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "臺北小巨蛋",
+      "address": "臺北市松山區南京東路四段2號",
+      "sessions": [
+        {
+          "date": "2027-02-09",
+          "time": "18:00"
+        }
+      ],
+      "price": "6,980 / 6,680 / 5,980 / 5,680 / 4,880 / 3,880 / 2,880 / 800",
+      "saleAt": null,
+      "saleNote": "售票系統：寬宏售票系統；開賣時間請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [],
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為臺北小巨蛋。",
+      "sourceUrl": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C3E11509C9FDB6BA",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "taipei-arena",
+      "id": "6751c8546ce26dfc8749",
+      "verifiedAt": "2026-12-11",
+      "sourceRefs": [
+        {
+          "source": "taipei-arena",
+          "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C3E11509C9FDB6BA",
+          "id": "6751c8546ce26dfc8749"
         }
       ],
       "genre": "流行／搖滾演唱會"
@@ -25736,7 +25822,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "cdf081b71dd024aee0c7",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -25795,7 +25881,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "4e75617750e2efcdbca4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -26007,7 +26093,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "bf9b05209cb7bf7a2e56",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -26044,7 +26130,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "335c6af49d98706e22d4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -26081,7 +26167,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "8b57581e4e680f0ca4d4",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -26118,7 +26204,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "36061a17005812252629",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -26159,7 +26245,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "839eebac8e8e24099a6b",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -26193,7 +26279,7 @@
       "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
       "status": "scheduled",
       "summary": "臺東縣的演唱會，演出地點為臺東縣立體育館。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [
         {
@@ -26241,7 +26327,7 @@
       "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [
         {
@@ -26289,7 +26375,7 @@
       "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [
         {
@@ -26337,7 +26423,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "changed",
       "summary": "新北市的演唱會，演出地點為新北市五股工商展覽中心。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [
         {
           "at": "2026-11-17T06:45:25+08:00",
@@ -26389,7 +26475,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -26425,7 +26511,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -26461,7 +26547,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為CLAPPER STUDIO 展演廳(三創生活)。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -26501,7 +26587,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -26537,7 +26623,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "地區未公布的演唱會，演出地點為《我們在一起了，說自家的故事⋯⋯》音樂會。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -26573,7 +26659,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "高雄市的演唱會，演出地點為高雄流行音樂中心 海音館。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -26609,7 +26695,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為WESTAR。",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "revisions": [],
       "tickets": [],
       "sourceRefs": [
@@ -26950,17 +27036,20 @@
     {
       "name": "文化部・演唱會",
       "url": "https://data.gov.tw/dataset/6013",
-      "checkedAt": "2026-12-10T22:56:29+08:00",
-      "lastSuccess": "2026-12-09T20:08:39+08:00",
+      "checkedAt": "2026-12-11T13:25:29+08:00",
+      "lastSuccess": "2026-12-11T13:25:29+08:00",
       "id": "moc",
-      "status": "error",
-      "message": "更新失敗，保留最後成功資料。HTTPError",
-      "discovered": null,
-      "included": null,
-      "excluded": null,
-      "pending": null,
-      "failed": null,
-      "reasons": {},
+      "status": "ok",
+      "message": "授權 JSON 解析完成；納入 11 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",
+      "discovered": 10,
+      "included": 9,
+      "excluded": 1,
+      "pending": 0,
+      "failed": 0,
+      "reasons": {
+        "CONCERT_EVIDENCE": 9,
+        "FAN_MEETING_OR_UPGRADE": 1
+      },
       "eventCount": 11,
       "coverageComplete": false,
       "scope": "文化部 category 17 單次授權 JSON；不代表全台完整目錄",
@@ -27301,37 +27390,37 @@
       "id": "opentix",
       "name": "OPENTIX",
       "url": "https://www.opentix.life/",
-      "checkedAt": "2026-12-10T22:55:54+08:00",
+      "checkedAt": "2026-12-11T13:25:03+08:00",
       "mode": "daily-crawl",
-      "discovered": 712,
-      "included": 206,
-      "excluded": 80,
-      "pending": 426,
+      "discovered": 711,
+      "included": 205,
+      "excluded": 81,
+      "pending": 425,
       "failed": 0,
       "reasons": {
-        "CONCERT_EVIDENCE": 206,
-        "INSUFFICIENT_CONCERT_EVIDENCE": 426,
-        "COURSE_OR_MUSICAL": 74,
+        "CONCERT_EVIDENCE": 205,
+        "INSUFFICIENT_CONCERT_EVIDENCE": 425,
+        "COURSE_OR_MUSICAL": 75,
         "NO_STRUCTURED_EVENT": 5,
         "FAN_MEETING_OR_UPGRADE": 1
       },
       "coverageComplete": false,
       "scope": "OPENTIX 公開 sitemap 及活動頁 schema.org 場次；新增URL與未完成佇列優先；每日最多100次新活動頁嘗試，已讀URL不重抓；後續改期或取消不主動更新，不代表即時完整目錄",
-      "pagesVisited": 9,
+      "pagesVisited": 6,
       "expectedPages": null,
-      "reviewedAt": "2026-12-10",
+      "reviewedAt": "2026-12-11",
       "status": "ok",
-      "lastSuccess": "2026-12-10T22:55:54+08:00",
-      "lastSuccessfulIncluded": 206,
-      "message": "增量進度：當日活動頁額度 8/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
-      "retainedEventCount": 416,
+      "lastSuccess": "2026-12-11T13:25:03+08:00",
+      "lastSuccessfulIncluded": 205,
+      "message": "增量進度：當日活動頁額度 5/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
+      "retainedEventCount": 417,
       "pendingPages": 0,
-      "listedPages": 750,
-      "dailyBudgetUsed": 8,
+      "listedPages": 755,
+      "dailyBudgetUsed": 5,
       "dailyLimit": 100,
       "dailyRefreshAttempts": 0,
-      "sitemapReadAt": "2026-12-10",
-      "budgetDate": "2026-12-10",
+      "sitemapReadAt": "2026-12-11",
+      "budgetDate": "2026-12-11",
       "dailyReserved": 0,
       "deferredDetailCount": 0,
       "verifiedScopes": [
@@ -27378,27 +27467,27 @@
       "id": "taipei-arena",
       "name": "臺北小巨蛋官方活動資料",
       "url": "https://www.arena.taipei/",
-      "checkedAt": "2026-12-10T22:55:54+08:00",
+      "checkedAt": "2026-12-11T13:25:03+08:00",
       "mode": "daily-crawl",
-      "discovered": 7,
-      "included": 5,
+      "discovered": 8,
+      "included": 6,
       "excluded": 0,
       "pending": 2,
       "failed": 0,
       "reasons": {
-        "CONCERT_EVIDENCE": 5,
+        "CONCERT_EVIDENCE": 6,
         "INSUFFICIENT_CONCERT_EVIDENCE": 2
       },
       "coverageComplete": false,
       "scope": "臺北小巨蛋「已公開(售票/派票)活動」政府開放資料 JSON",
       "pagesVisited": 1,
       "expectedPages": null,
-      "reviewedAt": "2026-12-10",
+      "reviewedAt": "2026-12-11",
       "status": "ok",
-      "lastSuccess": "2026-12-10T22:55:54+08:00",
-      "lastSuccessfulIncluded": 5,
-      "message": "每日公開資料自動更新完成；納入 5 筆，待分類 2 筆；不代表完整目錄。",
-      "retainedEventCount": 15,
+      "lastSuccess": "2026-12-11T13:25:03+08:00",
+      "lastSuccessfulIncluded": 6,
+      "message": "每日公開資料自動更新完成；納入 6 筆，待分類 2 筆；不代表完整目錄。",
+      "retainedEventCount": 16,
       "verifiedScopes": [
         {
           "kind": "concerts",
@@ -27448,7 +27537,7 @@
       "id": "tmc",
       "name": "臺北流行音樂中心官方活動資料",
       "url": "https://www.tmc.taipei/",
-      "checkedAt": "2026-12-10T22:55:54+08:00",
+      "checkedAt": "2026-12-11T13:25:03+08:00",
       "mode": "daily-crawl",
       "discovered": 11,
       "included": 8,
@@ -27463,9 +27552,9 @@
       "scope": "北流官網「最近活動」公開頁；長日期區間不推定場次",
       "pagesVisited": 9,
       "expectedPages": null,
-      "reviewedAt": "2026-12-10",
+      "reviewedAt": "2026-12-11",
       "status": "ok",
-      "lastSuccess": "2026-12-10T22:55:54+08:00",
+      "lastSuccess": "2026-12-11T13:25:03+08:00",
       "lastSuccessfulIncluded": 8,
       "message": "每日公開資料自動更新完成；納入 8 筆，待分類 0 筆；不代表完整目錄。",
       "retainedEventCount": 17,
