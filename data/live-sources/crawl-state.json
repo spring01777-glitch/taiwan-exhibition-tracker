@@ -41776,22 +41776,91 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2108037040188596225": {
+        "readAt": "2026-12-14",
+        "facts": {
+          "title": "舞境未央",
+          "venue": "大東文化藝術中心",
+          "address": "高雄市 鳳山區光遠路161號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-01-21",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$400–500",
+          "saleAt": "2026-12-12T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128679150571884545": {
+        "readAt": "2026-12-14",
+        "facts": {
+          "title": "音樂劇《臣妾做不到》讀劇演出",
+          "venue": "禾禾文化空間",
+          "address": "臺北市 中山區南京東路三段9號4樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-20",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600",
+          "saleAt": "2026-12-13T16:40:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 743,
+    "listed": 682,
     "dailyBudget": {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "attempted": [
-        "https://www.opentix.life/event/2128424154873999361"
+        "https://www.opentix.life/event/2108037040188596225",
+        "https://www.opentix.life/event/2128679150571884545"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 1,
+    "dailyBudgetUsed": 2,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-12",
+    "sitemapReadAt": "2026-12-14",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

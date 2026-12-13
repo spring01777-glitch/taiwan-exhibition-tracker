@@ -259,15 +259,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-12",
-      "attempted": [
-        "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e"
-      ],
+      "date": "2026-12-14",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-12",
+    "listReadAt": "2026-12-14",
     "listedPages": 19,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -508,16 +506,57 @@
       "https://www.huashan1914.com/exhibition/Uber%20East%20%E5%8D%81%E9%80%B1%E5%B9%B4": {
         "id": "huashan-148085949aec78ee",
         "readAt": "2026-12-09T20:07:55+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85%E5%B8%82%E9%9B%86%20%E6%96%B0%E6%AD%B2%E8%88%87%E6%AD%A1%E6%85%B6%20": {
+        "id": "huashan-b6c4957429facc1c",
+        "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/LINE%20Rangers": {
+        "id": "huashan-61efc5aa4be8b9ad",
+        "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E5%B9%BE%E7%B1%B325%E9%80%B1%E5%B9%B4%E6%B4%BB%E5%8B%95%EF%BC%81%E3%80%8A%E5%B9%BE%E7%B1%B3%E5%BF%AB%E9%96%83%E5%BA%97%E3%80%8B%E3%80%81%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95%E8%8F%AF%E5%B1%B1%E7%99%BB%E5%A0%B4": {
+        "id": "huashan-b62af9dfc7360b38",
+        "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%20%E8%B2%93%E6%A8%82%E5%9C%92%E5%B8%82%E9%9B%86": {
+        "id": "huashan-e945ed70c2093660",
+        "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E5%A4%9A%E7%B4%8D%E8%97%9D%E8%A1%93": {
+        "id": "huashan-e1706291c8ef733e",
+        "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E5%B0%8F%E5%99%A8%E7%94%9F%E6%B4%BB%E8%8F%AF%E5%B1%B1%E5%BA%97": {
+        "id": "huashan-95b48e920ed2625a",
+        "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E9%9B%AA%E7%B3%BB%E7%94%BA%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%BF%AB%E9%96%83%E5%BA%97": {
+        "id": "huashan-f34e840e5481821e",
+        "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E6%B3%A2%E9%B3%A5": {
+        "id": "huashan-983572c6b0f854ca",
+        "readAt": "2026-12-14T04:41:50+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-12",
-      "attempted": [],
+      "date": "2026-12-14",
+      "attempted": [
+        "https://www.huashan1914.com/exhibition/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85%E5%B8%82%E9%9B%86%20%E6%96%B0%E6%AD%B2%E8%88%87%E6%AD%A1%E6%85%B6%20",
+        "https://www.huashan1914.com/exhibition/LINE%20Rangers",
+        "https://www.huashan1914.com/exhibition/%E5%B9%BE%E7%B1%B325%E9%80%B1%E5%B9%B4%E6%B4%BB%E5%8B%95%EF%BC%81%E3%80%8A%E5%B9%BE%E7%B1%B3%E5%BF%AB%E9%96%83%E5%BA%97%E3%80%8B%E3%80%81%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95%E8%8F%AF%E5%B1%B1%E7%99%BB%E5%A0%B4",
+        "https://www.huashan1914.com/exhibition/%20%E8%B2%93%E6%A8%82%E5%9C%92%E5%B8%82%E9%9B%86",
+        "https://www.huashan1914.com/exhibition/%E5%A4%9A%E7%B4%8D%E8%97%9D%E8%A1%93",
+        "https://www.huashan1914.com/exhibition/%E5%B0%8F%E5%99%A8%E7%94%9F%E6%B4%BB%E8%8F%AF%E5%B1%B1%E5%BA%97",
+        "https://www.huashan1914.com/exhibition/%E9%9B%AA%E7%B3%BB%E7%94%BA%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%BF%AB%E9%96%83%E5%BA%97",
+        "https://www.huashan1914.com/exhibition/%E6%B3%A2%E9%B3%A5"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-12",
+    "listReadAt": "2026-12-14",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -645,14 +684,14 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-12",
-    "listedPages": 15,
+    "listReadAt": "2026-12-14",
+    "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }
 }
