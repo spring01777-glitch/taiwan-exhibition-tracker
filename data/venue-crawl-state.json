@@ -256,17 +256,23 @@
       "https://www.songshanculturalpark.org/exhibition/activity/03e40c55-b1d3-468b-8ae8-aba3cba1840e": {
         "id": "songshan-5dc49d19af7555f3",
         "readAt": "2026-12-12T04:41:04+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/4dc180b1-fca1-4ac7-b075-1a9b057b1d85": {
+        "id": "songshan-2b624111e8e7f3e2",
+        "readAt": "2026-12-15T04:40:24+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-14",
-      "attempted": [],
+      "date": "2026-12-15",
+      "attempted": [
+        "https://www.songshanculturalpark.org/exhibition/activity/4dc180b1-fca1-4ac7-b075-1a9b057b1d85"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-14",
-    "listedPages": 19,
+    "listReadAt": "2026-12-15",
+    "listedPages": 18,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -541,22 +547,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-14",
-      "attempted": [
-        "https://www.huashan1914.com/exhibition/%E6%95%A3%E6%AD%A5%E9%81%8A%E8%80%85%E5%B8%82%E9%9B%86%20%E6%96%B0%E6%AD%B2%E8%88%87%E6%AD%A1%E6%85%B6%20",
-        "https://www.huashan1914.com/exhibition/LINE%20Rangers",
-        "https://www.huashan1914.com/exhibition/%E5%B9%BE%E7%B1%B325%E9%80%B1%E5%B9%B4%E6%B4%BB%E5%8B%95%EF%BC%81%E3%80%8A%E5%B9%BE%E7%B1%B3%E5%BF%AB%E9%96%83%E5%BA%97%E3%80%8B%E3%80%81%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95%E8%8F%AF%E5%B1%B1%E7%99%BB%E5%A0%B4",
-        "https://www.huashan1914.com/exhibition/%20%E8%B2%93%E6%A8%82%E5%9C%92%E5%B8%82%E9%9B%86",
-        "https://www.huashan1914.com/exhibition/%E5%A4%9A%E7%B4%8D%E8%97%9D%E8%A1%93",
-        "https://www.huashan1914.com/exhibition/%E5%B0%8F%E5%99%A8%E7%94%9F%E6%B4%BB%E8%8F%AF%E5%B1%B1%E5%BA%97",
-        "https://www.huashan1914.com/exhibition/%E9%9B%AA%E7%B3%BB%E7%94%BA%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%BF%AB%E9%96%83%E5%BA%97",
-        "https://www.huashan1914.com/exhibition/%E6%B3%A2%E9%B3%A5"
-      ],
+      "date": "2026-12-15",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-14",
+    "listReadAt": "2026-12-15",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -681,17 +678,23 @@
       "https://pier2.khcc.gov.tw/exhibition/info/2052/": {
         "id": "pier2-836986474e6f9bff",
         "readAt": "2026-12-11T13:34:23+08:00"
+      },
+      "https://pier2.khcc.gov.tw/exhibition/info/2063/": {
+        "id": "pier2-94b8801f66a296e4",
+        "readAt": "2026-12-15T04:40:24+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-14",
-      "attempted": [],
+      "date": "2026-12-15",
+      "attempted": [
+        "https://pier2.khcc.gov.tw/exhibition/info/2063/"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-14",
-    "listedPages": 10,
+    "listReadAt": "2026-12-15",
+    "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }
 }

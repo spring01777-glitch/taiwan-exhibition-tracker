@@ -41844,23 +41844,322 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2120101429201674241": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "【相聲瓦舍】《嘿名單》",
+          "venue": "臺北市政大樓親子劇場",
+          "address": "臺北市 信義區市府路1號2樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-16",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-04-17",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-04-17",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-04-18",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$400–2,000",
+          "saleAt": "2026-12-21T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "excluded",
+              "OTHER_PERFORMANCE_FORMAT"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2125483689462870017": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "《新世界號角》王濟揚法國號獨奏會",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-01",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–500",
+          "saleAt": "2026-12-14T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127310693560922113": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "音樂劇《阿媽的比基尼》SHOWCASE",
+          "venue": "臺北市藝文推廣處城市舞台",
+          "address": "臺北市 松山區八德路三段25號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-14",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-15T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128081048191340545": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "職男人生6-不想上班",
+          "venue": "新竹縣政府文化局演藝廳",
+          "address": "新竹縣 竹北市縣政九路146號",
+          "region": "新竹縣",
+          "sessions": [
+            {
+              "date": "2027-06-11",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-06-12",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-06-12",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-06-13",
+              "time": "15:00"
+            }
+          ],
+          "price": "NT$600–1,200",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "excluded",
+              "OTHER_PERFORMANCE_FORMAT"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128374675160444928": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "時空交響",
+          "venue": "華山1914文創園區東3B館 烏梅劇院",
+          "address": "臺北市 中正區八德路一段1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-13",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600–2,000",
+          "saleAt": "2026-12-12T10:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128784466206797825": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "島嶼解離首部曲《搞丟了！》",
+          "venue": "駁二正港小劇場",
+          "address": "高雄市 鼓山區蓬萊路99號 駁二藝術特區蓬萊倉庫 B9棟",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-04-16",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-04-17",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-04-17",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-04-18",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$600–1,000",
+          "saleAt": "2026-12-14T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129792307380662273": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "Sailing with Music 與音樂同航",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-23",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$150",
+          "saleAt": "2026-12-14T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130140036444590080": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "《探戈小酒館》阿根廷探戈音樂 X 舞蹈",
+          "venue": "臺北市客家音樂戲劇中心二樓劇場",
+          "address": "臺北市 中正區汀州路三段2號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-20",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$1,000–2,000",
+          "saleAt": "2026-12-14T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130551732023906305": {
+        "readAt": "2026-12-15",
+        "facts": {
+          "title": "2027春夏樂季《曉》陳美安與ESO",
+          "venue": "臺中國家歌劇院大劇院",
+          "address": "臺中市 西屯區惠來路二段101號",
+          "region": "臺中市",
+          "sessions": [
+            {
+              "date": "2027-03-19",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600–3,600",
+          "saleAt": "2026-12-14T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 682,
+    "listed": 686,
     "dailyBudget": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "attempted": [
-        "https://www.opentix.life/event/2108037040188596225",
-        "https://www.opentix.life/event/2128679150571884545"
+        "https://www.opentix.life/event/2120101429201674241",
+        "https://www.opentix.life/event/2125483689462870017",
+        "https://www.opentix.life/event/2127310693560922113",
+        "https://www.opentix.life/event/2128081048191340545",
+        "https://www.opentix.life/event/2128374675160444928",
+        "https://www.opentix.life/event/2128784466206797825",
+        "https://www.opentix.life/event/2129792307380662273",
+        "https://www.opentix.life/event/2130140036444590080",
+        "https://www.opentix.life/event/2130551732023906305"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 2,
+    "dailyBudgetUsed": 9,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-14",
+    "sitemapReadAt": "2026-12-15",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

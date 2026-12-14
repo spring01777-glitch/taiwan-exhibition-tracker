@@ -290,7 +290,7 @@
       "source": "tmc",
       "address": "臺北市南港區市民大道八段99號",
       "id": "4e75617750e2efcdbca4",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -461,7 +461,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "a55cf05a75f6b9f6356c",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -589,6 +589,10 @@
         {
           "date": "2027-01-16",
           "time": "18:00"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "17:00"
         }
       ],
       "price": "NTD $6,400 / NTD $5,800 / NTD $4,800 / NTD $3,800 / NTD $3,200(1F身障席)/NTD $2,900(2F身障席)(1F特區為全搖滾站席，2、3F皆為全座位席)",
@@ -598,14 +602,25 @@
       "ticketUrl": null,
       "ticketVerifiedAt": null,
       "tickets": [],
-      "status": "scheduled",
+      "status": "changed",
       "summary": "臺北市的演唱會，演出地點為臺北流行音樂中心 表演廳。",
       "sourceUrl": "https://www.tmc.taipei/tw/blog/show/AKMU2027",
       "verificationMethod": "daily-crawl",
-      "revisions": [],
+      "revisions": [
+        {
+          "at": "2026-12-15",
+          "note": "已核對來源場次異動。",
+          "previousSessions": [
+            {
+              "date": "2027-01-16",
+              "time": "18:00"
+            }
+          ]
+        }
+      ],
       "source": "tmc",
       "id": "bf9b05209cb7bf7a2e56",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -641,7 +656,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "335c6af49d98706e22d4",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -677,7 +692,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "8b57581e4e680f0ca4d4",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -713,7 +728,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "36061a17005812252629",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -753,7 +768,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "839eebac8e8e24099a6b",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -767,7 +782,7 @@
     "id": "tmc",
     "name": "臺北流行音樂中心官方活動資料",
     "url": "https://www.tmc.taipei/",
-    "checkedAt": "2026-12-14T04:42:09+08:00",
+    "checkedAt": "2026-12-15T04:40:36+08:00",
     "mode": "daily-crawl",
     "discovered": 10,
     "included": 7,
@@ -782,9 +797,9 @@
     "scope": "北流官網「最近活動」公開頁；長日期區間不推定場次",
     "pagesVisited": 8,
     "expectedPages": null,
-    "reviewedAt": "2026-12-14",
+    "reviewedAt": "2026-12-15",
     "status": "ok",
-    "lastSuccess": "2026-12-14T04:42:09+08:00",
+    "lastSuccess": "2026-12-15T04:40:36+08:00",
     "lastSuccessfulIncluded": 7,
     "message": "每日公開資料自動更新完成；納入 7 筆，待分類 0 筆；不代表完整目錄。",
     "retainedEventCount": 17
