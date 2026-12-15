@@ -263,16 +263,14 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-15",
-      "attempted": [
-        "https://www.songshanculturalpark.org/exhibition/activity/4dc180b1-fca1-4ac7-b075-1a9b057b1d85"
-      ],
+      "date": "2026-12-16",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-15",
-    "listedPages": 18,
+    "listReadAt": "2026-12-16",
+    "listedPages": 16,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -547,13 +545,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-15",
+    "listReadAt": "2026-12-16",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -685,15 +683,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-15",
-      "attempted": [
-        "https://pier2.khcc.gov.tw/exhibition/info/2063/"
-      ],
+      "date": "2026-12-16",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-15",
+    "listReadAt": "2026-12-16",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }
