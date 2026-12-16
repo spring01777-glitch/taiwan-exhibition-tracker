@@ -42828,42 +42828,1332 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2121577100754407424": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "小巨人絲竹室內樂系列【 絲弦情 LXXVI 】",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-17",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–500",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2121596134416351233": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "小巨人絲竹樂團-青年演奏家系列【 綻放 XX 】",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-18",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127677588953608193": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "傳奇女伶 高菊花",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-27",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127680127862288385": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "米飛兔的電影世界",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "14:00"
+            },
+            {
+              "date": "2027-01-23",
+              "time": "14:00"
+            },
+            {
+              "date": "2027-02-13",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$110",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128052496598548481": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "可瑪貓新旅程",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-03",
+              "time": "14:00"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$110",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128298111040196609": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "超級大國民（數位修復版）",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-27",
+              "time": "16:40"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128299119921963009": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "超級公民（數位修復版）",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-27",
+              "time": "13:30"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128299934658703361": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "從解嚴到國安法",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-28",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128300428616114176": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "520事件",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-28",
+              "time": "15:50"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128305017791430657": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "牽阮的手",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-28",
+              "time": "18:30"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128305526738100225": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "兒子的大玩偶（數位修復版）",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-03",
+              "time": "16:00"
+            },
+            {
+              "date": "2027-01-10",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-01-24",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-01-31",
+              "time": "16:00"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128306941572648961": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "流離島影：澎金馬選輯",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-14",
+              "time": "18:50"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "17:50"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "18:20"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128770710823485441": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "往湖畔的三條小徑",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-02",
+              "time": "14:10"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129770899267354624": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "旅鼠1：阿卡迪亞",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-01",
+              "time": "13:50"
+            },
+            {
+              "date": "2027-01-31",
+              "time": "15:50"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129771587038330881": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "旅鼠2：傷慟",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-01",
+              "time": "16:30"
+            },
+            {
+              "date": "2027-01-31",
+              "time": "18:30"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129772032325025793": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "第七大陸",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-03",
+              "time": "14:20"
+            },
+            {
+              "date": "2027-01-30",
+              "time": "13:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129772624585732097": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "班尼的錄影帶",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-03",
+              "time": "16:50"
+            },
+            {
+              "date": "2027-01-23",
+              "time": "14:10"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129773221109616641": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "叛亂",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-01-30",
+              "time": "15:30"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129774180384509953": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "禍然率71",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-03",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-01-09",
+              "time": "16:50"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129778666356215808": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "大快人心",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-23",
+              "time": "16:50"
+            },
+            {
+              "date": "2027-02-14",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129779216492310529": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "城堡",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-02",
+              "time": "16:40"
+            },
+            {
+              "date": "2027-02-14",
+              "time": "16:10"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129779747119484929": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "巴黎浮世繪",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-01-16",
+              "time": "16:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129780309107515393": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "鋼琴教師",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-17",
+              "time": "16:00"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "15:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129821762641072129": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "惡狼年代",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-17",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129823243557539841": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "隱藏攝影機",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-01-23",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129823745727574017": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "白色緞帶",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-01",
+              "time": "19:00"
+            },
+            {
+              "date": "2027-01-16",
+              "time": "18:50"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129824161911767041": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "愛・慕",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "16:40"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "16:20"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129824859285184512": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "完美結局",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-24",
+              "time": "15:20"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129826090896257025": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "漢內克的導演秘密",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-02",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129826927005507585": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "伊藤高志短片選 1980-1996",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-01-17",
+              "time": "14:50"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129827449322184705": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "伊藤高志短片選 1997-2014",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "17:00"
+            },
+            {
+              "date": "2027-01-17",
+              "time": "16:50"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129828765031972865": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "死靈陷阱",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "19:20"
+            },
+            {
+              "date": "2027-01-17",
+              "time": "18:50"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129830404326187008": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "迴山",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "19:00"
+            },
+            {
+              "date": "2027-01-16",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-01-30",
+              "time": "18:10"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129831700052156417": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "聽風的歌",
+          "venue": "國家電影及視聽文化中心-大影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-13",
+              "time": "13:50"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129832540567900161": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "後人類傳說",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-13",
+              "time": "15:50"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "16:00"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129833024460558337": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "光影下，我記得",
+          "venue": "國家電影及視聽文化中心-小影格",
+          "address": "新北市 新莊區文藝路2號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-15",
+              "time": "19:20"
+            },
+            {
+              "date": "2027-01-30",
+              "time": "15:20"
+            },
+            {
+              "date": "2027-02-13",
+              "time": "17:40"
+            }
+          ],
+          "price": "NT$260",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130868172757385216": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "《狗血耽美劇的攻略技巧》音樂劇",
+          "venue": "PLAYground 南村劇場．青鳥．有.設計",
+          "address": "臺北市 信義區松勤街56號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-12",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-25",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-26",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$1,500–1,700",
+          "saleAt": "2026-12-17T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130915251407732737": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "賦格親子音樂劇場：森林嬉遊曲",
+          "venue": "新莊文化藝術中心演藝廳",
+          "address": "新北市 新莊區中平路133號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-03-13",
+              "time": "10:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$680–1,780",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132385576023711745": {
+        "readAt": "2026-12-17",
+        "facts": {
+          "title": "《共響》2027欣築樂系統 × 校際直笛合奏團聯合音樂會",
+          "venue": "衛武營國家藝術文化中心音樂廳",
+          "address": "高雄市 鳳山區三多一路1號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-01-06",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$300–500",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 705,
+    "listed": 738,
     "dailyBudget": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "attempted": [
-        "https://www.opentix.life/event/2116116924302659584",
-        "https://www.opentix.life/event/2121090345149624320",
-        "https://www.opentix.life/event/2121172265134096385",
-        "https://www.opentix.life/event/2125153021680046080",
-        "https://www.opentix.life/event/2127693840785715201",
-        "https://www.opentix.life/event/2127949730034880513",
-        "https://www.opentix.life/event/2128331184744280065",
-        "https://www.opentix.life/event/2128392380097630209",
-        "https://www.opentix.life/event/2129864370739503105",
-        "https://www.opentix.life/event/2129888769628221441",
-        "https://www.opentix.life/event/2130125295848574977",
-        "https://www.opentix.life/event/2130132594925993984",
-        "https://www.opentix.life/event/2130135680036827137",
-        "https://www.opentix.life/event/2130141601702916097",
-        "https://www.opentix.life/event/2130145011876847617",
-        "https://www.opentix.life/event/2130207288013201409",
-        "https://www.opentix.life/event/2130486654839840769",
-        "https://www.opentix.life/event/2130491546967580673",
-        "https://www.opentix.life/event/2130574457984147456",
-        "https://www.opentix.life/event/2130847188285046784",
-        "https://www.opentix.life/event/2131239593257529345"
+        "https://www.opentix.life/event/2121577100754407424",
+        "https://www.opentix.life/event/2121596134416351233",
+        "https://www.opentix.life/event/2127677588953608193",
+        "https://www.opentix.life/event/2127680127862288385",
+        "https://www.opentix.life/event/2128052496598548481",
+        "https://www.opentix.life/event/2128298111040196609",
+        "https://www.opentix.life/event/2128299119921963009",
+        "https://www.opentix.life/event/2128299934658703361",
+        "https://www.opentix.life/event/2128300428616114176",
+        "https://www.opentix.life/event/2128305017791430657",
+        "https://www.opentix.life/event/2128305526738100225",
+        "https://www.opentix.life/event/2128306941572648961",
+        "https://www.opentix.life/event/2128770710823485441",
+        "https://www.opentix.life/event/2129770899267354624",
+        "https://www.opentix.life/event/2129771587038330881",
+        "https://www.opentix.life/event/2129772032325025793",
+        "https://www.opentix.life/event/2129772624585732097",
+        "https://www.opentix.life/event/2129773221109616641",
+        "https://www.opentix.life/event/2129774180384509953",
+        "https://www.opentix.life/event/2129778666356215808",
+        "https://www.opentix.life/event/2129779216492310529",
+        "https://www.opentix.life/event/2129779747119484929",
+        "https://www.opentix.life/event/2129780309107515393",
+        "https://www.opentix.life/event/2129821762641072129",
+        "https://www.opentix.life/event/2129823243557539841",
+        "https://www.opentix.life/event/2129823745727574017",
+        "https://www.opentix.life/event/2129824161911767041",
+        "https://www.opentix.life/event/2129824859285184512",
+        "https://www.opentix.life/event/2129826090896257025",
+        "https://www.opentix.life/event/2129826927005507585",
+        "https://www.opentix.life/event/2129827449322184705",
+        "https://www.opentix.life/event/2129828765031972865",
+        "https://www.opentix.life/event/2129830404326187008",
+        "https://www.opentix.life/event/2129831700052156417",
+        "https://www.opentix.life/event/2129832540567900161",
+        "https://www.opentix.life/event/2129833024460558337",
+        "https://www.opentix.life/event/2130868172757385216",
+        "https://www.opentix.life/event/2130915251407732737",
+        "https://www.opentix.life/event/2132385576023711745"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 21,
+    "dailyBudgetUsed": 39,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-16",
+    "sitemapReadAt": "2026-12-17",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

@@ -263,13 +263,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-16",
+    "listReadAt": "2026-12-17",
     "listedPages": 16,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -542,16 +542,22 @@
       "https://www.huashan1914.com/exhibition/%E6%B3%A2%E9%B3%A5": {
         "id": "huashan-983572c6b0f854ca",
         "readAt": "2026-12-14T04:41:50+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%20Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83": {
+        "id": "huashan-9f67fe66e699778c",
+        "readAt": "2026-12-17T04:40:32+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-16",
-      "attempted": [],
+      "date": "2026-12-17",
+      "attempted": [
+        "https://www.huashan1914.com/exhibition/%20Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-16",
+    "listReadAt": "2026-12-17",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -683,13 +689,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-16",
+    "listReadAt": "2026-12-17",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }

@@ -3332,6 +3332,26 @@
     "revisions": []
   },
   {
+    "id": "huashan-9f67fe66e699778c",
+    "title": "Jo Malone London Gift man 聖誕快閃",
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "region": "臺北市",
+    "venue": "華山1914 · 金八廣場",
+    "address": "臺北市中正區八德路一段1號",
+    "park": "huashan",
+    "price": "官網未提供結構化票價，請查官方",
+    "category": "展演",
+    "summary": "於金八廣場舉辦的展演活動，日期為2026-12-19至2026-12-20。開放時段與入場條件請查官方。",
+    "url": "https://www.huashan1914.com/exhibition/%20Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83",
+    "source": "huashan",
+    "sourceVersion": "official-public-incremental",
+    "firstSeen": "2026-12-17T04:40:32+08:00",
+    "lastSeen": "2026-12-17T04:40:32+08:00",
+    "missingFromSource": false,
+    "revisions": []
+  },
+  {
     "id": "pier2-e4ff66dbe0f63726",
     "title": "| 2026高雄國際鋼雕藝術節｜SUPER STAGE",
     "start": "2026-10-23",
