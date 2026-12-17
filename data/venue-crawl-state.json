@@ -260,17 +260,28 @@
       "https://www.songshanculturalpark.org/exhibition/activity/4dc180b1-fca1-4ac7-b075-1a9b057b1d85": {
         "id": "songshan-2b624111e8e7f3e2",
         "readAt": "2026-12-15T04:40:24+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/fba46c64-a460-41fe-bcec-c0910c62708d": {
+        "id": "songshan-99b3b2dac78814de",
+        "readAt": "2026-12-18T04:41:29+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/9cd58e0c-1038-49a2-9b23-d188924a9687": {
+        "id": "songshan-2656325dcb64f37a",
+        "readAt": "2026-12-18T04:41:29+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-17",
-      "attempted": [],
+      "date": "2026-12-18",
+      "attempted": [
+        "https://www.songshanculturalpark.org/exhibition/activity/fba46c64-a460-41fe-bcec-c0910c62708d",
+        "https://www.songshanculturalpark.org/exhibition/activity/9cd58e0c-1038-49a2-9b23-d188924a9687"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-17",
-    "listedPages": 16,
+    "listReadAt": "2026-12-18",
+    "listedPages": 18,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -546,19 +557,23 @@
       "https://www.huashan1914.com/exhibition/%20Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83": {
         "id": "huashan-9f67fe66e699778c",
         "readAt": "2026-12-17T04:40:32+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/MrDonothingin%E8%8F%AF%E5%B1%B11914": {
+        "id": "huashan-26e63d44a6a846a8",
+        "readAt": "2026-12-18T04:41:29+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "attempted": [
-        "https://www.huashan1914.com/exhibition/%20Jo%20Malone%20London%20Gift%20man%20%E8%81%96%E8%AA%95%E5%BF%AB%E9%96%83"
+        "https://www.huashan1914.com/exhibition/MrDonothingin%E8%8F%AF%E5%B1%B11914"
       ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-17",
-    "listedPages": 10,
+    "listReadAt": "2026-12-18",
+    "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "pier2": {
@@ -689,13 +704,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-17",
+    "listReadAt": "2026-12-18",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }

@@ -44100,60 +44100,1046 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2130213046167642113": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "《題外之音》陳璟岳2027鋼琴獨奏會",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-30",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$500–800",
+          "saleAt": "2026-12-16T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130909505752645633": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【2027 TSO推廣系列】第16屆明日之星優勝者音樂會",
+          "venue": "臺北市中山堂中正廳",
+          "address": "臺北市 中正區延平南路98號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-16",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-21T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131222525745807361": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "2027富內爾鋼琴獨奏會臺灣首演",
+          "venue": "衛武營國家藝術文化中心表演廳",
+          "address": "高雄市 鳳山區三多一路1號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-03-15",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$680–2,400",
+          "saleAt": "2026-12-18T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131286463430504449": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "風景無界",
+          "venue": "功學社音樂廳",
+          "address": "新北市 蘆洲區中山二路162號2樓",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$500",
+          "saleAt": "2026-12-17T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131307253993910273": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《八歲 K9》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-08",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131308135160463361": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《蒼穹之聲》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-14",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131308568142331905": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《翠湖》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-17",
+              "time": "16:10"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131309024306446337": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《觸電》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-13",
+              "time": "19:00"
+            },
+            {
+              "date": "2027-01-23",
+              "time": "16:30"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131309596764680193": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《逆轉上半場》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-01",
+              "time": "16:20"
+            },
+            {
+              "date": "2027-02-11",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131310311494725633": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《NO GOOD！歐吉桑》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-01",
+              "time": "14:00"
+            },
+            {
+              "date": "2027-01-15",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131311226133258241": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《金童》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-03",
+              "time": "14:00"
+            },
+            {
+              "date": "2027-01-21",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131311795365658625": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《突破：三千米的泳氣》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-16",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-02-17",
+              "time": "18:40"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131312531677487105": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《美味午餐大作戰：進修熱血之旅》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-04",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-02-24",
+              "time": "18:50"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131313335094718465": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《跨界人生》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-02",
+              "time": "16:20"
+            },
+            {
+              "date": "2027-01-27",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131317436535091201": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《那些山教我的事》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-29",
+              "time": "18:30"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "13:30"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131318360635973633": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《尋找雨果》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-07",
+              "time": "19:00"
+            },
+            {
+              "date": "2027-02-12",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131319035521544193": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《逆轉美國夢》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-10",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-02-10",
+              "time": "16:20"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131319581344448513": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "鼓童One Earth Tour 2027：Luminance台灣ツアー",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-24",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600–3,800",
+          "saleAt": "2026-12-17T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131321340754374657": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《花綠青綻放之時》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-24",
+              "time": "16:20"
+            },
+            {
+              "date": "2027-02-03",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131322811384672257": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《年會不能停！》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-03",
+              "time": "16:10"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131323381744910336": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《長安的荔枝》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-30",
+              "time": "16:00"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "16:30"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132361957932724225": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《年會不能停！2》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-04",
+              "time": "16:10"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132362745479127041": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《OMG！阿媽有喜》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-08",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132363207657508865": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《老婆，我愛你》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-09",
+              "time": "13:30"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132363625042718720": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《夜王》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-07",
+              "time": "16:00"
+            },
+            {
+              "date": "2027-02-25",
+              "time": "18:30"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132364137988055041": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《Last Manー全盲搜查官ー劇場版》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-08",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-02-26",
+              "time": "18:40"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132364707221852161": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《讓子彈飛 全新4K修復版》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "16:20"
+            },
+            {
+              "date": "2027-02-10",
+              "time": "13:30"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132365376303050753": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《馬屁王》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-06",
+              "time": "18:50"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132365918725591041": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《愛情城事》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-14",
+              "time": "16:10"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132366573720174592": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《韓幗起義》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-22",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132367202329415681": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《幕然回首》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-28",
+              "time": "19:00"
+            },
+            {
+              "date": "2027-02-19",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132367889175543808": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《最親愛的陌生人》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-02-13",
+              "time": "16:20"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "16:20"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132371446207541249": {
+        "readAt": "2026-12-18",
+        "facts": {
+          "title": "【府中15】紀錄片放映院《河粉之香》",
+          "venue": "府中15",
+          "address": "新北市 板橋區府中路15號B1",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-01-20",
+              "time": "18:50"
+            }
+          ],
+          "price": "NT$20",
+          "saleAt": "2026-12-20T11:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 738,
+    "listed": 768,
     "dailyBudget": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "attempted": [
-        "https://www.opentix.life/event/2121577100754407424",
-        "https://www.opentix.life/event/2121596134416351233",
-        "https://www.opentix.life/event/2127677588953608193",
-        "https://www.opentix.life/event/2127680127862288385",
-        "https://www.opentix.life/event/2128052496598548481",
-        "https://www.opentix.life/event/2128298111040196609",
-        "https://www.opentix.life/event/2128299119921963009",
-        "https://www.opentix.life/event/2128299934658703361",
-        "https://www.opentix.life/event/2128300428616114176",
-        "https://www.opentix.life/event/2128305017791430657",
-        "https://www.opentix.life/event/2128305526738100225",
-        "https://www.opentix.life/event/2128306941572648961",
-        "https://www.opentix.life/event/2128770710823485441",
-        "https://www.opentix.life/event/2129770899267354624",
-        "https://www.opentix.life/event/2129771587038330881",
-        "https://www.opentix.life/event/2129772032325025793",
-        "https://www.opentix.life/event/2129772624585732097",
-        "https://www.opentix.life/event/2129773221109616641",
-        "https://www.opentix.life/event/2129774180384509953",
-        "https://www.opentix.life/event/2129778666356215808",
-        "https://www.opentix.life/event/2129779216492310529",
-        "https://www.opentix.life/event/2129779747119484929",
-        "https://www.opentix.life/event/2129780309107515393",
-        "https://www.opentix.life/event/2129821762641072129",
-        "https://www.opentix.life/event/2129823243557539841",
-        "https://www.opentix.life/event/2129823745727574017",
-        "https://www.opentix.life/event/2129824161911767041",
-        "https://www.opentix.life/event/2129824859285184512",
-        "https://www.opentix.life/event/2129826090896257025",
-        "https://www.opentix.life/event/2129826927005507585",
-        "https://www.opentix.life/event/2129827449322184705",
-        "https://www.opentix.life/event/2129828765031972865",
-        "https://www.opentix.life/event/2129830404326187008",
-        "https://www.opentix.life/event/2129831700052156417",
-        "https://www.opentix.life/event/2129832540567900161",
-        "https://www.opentix.life/event/2129833024460558337",
-        "https://www.opentix.life/event/2130868172757385216",
-        "https://www.opentix.life/event/2130915251407732737",
-        "https://www.opentix.life/event/2132385576023711745"
+        "https://www.opentix.life/event/2130213046167642113",
+        "https://www.opentix.life/event/2130909505752645633",
+        "https://www.opentix.life/event/2131222525745807361",
+        "https://www.opentix.life/event/2131286463430504449",
+        "https://www.opentix.life/event/2131307253993910273",
+        "https://www.opentix.life/event/2131308135160463361",
+        "https://www.opentix.life/event/2131308568142331905",
+        "https://www.opentix.life/event/2131309024306446337",
+        "https://www.opentix.life/event/2131309596764680193",
+        "https://www.opentix.life/event/2131310311494725633",
+        "https://www.opentix.life/event/2131311226133258241",
+        "https://www.opentix.life/event/2131311795365658625",
+        "https://www.opentix.life/event/2131312531677487105",
+        "https://www.opentix.life/event/2131313335094718465",
+        "https://www.opentix.life/event/2131317436535091201",
+        "https://www.opentix.life/event/2131318360635973633",
+        "https://www.opentix.life/event/2131319035521544193",
+        "https://www.opentix.life/event/2131319581344448513",
+        "https://www.opentix.life/event/2131321340754374657",
+        "https://www.opentix.life/event/2131322811384672257",
+        "https://www.opentix.life/event/2131323381744910336",
+        "https://www.opentix.life/event/2132361957932724225",
+        "https://www.opentix.life/event/2132362745479127041",
+        "https://www.opentix.life/event/2132363207657508865",
+        "https://www.opentix.life/event/2132363625042718720",
+        "https://www.opentix.life/event/2132364137988055041",
+        "https://www.opentix.life/event/2132364707221852161",
+        "https://www.opentix.life/event/2132365376303050753",
+        "https://www.opentix.life/event/2132365918725591041",
+        "https://www.opentix.life/event/2132366573720174592",
+        "https://www.opentix.life/event/2132367202329415681",
+        "https://www.opentix.life/event/2132367889175543808",
+        "https://www.opentix.life/event/2132371446207541249"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 39,
+    "dailyBudgetUsed": 33,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-17",
+    "sitemapReadAt": "2026-12-18",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }
