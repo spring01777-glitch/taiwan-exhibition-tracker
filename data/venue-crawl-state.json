@@ -268,20 +268,28 @@
       "https://www.songshanculturalpark.org/exhibition/activity/9cd58e0c-1038-49a2-9b23-d188924a9687": {
         "id": "songshan-2656325dcb64f37a",
         "readAt": "2026-12-18T04:41:29+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5": {
+        "id": "songshan-06dc8394e37861a1",
+        "readAt": "2026-12-19T04:41:12+08:00"
+      },
+      "https://www.songshanculturalpark.org/exhibition/activity/93467495-eb6f-442c-8b0a-936bba45f0c4": {
+        "id": "songshan-c8a8c2c997cad48a",
+        "readAt": "2026-12-19T04:41:12+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "attempted": [
-        "https://www.songshanculturalpark.org/exhibition/activity/fba46c64-a460-41fe-bcec-c0910c62708d",
-        "https://www.songshanculturalpark.org/exhibition/activity/9cd58e0c-1038-49a2-9b23-d188924a9687"
+        "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
+        "https://www.songshanculturalpark.org/exhibition/activity/93467495-eb6f-442c-8b0a-936bba45f0c4"
       ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-18",
-    "listedPages": 18,
+    "listReadAt": "2026-12-19",
+    "listedPages": 19,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
   "huashan": {
@@ -564,15 +572,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-18",
-      "attempted": [
-        "https://www.huashan1914.com/exhibition/MrDonothingin%E8%8F%AF%E5%B1%B11914"
-      ],
+      "date": "2026-12-19",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-18",
+    "listReadAt": "2026-12-19",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -704,13 +710,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-18",
+    "listReadAt": "2026-12-19",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }

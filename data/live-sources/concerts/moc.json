@@ -27,7 +27,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺東縣的演唱會，演出地點為臺東縣立體育館。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -54,7 +54,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -81,7 +81,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -108,7 +108,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "changed",
       "summary": "新北市的演唱會，演出地點為新北市五股工商展覽中心。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": [
         {
           "at": "2026-11-17T06:45:25+08:00",
@@ -151,7 +151,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -178,7 +178,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -209,7 +209,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -236,7 +236,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "地區未公布的演唱會，演出地點為《我們在一起了，說自家的故事⋯⋯》音樂會。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -263,34 +263,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "高雄市的演唱會，演出地點為高雄流行音樂中心 海音館。",
-      "verifiedAt": "2026-12-17",
-      "revisions": []
-    },
-    {
-      "id": "9fafc0df61440bcc251f",
-      "source": "moc",
-      "sourceUid": "6b11285e26b3245efc7538eb",
-      "title": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL韓啦限定互動真人秀",
-      "performers": "",
-      "region": "臺北市",
-      "venue": "WESTAR",
-      "address": "臺北市萬華區漢中街116號8樓",
-      "sessions": [
-        {
-          "date": "2027-01-17",
-          "time": "14:00"
-        }
-      ],
-      "price": "1999",
-      "saleAt": null,
-      "saleNote": "開賣時間來源未提供；請至官方確認。",
-      "ticketStatus": "來源未提供即時售票狀態",
-      "ticketUrl": null,
-      "ticketVerifiedAt": null,
-      "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
-      "summary": "臺北市的演唱會，演出地點為WESTAR。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
     },
     {
@@ -317,8 +290,36 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "桃園市的演唱會，演出地點為桃園市立綜合體育館。",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-19",
       "revisions": []
+    },
+    {
+      "id": "9fafc0df61440bcc251f",
+      "source": "moc",
+      "sourceUid": "6b11285e26b3245efc7538eb",
+      "title": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL韓啦限定互動真人秀",
+      "performers": "",
+      "region": "臺北市",
+      "venue": "WESTAR",
+      "address": "臺北市萬華區漢中街116號8樓",
+      "sessions": [
+        {
+          "date": "2027-01-17",
+          "time": "14:00"
+        }
+      ],
+      "price": "1999",
+      "saleAt": null,
+      "saleNote": "開賣時間來源未提供；請至官方確認。",
+      "ticketStatus": "來源未提供即時售票狀態",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "sourceUrl": "https://data.gov.tw/dataset/6013",
+      "status": "unconfirmed",
+      "summary": "臺北市的演唱會，演出地點為WESTAR。",
+      "verifiedAt": "2026-12-17",
+      "revisions": [],
+      "statusNote": "來源本次未列出，保留原資料；不代表取消，請向官方確認。"
     },
     {
       "id": "02251beb7baba08b5f4e",
@@ -540,21 +541,21 @@
   "status": {
     "name": "文化部・演唱會",
     "url": "https://data.gov.tw/dataset/6013",
-    "checkedAt": "2026-12-17T04:41:51+08:00",
-    "lastSuccess": "2026-12-17T04:41:51+08:00",
+    "checkedAt": "2026-12-19T04:41:52+08:00",
+    "lastSuccess": "2026-12-19T04:41:52+08:00",
     "id": "moc",
     "status": "ok",
-    "message": "授權 JSON 解析完成；納入 11 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",
-    "discovered": 10,
-    "included": 9,
+    "message": "授權 JSON 解析完成；納入 10 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",
+    "discovered": 9,
+    "included": 8,
     "excluded": 1,
     "pending": 0,
     "failed": 0,
     "reasons": {
-      "CONCERT_EVIDENCE": 9,
+      "CONCERT_EVIDENCE": 8,
       "FAN_MEETING_OR_UPGRADE": 1
     },
-    "eventCount": 11,
+    "eventCount": 10,
     "coverageComplete": false,
     "scope": "文化部 category 17 單次授權 JSON；不代表全台完整目錄",
     "pagesVisited": 1,
