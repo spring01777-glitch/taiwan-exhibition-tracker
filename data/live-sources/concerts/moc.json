@@ -27,7 +27,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺東縣的演唱會，演出地點為臺東縣立體育館。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -54,7 +54,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -81,7 +81,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -108,7 +108,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "changed",
       "summary": "新北市的演唱會，演出地點為新北市五股工商展覽中心。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": [
         {
           "at": "2026-11-17T06:45:25+08:00",
@@ -151,7 +151,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -178,7 +178,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -192,10 +192,6 @@
       "address": "臺北市信義區信義路五段一號",
       "sessions": [
         {
-          "date": "2026-12-19",
-          "time": "19:00"
-        },
-        {
           "date": "2026-12-20",
           "time": "19:00"
         }
@@ -207,10 +203,26 @@
       "ticketUrl": null,
       "ticketVerifiedAt": null,
       "sourceUrl": "https://data.gov.tw/dataset/6013",
-      "status": "scheduled",
+      "status": "changed",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-12-19",
-      "revisions": []
+      "verifiedAt": "2026-12-20",
+      "revisions": [
+        {
+          "at": "2026-12-20T04:41:58+08:00",
+          "note": "來源場次日期或時間異動，請確認官方公告。",
+          "previousSessions": [
+            {
+              "date": "2026-12-19",
+              "time": "19:00"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "19:00"
+            }
+          ]
+        }
+      ],
+      "statusNote": "來源日期／時間已變更，是否正式改期請確認官方公告。"
     },
     {
       "id": "5f948d728d9c2eb9fb23",
@@ -236,7 +248,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "地區未公布的演唱會，演出地點為《我們在一起了，說自家的故事⋯⋯》音樂會。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -263,7 +275,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "高雄市的演唱會，演出地點為高雄流行音樂中心 海音館。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -290,7 +302,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "桃園市的演唱會，演出地點為桃園市立綜合體育館。",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "revisions": []
     },
     {
@@ -541,8 +553,8 @@
   "status": {
     "name": "文化部・演唱會",
     "url": "https://data.gov.tw/dataset/6013",
-    "checkedAt": "2026-12-19T04:41:52+08:00",
-    "lastSuccess": "2026-12-19T04:41:52+08:00",
+    "checkedAt": "2026-12-20T04:41:58+08:00",
+    "lastSuccess": "2026-12-20T04:41:58+08:00",
     "id": "moc",
     "status": "ok",
     "message": "授權 JSON 解析完成；納入 10 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",

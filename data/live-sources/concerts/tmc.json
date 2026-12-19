@@ -461,7 +461,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "a55cf05a75f6b9f6356c",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -620,7 +620,7 @@
       ],
       "source": "tmc",
       "id": "bf9b05209cb7bf7a2e56",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -656,7 +656,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "335c6af49d98706e22d4",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -692,7 +692,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "8b57581e4e680f0ca4d4",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -728,7 +728,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "36061a17005812252629",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -768,7 +768,7 @@
       "revisions": [],
       "source": "tmc",
       "id": "839eebac8e8e24099a6b",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "sourceRefs": [
         {
           "source": "tmc",
@@ -782,26 +782,26 @@
     "id": "tmc",
     "name": "臺北流行音樂中心官方活動資料",
     "url": "https://www.tmc.taipei/",
-    "checkedAt": "2026-12-19T04:41:23+08:00",
+    "checkedAt": "2026-12-20T04:41:40+08:00",
     "mode": "daily-crawl",
-    "discovered": 10,
-    "included": 7,
+    "discovered": 9,
+    "included": 6,
     "excluded": 3,
     "pending": 0,
     "failed": 0,
     "reasons": {
       "OTHER_REVIEWED_FORMAT": 3,
-      "OFFICIAL_REVIEWED_FORMAT": 7
+      "OFFICIAL_REVIEWED_FORMAT": 6
     },
     "coverageComplete": false,
     "scope": "北流官網「最近活動」公開頁；長日期區間不推定場次",
-    "pagesVisited": 8,
+    "pagesVisited": 7,
     "expectedPages": null,
-    "reviewedAt": "2026-12-19",
+    "reviewedAt": "2026-12-20",
     "status": "ok",
-    "lastSuccess": "2026-12-19T04:41:23+08:00",
-    "lastSuccessfulIncluded": 7,
-    "message": "每日公開資料自動更新完成；納入 7 筆，待分類 0 筆；不代表完整目錄。",
+    "lastSuccess": "2026-12-20T04:41:40+08:00",
+    "lastSuccessfulIncluded": 6,
+    "message": "每日公開資料自動更新完成；納入 6 筆，待分類 0 筆；不代表完整目錄。",
     "retainedEventCount": 17
   },
   "records": [

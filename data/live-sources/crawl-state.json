@@ -46567,27 +46567,17 @@
       }
     },
     "pendingPages": 0,
-    "listed": 768,
+    "listed": 741,
     "dailyBudget": {
-      "date": "2026-12-19",
-      "attempted": [
-        "https://www.opentix.life/event/2123268647635849217",
-        "https://www.opentix.life/event/2127282827640373249",
-        "https://www.opentix.life/event/2130491599501484032",
-        "https://www.opentix.life/event/2130852817686892545",
-        "https://www.opentix.life/event/2130945746523111425",
-        "https://www.opentix.life/event/2132298755651858432",
-        "https://www.opentix.life/event/2132678887098392577",
-        "https://www.opentix.life/event/2132690467828137985",
-        "https://www.opentix.life/event/2132743161298657281"
-      ],
+      "date": "2026-12-20",
+      "attempted": [],
       "reserved": 0
     },
-    "dailyBudgetUsed": 9,
+    "dailyBudgetUsed": 0,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-19",
+    "sitemapReadAt": "2026-12-20",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

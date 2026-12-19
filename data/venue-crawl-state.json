@@ -279,16 +279,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-19",
-      "attempted": [
-        "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
-        "https://www.songshanculturalpark.org/exhibition/activity/93467495-eb6f-442c-8b0a-936bba45f0c4"
-      ],
+      "date": "2026-12-20",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-19",
+    "listReadAt": "2026-12-20",
     "listedPages": 19,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -572,13 +569,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-19",
+    "listReadAt": "2026-12-20",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -710,13 +707,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-19",
+    "listReadAt": "2026-12-20",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }
