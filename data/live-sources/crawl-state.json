@@ -46564,20 +46564,62 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2128663059736145921": {
+        "readAt": "2026-12-21",
+        "facts": {
+          "title": "小城小故事劇場《回家好嗎》",
+          "venue": "牯嶺街小劇場一樓實驗劇場",
+          "address": "臺北市 中正區牯嶺街5巷2號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-26",
+              "time": "18:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "18:30"
+            },
+            {
+              "date": "2027-03-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$1,000–2,000",
+          "saleAt": "2026-12-20T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 741,
+    "listed": 691,
     "dailyBudget": {
-      "date": "2026-12-20",
-      "attempted": [],
+      "date": "2026-12-21",
+      "attempted": [
+        "https://www.opentix.life/event/2128663059736145921"
+      ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 0,
+    "dailyBudgetUsed": 1,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-20",
+    "sitemapReadAt": "2026-12-21",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

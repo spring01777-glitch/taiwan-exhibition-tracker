@@ -279,13 +279,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-20",
+    "listReadAt": "2026-12-21",
     "listedPages": 19,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -566,16 +566,37 @@
       "https://www.huashan1914.com/exhibition/MrDonothingin%E8%8F%AF%E5%B1%B11914": {
         "id": "huashan-26e63d44a6a846a8",
         "readAt": "2026-12-18T04:41:29+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E3%80%8CChiikawa%20Clinic%E3%80%8D%E8%8F%AF%E5%B1%B1%E5%BF%AB%E9%96%83%E5%BA%97": {
+        "id": "huashan-90326a1dd83f0194",
+        "readAt": "2026-12-21T04:42:08+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/DOGA": {
+        "id": "huashan-2d80908c968884cd",
+        "readAt": "2026-12-21T04:42:08+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E5%88%BB%E5%BA%A6%E5%B1%95": {
+        "id": "huashan-9bd0e092aca0b441",
+        "readAt": "2026-12-21T04:42:08+08:00"
+      },
+      "https://www.huashan1914.com/exhibition/%E6%9C%AA%E4%BE%86%E5%B8%82%20X%20%20FILTER017": {
+        "id": "huashan-a168d8712ea883d7",
+        "readAt": "2026-12-21T04:42:08+08:00"
       }
     },
     "dailyBudget": {
-      "date": "2026-12-20",
-      "attempted": [],
+      "date": "2026-12-21",
+      "attempted": [
+        "https://www.huashan1914.com/exhibition/%E3%80%8CChiikawa%20Clinic%E3%80%8D%E8%8F%AF%E5%B1%B1%E5%BF%AB%E9%96%83%E5%BA%97",
+        "https://www.huashan1914.com/exhibition/DOGA",
+        "https://www.huashan1914.com/exhibition/%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E5%88%BB%E5%BA%A6%E5%B1%95",
+        "https://www.huashan1914.com/exhibition/%E6%9C%AA%E4%BE%86%E5%B8%82%20X%20%20FILTER017"
+      ],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-20",
+    "listReadAt": "2026-12-21",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -707,14 +728,14 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-20",
-    "listedPages": 11,
+    "listReadAt": "2026-12-21",
+    "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }
 }
