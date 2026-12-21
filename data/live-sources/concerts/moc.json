@@ -27,7 +27,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺東縣的演唱會，演出地點為臺東縣立體育館。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": []
     },
     {
@@ -54,7 +54,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": []
     },
     {
@@ -81,7 +81,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺北市的演唱會，演出地點為台北國際會議中心大會堂。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": []
     },
     {
@@ -108,7 +108,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "changed",
       "summary": "新北市的演唱會，演出地點為新北市五股工商展覽中心。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": [
         {
           "at": "2026-11-17T06:45:25+08:00",
@@ -151,7 +151,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": []
     },
     {
@@ -178,7 +178,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "臺中市的演唱會，演出地點為台中中興大學惠蓀堂。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": []
     },
     {
@@ -205,7 +205,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "高雄市的演唱會，演出地點為高雄流行音樂中心 海音館。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": []
     },
     {
@@ -232,7 +232,7 @@
       "sourceUrl": "https://data.gov.tw/dataset/6013",
       "status": "scheduled",
       "summary": "桃園市的演唱會，演出地點為桃園市立綜合體育館。",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "revisions": []
     },
     {
@@ -553,8 +553,8 @@
   "status": {
     "name": "文化部・演唱會",
     "url": "https://data.gov.tw/dataset/6013",
-    "checkedAt": "2026-12-21T04:42:43+08:00",
-    "lastSuccess": "2026-12-21T04:42:43+08:00",
+    "checkedAt": "2026-12-22T04:41:38+08:00",
+    "lastSuccess": "2026-12-22T04:41:38+08:00",
     "id": "moc",
     "status": "ok",
     "message": "授權 JSON 解析完成；納入 8 個活動／場館，待分類 0 筆；不是全平台完整涵蓋。",

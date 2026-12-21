@@ -46604,22 +46604,199 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2122865922053967873": {
+        "readAt": "2026-12-22",
+        "facts": {
+          "title": "《那些ＯＯ沒說的話》",
+          "venue": "臺中國家歌劇院小劇場",
+          "address": "臺中市 西屯區惠來路二段101號",
+          "region": "臺中市",
+          "sessions": [
+            {
+              "date": "2027-03-07",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$800",
+          "saleAt": "2026-12-21T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2127300688057118721": {
+        "readAt": "2026-12-22",
+        "facts": {
+          "title": "2027國光劇團「微劇場」",
+          "venue": "臺灣戲曲中心小舞台",
+          "address": "臺北市 士林區文林路751號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-06",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$150",
+          "saleAt": "2026-12-23T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132380959905521665": {
+        "readAt": "2026-12-22",
+        "facts": {
+          "title": "娛人時代 X 暴羅WALK《人在江湖，不在家》重出江湖",
+          "venue": "桃園展演中心展演廳",
+          "address": "桃園市 桃園區中正路1188號",
+          "region": "桃園市",
+          "sessions": [
+            {
+              "date": "2027-02-20",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600–1,200",
+          "saleAt": "2026-12-23T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "excluded",
+              "OTHER_PERFORMANCE_FORMAT"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132750743720079361": {
+        "readAt": "2026-12-22",
+        "facts": {
+          "title": "臺日志怪偶戲《蓬萊歸舟》",
+          "venue": "牯嶺街小劇場一樓實驗劇場",
+          "address": "臺北市 中正區牯嶺街5巷2號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-12",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$500",
+          "saleAt": "2026-12-21T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133083069524402177": {
+        "readAt": "2026-12-22",
+        "facts": {
+          "title": "起身．飛行",
+          "venue": "臺中國家歌劇院小劇場",
+          "address": "臺中市 西屯區惠來路二段101號",
+          "region": "臺中市",
+          "sessions": [
+            {
+              "date": "2027-04-05",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$800–1,000",
+          "saleAt": "2026-12-21T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133115911394484224": {
+        "readAt": "2026-12-22",
+        "facts": {
+          "title": "聲聲不息，樂活青春—2027師友聯合音樂會",
+          "venue": "台北生技園區多功能廳",
+          "address": "臺北市 南港區忠孝東路七段508號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-17",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$600–1,500",
+          "saleAt": "2026-12-21T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 691,
+    "listed": 690,
     "dailyBudget": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "attempted": [
-        "https://www.opentix.life/event/2128663059736145921"
+        "https://www.opentix.life/event/2122865922053967873",
+        "https://www.opentix.life/event/2127300688057118721",
+        "https://www.opentix.life/event/2132380959905521665",
+        "https://www.opentix.life/event/2132750743720079361",
+        "https://www.opentix.life/event/2133083069524402177",
+        "https://www.opentix.life/event/2133115911394484224"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 1,
+    "dailyBudgetUsed": 6,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-21",
+    "sitemapReadAt": "2026-12-22",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

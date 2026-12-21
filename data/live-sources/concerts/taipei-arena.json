@@ -640,7 +640,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "29127a5f83ff718586f3",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -720,7 +720,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "2fabf8806ab62af0a1e5",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -779,7 +779,7 @@
       ],
       "source": "taipei-arena",
       "id": "110598bc656f0025a748",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -855,7 +855,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "1b405c309ac80b159d86",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -891,12 +891,52 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "6751c8546ce26dfc8749",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-22",
       "sourceRefs": [
         {
           "source": "taipei-arena",
           "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C3E11509C9FDB6BA",
           "id": "6751c8546ce26dfc8749"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=7FF9FB2C7E7DD12E",
+      "title": "台新銀行 冠名贊助 徐佳瑩「人為什麼要唱歌」巡迴演唱會 台北場",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "臺北小巨蛋",
+      "address": "臺北市松山區南京東路四段2號",
+      "sessions": [
+        {
+          "date": "2027-04-24",
+          "time": "19:00"
+        },
+        {
+          "date": "2027-04-25",
+          "time": "17:00"
+        }
+      ],
+      "price": "4,580 / 4,280 / 3,680 / 3,280 / 3,080 / 2,480 / 2,080 / 1,880 / 800",
+      "saleAt": null,
+      "saleNote": "售票系統：Ibon 售票；開賣時間請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [],
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為臺北小巨蛋。",
+      "sourceUrl": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=7FF9FB2C7E7DD12E",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "taipei-arena",
+      "id": "2bad928d8e5cdd66c7a3",
+      "verifiedAt": "2026-12-22",
+      "sourceRefs": [
+        {
+          "source": "taipei-arena",
+          "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=7FF9FB2C7E7DD12E",
+          "id": "2bad928d8e5cdd66c7a3"
         }
       ]
     }
@@ -905,27 +945,27 @@
     "id": "taipei-arena",
     "name": "臺北小巨蛋官方活動資料",
     "url": "https://www.arena.taipei/",
-    "checkedAt": "2026-12-21T04:42:26+08:00",
+    "checkedAt": "2026-12-22T04:41:15+08:00",
     "mode": "daily-crawl",
-    "discovered": 7,
-    "included": 5,
+    "discovered": 8,
+    "included": 6,
     "excluded": 0,
     "pending": 2,
     "failed": 0,
     "reasons": {
-      "CONCERT_EVIDENCE": 5,
+      "CONCERT_EVIDENCE": 6,
       "INSUFFICIENT_CONCERT_EVIDENCE": 2
     },
     "coverageComplete": false,
     "scope": "臺北小巨蛋「已公開(售票/派票)活動」政府開放資料 JSON",
     "pagesVisited": 1,
     "expectedPages": null,
-    "reviewedAt": "2026-12-21",
+    "reviewedAt": "2026-12-22",
     "status": "ok",
-    "lastSuccess": "2026-12-21T04:42:26+08:00",
-    "lastSuccessfulIncluded": 5,
-    "message": "每日公開資料自動更新完成；納入 5 筆，待分類 2 筆；不代表完整目錄。",
-    "retainedEventCount": 16
+    "lastSuccess": "2026-12-22T04:41:15+08:00",
+    "lastSuccessfulIncluded": 6,
+    "message": "每日公開資料自動更新完成；納入 6 筆，待分類 2 筆；不代表完整目錄。",
+    "retainedEventCount": 17
   },
   "records": [
     {
