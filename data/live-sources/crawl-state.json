@@ -46776,27 +46776,108 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2130480989465182209": {
+        "readAt": "2026-12-23",
+        "facts": {
+          "title": "娜麓灣樂舞劇團《paqeneqenetju aken 記得我》",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市 士林區文林路751號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-06",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$0",
+          "saleAt": "2026-12-22T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2131338862893805569": {
+        "readAt": "2026-12-23",
+        "facts": {
+          "title": "高雄市青少年交響樂團國中團/高雄市立新興高中音樂班2027年度音樂會",
+          "venue": "衛武營國家藝術文化中心音樂廳",
+          "address": "高雄市 鳳山區三多一路1號",
+          "region": "高雄市",
+          "sessions": [
+            {
+              "date": "2027-02-22",
+              "time": "19:00"
+            }
+          ],
+          "price": "NT$300–600",
+          "saleAt": "2026-12-22T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132389663891628032": {
+        "readAt": "2026-12-23",
+        "facts": {
+          "title": "2027台南應用科技大學舞蹈系畢業製作『身之彼岸』",
+          "venue": "臺中市中山堂",
+          "address": "臺中市 北區學士路98號",
+          "region": "臺中市",
+          "sessions": [
+            {
+              "date": "2027-04-01",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–800",
+          "saleAt": "2026-12-22T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
     "listed": 690,
     "dailyBudget": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "attempted": [
-        "https://www.opentix.life/event/2122865922053967873",
-        "https://www.opentix.life/event/2127300688057118721",
-        "https://www.opentix.life/event/2132380959905521665",
-        "https://www.opentix.life/event/2132750743720079361",
-        "https://www.opentix.life/event/2133083069524402177",
-        "https://www.opentix.life/event/2133115911394484224"
+        "https://www.opentix.life/event/2130480989465182209",
+        "https://www.opentix.life/event/2131338862893805569",
+        "https://www.opentix.life/event/2132389663891628032"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 6,
+    "dailyBudgetUsed": 3,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-22",
+    "sitemapReadAt": "2026-12-23",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }
