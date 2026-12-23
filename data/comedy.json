@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timezone": "Asia/Taipei",
-  "updatedAt": "2026-12-23T04:42:00+08:00",
+  "updatedAt": "2026-12-24T04:42:19+08:00",
   "events": [
     {
       "id": "manual-lan-1008",
@@ -3180,7 +3180,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "52ca097d540e73a137c7",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3228,7 +3228,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "dd215d70f82db1b31827",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3276,7 +3276,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "7af6544edcc894966e1e",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3324,7 +3324,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2cd4108a1ee80db57a01",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3852,7 +3852,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "ea845922270c1b7bee95",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3900,7 +3900,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "1c38d5bb5b6fe4ad18a5",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3948,7 +3948,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2fc67a544c759fe7eca0",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3996,7 +3996,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "d8b84e6e306d6c327d35",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4727,7 +4727,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "36b9c8bc0d1dc988d106",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4823,7 +4823,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "983d3cb6af624fc97004",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4881,6 +4881,102 @@
       ]
     },
     {
+      "sourceUid": "https://comedyclub.kktix.cc/events/taipeicomedylive0129",
+      "title": "【1/29】TAIPEI COMEDY LIVE!!!",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "Comedy Plus 卡米地＋",
+      "address": "北市中山區復興北路480號",
+      "sessions": [
+        {
+          "date": "2027-01-29",
+          "time": "20:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/taipeicomedylive0129",
+          "checkedAt": "2026-12-24",
+          "sessions": [
+            {
+              "date": "2027-01-29",
+              "time": "20:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為Comedy Plus 卡米地＋。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/taipeicomedylive0129",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "5404e227d03795f9d665",
+      "verifiedAt": "2026-12-24",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/taipeicomedylive0129",
+          "id": "5404e227d03795f9d665"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/ichibanvol9",
+      "title": "《笑話一番炸》單口喜劇拼盤秀 Vol.9",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "Comedy Plus 卡米地＋",
+      "address": "北市中山區復興北路480號",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "20:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/ichibanvol9",
+          "checkedAt": "2026-12-24",
+          "sessions": [
+            {
+              "date": "2027-01-23",
+              "time": "20:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為Comedy Plus 卡米地＋。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/ichibanvol9",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "0e11013b067974c45ef4",
+      "verifiedAt": "2026-12-24",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/ichibanvol9",
+          "id": "0e11013b067974c45ef4"
+        }
+      ]
+    },
+    {
       "sourceUid": "https://strnetwork.kktix.cc/events/7ef1b31f",
       "title": "LIVE IN ASIA JASON CHENY TAIPEI 2027",
       "performers": null,
@@ -4925,6 +5021,86 @@
           "source": "satire",
           "sourceUid": "https://strnetwork.kktix.cc/events/7ef1b31f",
           "id": "c0220a4b0430dc9991b5"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://www.opentix.life/event/2133437060363190273",
+      "title": "複象公場《打人的狗》年度優選作品 2027 回歸加演",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "牯嶺街小劇場一樓實驗劇場",
+      "address": "臺北市 中正區牯嶺街5巷2號",
+      "sessions": [
+        {
+          "date": "2027-03-05",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "19:30"
+        }
+      ],
+      "price": "NT$1,000",
+      "saleAt": "2026-12-23T12:00:00+08:00",
+      "saleNote": "開賣時間取自 OPENTIX 結構化資料；請以官方頁面為準。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "OPENTIX",
+          "url": "https://www.opentix.life/event/2133437060363190273",
+          "checkedAt": "2026-12-24",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "19:30"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為牯嶺街小劇場一樓實驗劇場。",
+      "sourceUrl": "https://www.opentix.life/event/2133437060363190273",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "opentix",
+      "id": "c2abb43176e115bcb5d3",
+      "verifiedAt": "2026-12-24",
+      "sourceRefs": [
+        {
+          "source": "opentix",
+          "sourceUid": "https://www.opentix.life/event/2133437060363190273",
+          "id": "c2abb43176e115bcb5d3"
         }
       ]
     },
@@ -5563,8 +5739,8 @@
     {
       "name": "文化部・綜藝（僅明確單口／脫口秀）",
       "url": "https://data.gov.tw/dataset/6009",
-      "checkedAt": "2026-12-23T04:42:00+08:00",
-      "lastSuccess": "2026-12-23T04:42:00+08:00",
+      "checkedAt": "2026-12-24T04:42:19+08:00",
+      "lastSuccess": "2026-12-24T04:42:19+08:00",
       "id": "moc",
       "status": "ok",
       "message": "授權 JSON 解析完成；納入 0 個活動／場館，待分類 1 筆；不是全平台完整涵蓋。",
@@ -5686,30 +5862,30 @@
       "id": "comedyclub",
       "name": "卡米地官方主辦目錄",
       "url": "https://comedyclub.kktix.cc/",
-      "checkedAt": "2026-12-23T04:41:40+08:00",
+      "checkedAt": "2026-12-24T04:41:50+08:00",
       "mode": "daily-crawl",
       "discovered": 100,
-      "included": 10,
-      "excluded": 46,
-      "pending": 44,
+      "included": 12,
+      "excluded": 37,
+      "pending": 51,
       "failed": 0,
       "reasons": {
-        "INSUFFICIENT_STANDUP_EVIDENCE": 44,
+        "INSUFFICIENT_STANDUP_EVIDENCE": 51,
         "OTHER_PERFORMANCE_FORMAT": 9,
-        "MULTIFIELD_STANDUP_EVIDENCE": 10,
-        "MULTI_DAY_PARENT_LISTING": 12,
-        "PAST_EVENT": 25
+        "MULTIFIELD_STANDUP_EVIDENCE": 12,
+        "MULTI_DAY_PARENT_LISTING": 11,
+        "PAST_EVENT": 17
       },
       "coverageComplete": false,
       "scope": "卡米地 KKTIX 主辦公開 events.json（最新100筆）；僅收明確單口／脫口秀，其餘待分類",
       "pagesVisited": 1,
       "expectedPages": null,
-      "reviewedAt": "2026-12-23",
+      "reviewedAt": "2026-12-24",
       "status": "ok",
-      "lastSuccess": "2026-12-23T04:41:40+08:00",
-      "lastSuccessfulIncluded": 10,
-      "message": "每日公開資料自動更新完成；納入 10 筆，待分類 44 筆；不代表完整目錄。",
-      "retainedEventCount": 75,
+      "lastSuccess": "2026-12-24T04:41:50+08:00",
+      "lastSuccessfulIncluded": 12,
+      "message": "每日公開資料自動更新完成；納入 12 筆，待分類 51 筆；不代表完整目錄。",
+      "retainedEventCount": 77,
       "verifiedScopes": [
         {
           "kind": "comedy",
@@ -5774,7 +5950,7 @@
       "id": "satire",
       "name": "薩泰爾官方主辦目錄",
       "url": "https://strnetwork.kktix.cc/",
-      "checkedAt": "2026-12-23T04:41:40+08:00",
+      "checkedAt": "2026-12-24T04:41:50+08:00",
       "mode": "daily-crawl",
       "discovered": 74,
       "included": 0,
@@ -5791,11 +5967,11 @@
       "pagesVisited": 1,
       "expectedPages": null,
       "status": "ok",
-      "lastSuccess": "2026-12-23T04:41:40+08:00",
+      "lastSuccess": "2026-12-24T04:41:50+08:00",
       "lastSuccessfulIncluded": 0,
       "message": "每日公開資料自動更新完成；納入 0 筆，待分類 4 筆；不代表完整目錄。",
       "retainedEventCount": 1,
-      "reviewedAt": "2026-12-23",
+      "reviewedAt": "2026-12-24",
       "verifiedScopes": [],
       "catalogTotal": null,
       "unreviewedCatalogItems": null,
@@ -5891,36 +6067,37 @@
       "id": "opentix",
       "name": "OPENTIX",
       "url": "https://www.opentix.life/",
-      "checkedAt": "2026-12-23T04:41:40+08:00",
+      "checkedAt": "2026-12-24T04:41:50+08:00",
       "mode": "daily-crawl",
-      "discovered": 638,
-      "included": 0,
-      "excluded": 83,
-      "pending": 555,
+      "discovered": 639,
+      "included": 1,
+      "excluded": 85,
+      "pending": 553,
       "failed": 0,
       "reasons": {
-        "INSUFFICIENT_STANDUP_EVIDENCE": 555,
-        "COURSE_OR_MUSICAL": 59,
+        "INSUFFICIENT_STANDUP_EVIDENCE": 553,
+        "COURSE_OR_MUSICAL": 61,
         "OTHER_PERFORMANCE_FORMAT": 19,
-        "NO_STRUCTURED_EVENT": 5
+        "NO_STRUCTURED_EVENT": 5,
+        "MULTIFIELD_STANDUP_EVIDENCE": 1
       },
       "coverageComplete": false,
       "scope": "OPENTIX 公開 sitemap 及活動頁 schema.org 場次；新增URL與未完成佇列優先；每日最多100次新活動頁嘗試，已讀URL不重抓；後續改期或取消不主動更新，不代表即時完整目錄",
-      "pagesVisited": 4,
+      "pagesVisited": 10,
       "expectedPages": null,
       "pendingPages": 0,
       "status": "ok",
-      "lastSuccess": "2026-12-23T04:41:40+08:00",
-      "lastSuccessfulIncluded": 0,
-      "message": "增量進度：當日活動頁額度 3/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
-      "retainedEventCount": 0,
-      "listedPages": 690,
-      "reviewedAt": "2026-12-23",
-      "dailyBudgetUsed": 3,
+      "lastSuccess": "2026-12-24T04:41:50+08:00",
+      "lastSuccessfulIncluded": 1,
+      "message": "增量進度：當日活動頁額度 9/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
+      "retainedEventCount": 1,
+      "listedPages": 689,
+      "reviewedAt": "2026-12-24",
+      "dailyBudgetUsed": 9,
       "dailyLimit": 100,
       "dailyRefreshAttempts": 0,
-      "sitemapReadAt": "2026-12-23",
-      "budgetDate": "2026-12-23",
+      "sitemapReadAt": "2026-12-24",
+      "budgetDate": "2026-12-24",
       "dailyReserved": 0,
       "deferredDetailCount": 0,
       "verifiedScopes": [],

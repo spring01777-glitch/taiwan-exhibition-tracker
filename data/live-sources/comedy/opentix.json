@@ -2,41 +2,123 @@
   "schemaVersion": 1,
   "sourceId": "opentix",
   "kind": "comedy",
-  "events": [],
+  "events": [
+    {
+      "sourceUid": "https://www.opentix.life/event/2133437060363190273",
+      "title": "複象公場《打人的狗》年度優選作品 2027 回歸加演",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "牯嶺街小劇場一樓實驗劇場",
+      "address": "臺北市 中正區牯嶺街5巷2號",
+      "sessions": [
+        {
+          "date": "2027-03-05",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "14:30"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "19:30"
+        }
+      ],
+      "price": "NT$1,000",
+      "saleAt": "2026-12-23T12:00:00+08:00",
+      "saleNote": "開賣時間取自 OPENTIX 結構化資料；請以官方頁面為準。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "OPENTIX",
+          "url": "https://www.opentix.life/event/2133437060363190273",
+          "checkedAt": "2026-12-24",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "19:30"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為牯嶺街小劇場一樓實驗劇場。",
+      "sourceUrl": "https://www.opentix.life/event/2133437060363190273",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "opentix",
+      "id": "c2abb43176e115bcb5d3",
+      "verifiedAt": "2026-12-24",
+      "sourceRefs": [
+        {
+          "source": "opentix",
+          "sourceUid": "https://www.opentix.life/event/2133437060363190273",
+          "id": "c2abb43176e115bcb5d3"
+        }
+      ]
+    }
+  ],
   "status": {
     "id": "opentix",
     "name": "OPENTIX",
     "url": "https://www.opentix.life/",
-    "checkedAt": "2026-12-23T04:41:40+08:00",
+    "checkedAt": "2026-12-24T04:41:50+08:00",
     "mode": "daily-crawl",
-    "discovered": 638,
-    "included": 0,
-    "excluded": 83,
-    "pending": 555,
+    "discovered": 639,
+    "included": 1,
+    "excluded": 85,
+    "pending": 553,
     "failed": 0,
     "reasons": {
-      "INSUFFICIENT_STANDUP_EVIDENCE": 555,
-      "COURSE_OR_MUSICAL": 59,
+      "INSUFFICIENT_STANDUP_EVIDENCE": 553,
+      "COURSE_OR_MUSICAL": 61,
       "OTHER_PERFORMANCE_FORMAT": 19,
-      "NO_STRUCTURED_EVENT": 5
+      "NO_STRUCTURED_EVENT": 5,
+      "MULTIFIELD_STANDUP_EVIDENCE": 1
     },
     "coverageComplete": false,
     "scope": "OPENTIX 公開 sitemap 及活動頁 schema.org 場次；新增URL與未完成佇列優先；每日最多100次新活動頁嘗試，已讀URL不重抓；後續改期或取消不主動更新，不代表即時完整目錄",
-    "pagesVisited": 4,
+    "pagesVisited": 10,
     "expectedPages": null,
     "pendingPages": 0,
     "status": "ok",
-    "lastSuccess": "2026-12-23T04:41:40+08:00",
-    "lastSuccessfulIncluded": 0,
-    "message": "增量進度：當日活動頁額度 3/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
-    "retainedEventCount": 0,
-    "listedPages": 690,
-    "reviewedAt": "2026-12-23",
-    "dailyBudgetUsed": 3,
+    "lastSuccess": "2026-12-24T04:41:50+08:00",
+    "lastSuccessfulIncluded": 1,
+    "message": "增量進度：當日活動頁額度 9/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
+    "retainedEventCount": 1,
+    "listedPages": 689,
+    "reviewedAt": "2026-12-24",
+    "dailyBudgetUsed": 9,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
-    "sitemapReadAt": "2026-12-23",
-    "budgetDate": "2026-12-23",
+    "sitemapReadAt": "2026-12-24",
+    "budgetDate": "2026-12-24",
     "dailyReserved": 0,
     "deferredDetailCount": 0
   },

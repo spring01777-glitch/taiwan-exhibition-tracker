@@ -283,15 +283,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-23",
-      "attempted": [
-        "https://www.songshanculturalpark.org/exhibition/activity/83eaa0d6-e93a-466f-a228-82ee3ea550cc"
-      ],
+      "date": "2026-12-24",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-23",
+    "listReadAt": "2026-12-24",
     "listedPages": 16,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -603,15 +601,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-23",
-      "attempted": [
-        "https://www.huashan1914.com/exhibition/2026%E8%8F%AF%E5%B1%B1%E8%81%96%E8%AA%95%E6%9D%91%E5%A5%BD%E4%BA%8B%E5%9C%A8%E7%99%BC%E8%81%B2"
-      ],
+      "date": "2026-12-24",
+      "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-23",
+    "listReadAt": "2026-12-24",
     "listedPages": 11,
     "ordering": "new discoveries and backlog; official publication order unverified"
   },
@@ -743,13 +739,13 @@
       }
     },
     "dailyBudget": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "attempted": [],
       "reserved": 0
     },
     "pending": {},
     "completed": {},
-    "listReadAt": "2026-12-23",
+    "listReadAt": "2026-12-24",
     "listedPages": 10,
     "ordering": "new discoveries and backlog; official publication order unverified"
   }

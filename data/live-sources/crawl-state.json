@@ -46860,24 +46860,334 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2121238989653049345": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "小巨人絲竹樂團-經典系列【詩舞．初心】",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-16",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$300–1,200",
+          "saleAt": "2026-12-23T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2122623174025080833": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "民族舞劇《趙氏孤兒》",
+          "venue": "臺北表演藝術中心 大劇院",
+          "address": "臺北市 士林區劍潭路1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-25",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-02-26",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-02-27",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-02-27",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$1,200–5,800",
+          "saleAt": "2026-12-28T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2128428174397390848": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "少年國樂魔法師屏東藝遊Ⅲ—TCO少年國樂團2027屏東巡迴音樂會",
+          "venue": "屏東演藝廳音樂廳",
+          "address": "屏東縣 屏東市民生路4-17號",
+          "region": "屏東縣",
+          "sessions": [
+            {
+              "date": "2027-01-30",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-23T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2130221039289917441": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "艸創心演擊樂場《沒有耳朵的獅子？！》",
+          "venue": "文山劇場",
+          "address": "臺北市 文山區景文街32號，捷運景美站1號出口",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-26",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-27",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-28",
+              "time": "10:30"
+            },
+            {
+              "date": "2027-03-28",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$200",
+          "saleAt": "2026-12-30T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132402190702043137": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "2027男中音丁一憲獨唱會",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-01-30",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$800–1,200",
+          "saleAt": "2026-12-20T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2132747265509875713": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "2027朱宗慶打擊樂團第一季音樂會《聲之所向：穿越時光的脈動》",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-07",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600–2,500",
+          "saleAt": "2026-12-23T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133391811708891137": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "弓弦之音 林天吉陳倩芬二重奏",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-27",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$500",
+          "saleAt": "2026-12-23T15:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133437060363190273": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "複象公場《打人的狗》年度優選作品 2027 回歸加演",
+          "venue": "牯嶺街小劇場一樓實驗劇場",
+          "address": "臺北市 中正區牯嶺街5巷2號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$1,000",
+          "saleAt": "2026-12-23T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "included",
+              "MULTIFIELD_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2135185021995790337": {
+        "readAt": "2026-12-24",
+        "facts": {
+          "title": "2027臺灣戲曲藝術節：不貳偶劇《放羊記》",
+          "venue": "臺灣戲曲中心小表演廳",
+          "address": "臺北市 士林區文林路751號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-06-05",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-06-05",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-06-06",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$600",
+          "saleAt": "2027-01-04T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 690,
+    "listed": 689,
     "dailyBudget": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "attempted": [
-        "https://www.opentix.life/event/2130480989465182209",
-        "https://www.opentix.life/event/2131338862893805569",
-        "https://www.opentix.life/event/2132389663891628032"
+        "https://www.opentix.life/event/2121238989653049345",
+        "https://www.opentix.life/event/2122623174025080833",
+        "https://www.opentix.life/event/2128428174397390848",
+        "https://www.opentix.life/event/2130221039289917441",
+        "https://www.opentix.life/event/2132402190702043137",
+        "https://www.opentix.life/event/2132747265509875713",
+        "https://www.opentix.life/event/2133391811708891137",
+        "https://www.opentix.life/event/2133437060363190273",
+        "https://www.opentix.life/event/2135185021995790337"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 3,
+    "dailyBudgetUsed": 9,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-23",
+    "sitemapReadAt": "2026-12-24",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }
