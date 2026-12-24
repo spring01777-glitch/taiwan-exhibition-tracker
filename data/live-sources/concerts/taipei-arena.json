@@ -640,7 +640,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "29127a5f83ff718586f3",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -720,7 +720,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "2fabf8806ab62af0a1e5",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -779,7 +779,7 @@
       ],
       "source": "taipei-arena",
       "id": "110598bc656f0025a748",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -855,7 +855,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "1b405c309ac80b159d86",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -891,7 +891,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "6751c8546ce26dfc8749",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -931,7 +931,7 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "2bad928d8e5cdd66c7a3",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "taipei-arena",
@@ -967,12 +967,48 @@
       "revisions": [],
       "source": "taipei-arena",
       "id": "bb7f2683145a795599e3",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "taipei-arena",
           "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C2CAA065A8553949",
           "id": "bb7f2683145a795599e3"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=3C118735C1817040",
+      "title": "5566〈NEVER DIE 永不落幕〉巡迴演唱會",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "臺北小巨蛋",
+      "address": "臺北市松山區南京東路四段2號",
+      "sessions": [
+        {
+          "date": "2027-02-20",
+          "time": "17:56"
+        }
+      ],
+      "price": "5,566 / 4,656 / 3,856 / 2,856 / 1,856 / 756",
+      "saleAt": null,
+      "saleNote": "售票系統：KKTIX、FAMIPORT 連絡電話：【KKTIX 台灣客服中心】 客服電話:02-2752-2836 / 客服傳真:02-2777-3086；開賣時間請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [],
+      "status": "scheduled",
+      "summary": "臺北市的演唱會，演出地點為臺北小巨蛋。",
+      "sourceUrl": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=3C118735C1817040",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "taipei-arena",
+      "id": "fad12c5cd75235b7e2b3",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "taipei-arena",
+          "sourceUid": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=3C118735C1817040",
+          "id": "fad12c5cd75235b7e2b3"
         }
       ]
     }
@@ -981,27 +1017,27 @@
     "id": "taipei-arena",
     "name": "臺北小巨蛋官方活動資料",
     "url": "https://www.arena.taipei/",
-    "checkedAt": "2026-12-24T04:41:50+08:00",
+    "checkedAt": "2026-12-25T04:41:24+08:00",
     "mode": "daily-crawl",
-    "discovered": 9,
-    "included": 7,
+    "discovered": 10,
+    "included": 8,
     "excluded": 0,
     "pending": 2,
     "failed": 0,
     "reasons": {
-      "CONCERT_EVIDENCE": 7,
+      "CONCERT_EVIDENCE": 8,
       "INSUFFICIENT_CONCERT_EVIDENCE": 2
     },
     "coverageComplete": false,
     "scope": "臺北小巨蛋「已公開(售票/派票)活動」政府開放資料 JSON",
     "pagesVisited": 1,
     "expectedPages": null,
-    "reviewedAt": "2026-12-24",
+    "reviewedAt": "2026-12-25",
     "status": "ok",
-    "lastSuccess": "2026-12-24T04:41:50+08:00",
-    "lastSuccessfulIncluded": 7,
-    "message": "每日公開資料自動更新完成；納入 7 筆，待分類 2 筆；不代表完整目錄。",
-    "retainedEventCount": 18
+    "lastSuccess": "2026-12-25T04:41:24+08:00",
+    "lastSuccessfulIncluded": 8,
+    "message": "每日公開資料自動更新完成；納入 8 筆，待分類 2 筆；不代表完整目錄。",
+    "retainedEventCount": 19
   },
   "records": [
     {

@@ -47164,30 +47164,1258 @@
           },
           "cancelled": false
         }
+      },
+      "https://www.opentix.life/event/2110205973949997056": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "2027黃韶緹鋼琴獨奏會",
+          "venue": "臺中國家歌劇院小劇場",
+          "address": "臺中市 西屯區惠來路二段101號",
+          "region": "臺中市",
+          "sessions": [
+            {
+              "date": "2027-03-13",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$300",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2122159624194289665": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】大中華五洲園掌中戲團《七劍十三俠之御史判姻緣》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-11-13",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129209631979446272": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "MEn菲律賓男聲重唱團2027台灣音樂會",
+          "venue": "國家兩廳院演奏廳",
+          "address": "臺北市 中正區中山南路21-1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-21",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$800–1,000",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2129859830836416512": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "向費雪迪斯考致敬｜詩的彼方，歌的所在",
+          "venue": "國家音樂廳",
+          "address": "臺北市 中正區中山南路21-1號，信義路側",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-07",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$1,200–4,800",
+          "saleAt": "2026-12-24T14:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133028159650979841": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "果陀劇場《ART》機智人性喜劇",
+          "venue": "臺北表演藝術中心 大劇院",
+          "address": "臺北市 士林區劍潭路1號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-12",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "14:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$800–3,500",
+          "saleAt": "2026-12-24T10:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133035587768786945": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "國立臺灣藝術大學舞蹈學系112級進修學士班畢業製作《共振》",
+          "venue": "臺藝表演廳",
+          "address": "新北市 板橋區大觀路一段59號",
+          "region": "新北市",
+          "sessions": [
+            {
+              "date": "2027-03-19",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "19:30"
+            }
+          ],
+          "price": "NT$600–2,000",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133042702819745792": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─演員演出場",
+          "venue": "D.D.Box 劇場（Date Day Box）",
+          "address": "臺北市 士林區承德路五段55號（兒童新樂園裡面）",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-20",
+              "time": "09:30"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "11:00"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-02-20",
+              "time": "17:00"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "09:30"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "11:00"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-02-21",
+              "time": "17:00"
+            },
+            {
+              "date": "2027-02-27",
+              "time": "09:30"
+            },
+            {
+              "date": "2027-02-27",
+              "time": "11:00"
+            },
+            {
+              "date": "2027-02-27",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-02-27",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-02-27",
+              "time": "17:00"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "09:30"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "11:00"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-02-28",
+              "time": "17:00"
+            },
+            {
+              "date": "2027-03-01",
+              "time": "09:30"
+            },
+            {
+              "date": "2027-03-01",
+              "time": "11:00"
+            },
+            {
+              "date": "2027-03-01",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-03-01",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-03-01",
+              "time": "17:00"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "09:30"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "11:00"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-03-13",
+              "time": "17:00"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "09:30"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "11:00"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "13:00"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "15:00"
+            },
+            {
+              "date": "2027-03-14",
+              "time": "17:00"
+            }
+          ],
+          "price": "NT$400–600",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "excluded",
+              "OTHER_PERFORMANCE_FORMAT"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133388220431294465": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─動畫體驗場",
+          "venue": "D.D.Box 劇場（Date Day Box）",
+          "address": "臺北市 士林區承德路五段55號（兒童新樂園裡面）",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-02-24",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-02-24",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-02-24",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-02-24",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-02-24",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-02-25",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-02-25",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-02-25",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-02-25",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-02-25",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-02-26",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-02-26",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-02-26",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-02-26",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-02-26",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-03",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-03",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-03",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-03",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-03",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-04",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-04",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-04",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-04",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-04",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-05",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-05",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-05",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-05",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-05",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-10",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-10",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-10",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-10",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-10",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-11",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-11",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-11",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-11",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-11",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-12",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-12",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-12",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-12",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-12",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-17",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-17",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-17",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-17",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-17",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "16:10"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "13:30"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "14:10"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "14:50"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "15:30"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "16:10"
+            }
+          ],
+          "price": "NT$150",
+          "saleAt": "2027-01-04T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "excluded",
+              "OTHER_PERFORMANCE_FORMAT"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133461426070020096": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】臺北木偶劇團 《彭公案–大破龍虎山》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-13",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133463067681988609": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【親子布袋戲】戲偶子劇團《把戲》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-27",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "excluded",
+              "OTHER_PERFORMANCE_FORMAT"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133472198595813376": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】逸蘭軒掌中劇團《白菊花偷國寶》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-04-24",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133472648899256320": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】上西園掌中劇團《古城會》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133489487833595905": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【親子布袋戲】山宛然劇團《愛放屁的山狗大》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-05-22",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133491718626582529": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】承西園掌中劇團《木盒劍》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-06-05",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133768060501721088": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "走進宮崎駿音樂世界",
+          "venue": "南投縣政府文化局演藝廳",
+          "address": "南投縣 南投市建國路135號",
+          "region": "南投縣",
+          "sessions": [
+            {
+              "date": "2027-02-14",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$200",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133843459676012544": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【親子布袋戲】小西園第四代掌中劇團《我不是壞小孩》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-06-19",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133844962061291521": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】雲林五洲小桃源掌中劇團《仙劍琉璃》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-07-03",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133845722923020289": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【親子布袋戲】陳錫煌傳統掌中劇團《豬八戒欲娶某??》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-07-10",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133846302391902209": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】西田社傳統劇場《金簫客前傳知音情仇》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-07-24",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133847175822987265": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】真雲林閣掌中劇團《花開有時盡》傳統版",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-07",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133850237970259969": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】雷音劇坊《掠賊賠千金》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-08-21",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133851023659868161": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【親子布袋戲】戲偶子劇團《以帝國之名--福爾摩沙植物發現啟航》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-09-04",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133851560409235456": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】不貳偶劇《斬鄭恩》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-09-18",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133852085639675905": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】昇平五洲園《穆桂英之降龍木》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-10-02",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133852534853828608": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】五洲勝義閣掌中劇團《濟公傳之錯點魁星》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-10-16",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133853077904228353": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】天宏園掌中劇團《執法斬親（下）》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-10-30",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2133853548291969025": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "【掌中戲】春秋閣掌中劇團《施公洞庭之決戰毒龍索》",
+          "venue": "大稻埕戲苑曲藝場",
+          "address": "臺北市 大同區迪化街一段21號8樓",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-11-27",
+              "time": "14:00"
+            }
+          ],
+          "price": "NT$100",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "pending",
+              "INSUFFICIENT_CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2135269286479544321": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "2027「聽見屏東的聲音Ⅲ」音樂會",
+          "venue": "屏東演藝廳音樂廳",
+          "address": "屏東縣 屏東市民生路4-17號",
+          "region": "屏東縣",
+          "sessions": [
+            {
+              "date": "2027-03-21",
+              "time": "15:00"
+            }
+          ],
+          "price": "NT$300–500",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "included",
+              "CONCERT_EVIDENCE"
+            ],
+            "comedy": [
+              "pending",
+              "INSUFFICIENT_STANDUP_EVIDENCE"
+            ]
+          },
+          "cancelled": false
+        }
+      },
+      "https://www.opentix.life/event/2135563314323103745": {
+        "readAt": "2026-12-25",
+        "facts": {
+          "title": "《那個女人是誰？》原創音樂劇",
+          "venue": "國立臺灣藝術教育館南海劇場",
+          "address": "臺北市 中正區南海路47號",
+          "region": "臺北市",
+          "sessions": [
+            {
+              "date": "2027-03-19",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "19:30"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "14:30"
+            }
+          ],
+          "price": "NT$500–1,500",
+          "saleAt": "2026-12-24T12:00:00+08:00",
+          "decisions": {
+            "concerts": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ],
+            "comedy": [
+              "excluded",
+              "COURSE_OR_MUSICAL"
+            ]
+          },
+          "cancelled": false
+        }
       }
     },
     "pendingPages": 0,
-    "listed": 689,
+    "listed": 711,
     "dailyBudget": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "attempted": [
-        "https://www.opentix.life/event/2121238989653049345",
-        "https://www.opentix.life/event/2122623174025080833",
-        "https://www.opentix.life/event/2128428174397390848",
-        "https://www.opentix.life/event/2130221039289917441",
-        "https://www.opentix.life/event/2132402190702043137",
-        "https://www.opentix.life/event/2132747265509875713",
-        "https://www.opentix.life/event/2133391811708891137",
-        "https://www.opentix.life/event/2133437060363190273",
-        "https://www.opentix.life/event/2135185021995790337"
+        "https://www.opentix.life/event/2110205973949997056",
+        "https://www.opentix.life/event/2122159624194289665",
+        "https://www.opentix.life/event/2129209631979446272",
+        "https://www.opentix.life/event/2129859830836416512",
+        "https://www.opentix.life/event/2133028159650979841",
+        "https://www.opentix.life/event/2133035587768786945",
+        "https://www.opentix.life/event/2133042702819745792",
+        "https://www.opentix.life/event/2133388220431294465",
+        "https://www.opentix.life/event/2133461426070020096",
+        "https://www.opentix.life/event/2133463067681988609",
+        "https://www.opentix.life/event/2133472198595813376",
+        "https://www.opentix.life/event/2133472648899256320",
+        "https://www.opentix.life/event/2133489487833595905",
+        "https://www.opentix.life/event/2133491718626582529",
+        "https://www.opentix.life/event/2133768060501721088",
+        "https://www.opentix.life/event/2133843459676012544",
+        "https://www.opentix.life/event/2133844962061291521",
+        "https://www.opentix.life/event/2133845722923020289",
+        "https://www.opentix.life/event/2133846302391902209",
+        "https://www.opentix.life/event/2133847175822987265",
+        "https://www.opentix.life/event/2133850237970259969",
+        "https://www.opentix.life/event/2133851023659868161",
+        "https://www.opentix.life/event/2133851560409235456",
+        "https://www.opentix.life/event/2133852085639675905",
+        "https://www.opentix.life/event/2133852534853828608",
+        "https://www.opentix.life/event/2133853077904228353",
+        "https://www.opentix.life/event/2133853548291969025",
+        "https://www.opentix.life/event/2135269286479544321",
+        "https://www.opentix.life/event/2135563314323103745"
       ],
       "reserved": 0
     },
-    "dailyBudgetUsed": 9,
+    "dailyBudgetUsed": 29,
     "dailyLimit": 100,
     "dailyRefreshAttempts": 0,
     "pendingUrls": [],
-    "sitemapReadAt": "2026-12-24",
+    "sitemapReadAt": "2026-12-25",
     "discoveryOrder": "new discoveries interleaved with FIFO backlog; no publication order",
     "deferredDetails": {}
   }

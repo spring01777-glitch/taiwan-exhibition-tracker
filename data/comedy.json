@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "timezone": "Asia/Taipei",
-  "updatedAt": "2026-12-24T04:42:19+08:00",
+  "updatedAt": "2026-12-25T04:42:17+08:00",
   "events": [
     {
       "id": "manual-lan-1008",
@@ -3180,7 +3180,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "52ca097d540e73a137c7",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3228,7 +3228,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "dd215d70f82db1b31827",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3276,7 +3276,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "7af6544edcc894966e1e",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3324,7 +3324,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2cd4108a1ee80db57a01",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3852,7 +3852,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "ea845922270c1b7bee95",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3900,7 +3900,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "1c38d5bb5b6fe4ad18a5",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3948,7 +3948,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2fc67a544c759fe7eca0",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3996,7 +3996,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "d8b84e6e306d6c327d35",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4727,7 +4727,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "36b9c8bc0d1dc988d106",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4823,7 +4823,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "983d3cb6af624fc97004",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4919,7 +4919,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "5404e227d03795f9d665",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4967,12 +4967,396 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "0e11013b067974c45ef4",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "comedyclub",
           "sourceUid": "https://comedyclub.kktix.cc/events/ichibanvol9",
           "id": "0e11013b067974c45ef4"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/get20270314",
+      "title": "【03/14 桃園場】佳諭單口喜劇專場《Get 婚》婚禮續攤加演場",
+      "performers": null,
+      "region": "桃園市",
+      "venue": "米倉劇場",
+      "address": "桃園市桃園區新生路169號",
+      "sessions": [
+        {
+          "date": "2027-03-14",
+          "time": "15:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/get20270314",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-03-14",
+              "time": "15:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "桃園市的單口喜劇，演出地點為米倉劇場。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/get20270314",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "fb4a08e4a056716e7bb9",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/get20270314",
+          "id": "fb4a08e4a056716e7bb9"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/get20270313",
+      "title": "【03/13 新竹場】佳諭單口喜劇專場《Get 婚》婚禮續攤加演場",
+      "performers": null,
+      "region": "新竹市",
+      "venue": "SOGO巨城店4F演藝廳A廳",
+      "address": "新竹市東區中央路239號 4樓",
+      "sessions": [
+        {
+          "date": "2027-03-13",
+          "time": "19:30"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/get20270313",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-03-13",
+              "time": "19:30"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "新竹市的單口喜劇，演出地點為SOGO巨城店4F演藝廳A廳。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/get20270313",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "046d9d75803b27580617",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/get20270313",
+          "id": "046d9d75803b27580617"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/get20270312",
+      "title": "【03/12 宜蘭場】佳諭單口喜劇專場《Get 婚》婚禮續攤加演場",
+      "performers": null,
+      "region": "宜蘭縣",
+      "venue": "煙波花時間 宜蘭傳藝 3樓讀冊間",
+      "address": "宜蘭縣五結鄉五濱路二段201號",
+      "sessions": [
+        {
+          "date": "2027-03-12",
+          "time": "19:30"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/get20270312",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-03-12",
+              "time": "19:30"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "宜蘭縣的單口喜劇，演出地點為煙波花時間 宜蘭傳藝 3樓讀冊間。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/get20270312",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "63770947216f0f665153",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/get20270312",
+          "id": "63770947216f0f665153"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/get20270306",
+      "title": "【03/06 台中場】佳諭單口喜劇專場《Get 婚》婚禮續攤加演場",
+      "performers": null,
+      "region": "臺中市",
+      "venue": "群島藝術園區 大劇院",
+      "address": "台中市西屯區西安街277巷2號",
+      "sessions": [
+        {
+          "date": "2027-03-06",
+          "time": "20:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/get20270306",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-03-06",
+              "time": "20:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺中市的單口喜劇，演出地點為群島藝術園區 大劇院。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/get20270306",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "fd3b94474c119f63c39f",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/get20270306",
+          "id": "fd3b94474c119f63c39f"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/get20270227",
+      "title": "【02/27 台北】佳諭單口喜劇專場《Get 婚》婚禮續攤加演場",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "COMEDY PLUS 卡米地+",
+      "address": "台北市復興北路480號B1",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "20:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/get20270227",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-02-27",
+              "time": "20:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為COMEDY PLUS 卡米地+。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/get20270227",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "8b717a119f0c80397746",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/get20270227",
+          "id": "8b717a119f0c80397746"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/get20270226",
+      "title": "【02/26 台北】佳諭單口喜劇專場《Get 婚》婚禮續攤加演場",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "COMEDY PLUS 卡米地+",
+      "address": "台北市復興北路480號B1",
+      "sessions": [
+        {
+          "date": "2027-02-26",
+          "time": "20:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/get20270226",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-02-26",
+              "time": "20:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為COMEDY PLUS 卡米地+。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/get20270226",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "385dec238ba03d7e64bb",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/get20270226",
+          "id": "385dec238ba03d7e64bb"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/livecomedychampionnight0109",
+      "title": "【1/9】週末夜喜劇秀",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "Comedy Plus 卡米地＋",
+      "address": "北市中山區復興北路480號",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "time": "20:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/livecomedychampionnight0109",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-01-09",
+              "time": "20:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為Comedy Plus 卡米地＋。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/livecomedychampionnight0109",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "5c4ee90fc63c447c6a70",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/livecomedychampionnight0109",
+          "id": "5c4ee90fc63c447c6a70"
+        }
+      ]
+    },
+    {
+      "sourceUid": "https://comedyclub.kktix.cc/events/livecomedychampionnight0108",
+      "title": "【1/8】週末夜喜劇秀",
+      "performers": null,
+      "region": "臺北市",
+      "venue": "Comedy Plus 卡米地＋",
+      "address": "北市中山區復興北路480號",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "time": "20:00"
+        }
+      ],
+      "price": null,
+      "saleAt": null,
+      "saleNote": "一般開賣時間未提供，請見官方。",
+      "ticketStatus": "非即時票況",
+      "ticketUrl": null,
+      "ticketVerifiedAt": null,
+      "tickets": [
+        {
+          "platform": "KKTIX",
+          "url": "https://comedyclub.kktix.cc/events/livecomedychampionnight0108",
+          "checkedAt": "2026-12-25",
+          "sessions": [
+            {
+              "date": "2027-01-08",
+              "time": "20:00"
+            }
+          ]
+        }
+      ],
+      "status": "scheduled",
+      "summary": "臺北市的單口喜劇，演出地點為Comedy Plus 卡米地＋。",
+      "sourceUrl": "https://comedyclub.kktix.cc/events/livecomedychampionnight0108",
+      "verificationMethod": "daily-crawl",
+      "revisions": [],
+      "source": "comedyclub",
+      "id": "1a69c6e829b5e6e1150a",
+      "verifiedAt": "2026-12-25",
+      "sourceRefs": [
+        {
+          "source": "comedyclub",
+          "sourceUid": "https://comedyclub.kktix.cc/events/livecomedychampionnight0108",
+          "id": "1a69c6e829b5e6e1150a"
         }
       ]
     },
@@ -5095,7 +5479,7 @@
       "revisions": [],
       "source": "opentix",
       "id": "c2abb43176e115bcb5d3",
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-25",
       "sourceRefs": [
         {
           "source": "opentix",
@@ -5739,8 +6123,8 @@
     {
       "name": "文化部・綜藝（僅明確單口／脫口秀）",
       "url": "https://data.gov.tw/dataset/6009",
-      "checkedAt": "2026-12-24T04:42:19+08:00",
-      "lastSuccess": "2026-12-24T04:42:19+08:00",
+      "checkedAt": "2026-12-25T04:42:17+08:00",
+      "lastSuccess": "2026-12-25T04:42:17+08:00",
       "id": "moc",
       "status": "ok",
       "message": "授權 JSON 解析完成；納入 0 個活動／場館，待分類 1 筆；不是全平台完整涵蓋。",
@@ -5862,30 +6246,30 @@
       "id": "comedyclub",
       "name": "卡米地官方主辦目錄",
       "url": "https://comedyclub.kktix.cc/",
-      "checkedAt": "2026-12-24T04:41:50+08:00",
+      "checkedAt": "2026-12-25T04:41:24+08:00",
       "mode": "daily-crawl",
       "discovered": 100,
-      "included": 12,
-      "excluded": 37,
-      "pending": 51,
+      "included": 20,
+      "excluded": 31,
+      "pending": 49,
       "failed": 0,
       "reasons": {
-        "INSUFFICIENT_STANDUP_EVIDENCE": 51,
+        "INSUFFICIENT_STANDUP_EVIDENCE": 49,
+        "MULTIFIELD_STANDUP_EVIDENCE": 20,
         "OTHER_PERFORMANCE_FORMAT": 9,
-        "MULTIFIELD_STANDUP_EVIDENCE": 12,
-        "MULTI_DAY_PARENT_LISTING": 11,
-        "PAST_EVENT": 17
+        "MULTI_DAY_PARENT_LISTING": 10,
+        "PAST_EVENT": 12
       },
       "coverageComplete": false,
       "scope": "卡米地 KKTIX 主辦公開 events.json（最新100筆）；僅收明確單口／脫口秀，其餘待分類",
       "pagesVisited": 1,
       "expectedPages": null,
-      "reviewedAt": "2026-12-24",
+      "reviewedAt": "2026-12-25",
       "status": "ok",
-      "lastSuccess": "2026-12-24T04:41:50+08:00",
-      "lastSuccessfulIncluded": 12,
-      "message": "每日公開資料自動更新完成；納入 12 筆，待分類 51 筆；不代表完整目錄。",
-      "retainedEventCount": 77,
+      "lastSuccess": "2026-12-25T04:41:24+08:00",
+      "lastSuccessfulIncluded": 20,
+      "message": "每日公開資料自動更新完成；納入 20 筆，待分類 49 筆；不代表完整目錄。",
+      "retainedEventCount": 85,
       "verifiedScopes": [
         {
           "kind": "comedy",
@@ -5950,7 +6334,7 @@
       "id": "satire",
       "name": "薩泰爾官方主辦目錄",
       "url": "https://strnetwork.kktix.cc/",
-      "checkedAt": "2026-12-24T04:41:50+08:00",
+      "checkedAt": "2026-12-25T04:41:24+08:00",
       "mode": "daily-crawl",
       "discovered": 74,
       "included": 0,
@@ -5967,11 +6351,11 @@
       "pagesVisited": 1,
       "expectedPages": null,
       "status": "ok",
-      "lastSuccess": "2026-12-24T04:41:50+08:00",
+      "lastSuccess": "2026-12-25T04:41:24+08:00",
       "lastSuccessfulIncluded": 0,
       "message": "每日公開資料自動更新完成；納入 0 筆，待分類 4 筆；不代表完整目錄。",
       "retainedEventCount": 1,
-      "reviewedAt": "2026-12-24",
+      "reviewedAt": "2026-12-25",
       "verifiedScopes": [],
       "catalogTotal": null,
       "unreviewedCatalogItems": null,
@@ -6067,37 +6451,37 @@
       "id": "opentix",
       "name": "OPENTIX",
       "url": "https://www.opentix.life/",
-      "checkedAt": "2026-12-24T04:41:50+08:00",
+      "checkedAt": "2026-12-25T04:41:24+08:00",
       "mode": "daily-crawl",
-      "discovered": 639,
+      "discovered": 661,
       "included": 1,
-      "excluded": 85,
-      "pending": 553,
+      "excluded": 88,
+      "pending": 572,
       "failed": 0,
       "reasons": {
-        "INSUFFICIENT_STANDUP_EVIDENCE": 553,
-        "COURSE_OR_MUSICAL": 61,
-        "OTHER_PERFORMANCE_FORMAT": 19,
+        "INSUFFICIENT_STANDUP_EVIDENCE": 572,
+        "COURSE_OR_MUSICAL": 62,
+        "OTHER_PERFORMANCE_FORMAT": 21,
         "NO_STRUCTURED_EVENT": 5,
         "MULTIFIELD_STANDUP_EVIDENCE": 1
       },
       "coverageComplete": false,
       "scope": "OPENTIX 公開 sitemap 及活動頁 schema.org 場次；新增URL與未完成佇列優先；每日最多100次新活動頁嘗試，已讀URL不重抓；後續改期或取消不主動更新，不代表即時完整目錄",
-      "pagesVisited": 10,
+      "pagesVisited": 30,
       "expectedPages": null,
       "pendingPages": 0,
       "status": "ok",
-      "lastSuccess": "2026-12-24T04:41:50+08:00",
+      "lastSuccess": "2026-12-25T04:41:24+08:00",
       "lastSuccessfulIncluded": 1,
-      "message": "增量進度：當日活動頁額度 9/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
+      "message": "增量進度：當日活動頁額度 29/100，待讀 0 頁；沿用已讀資料，不代表即時完整目錄。",
       "retainedEventCount": 1,
-      "listedPages": 689,
-      "reviewedAt": "2026-12-24",
-      "dailyBudgetUsed": 9,
+      "listedPages": 711,
+      "reviewedAt": "2026-12-25",
+      "dailyBudgetUsed": 29,
       "dailyLimit": 100,
       "dailyRefreshAttempts": 0,
-      "sitemapReadAt": "2026-12-24",
-      "budgetDate": "2026-12-24",
+      "sitemapReadAt": "2026-12-25",
+      "budgetDate": "2026-12-25",
       "dailyReserved": 0,
       "deferredDetailCount": 0,
       "verifiedScopes": [],
