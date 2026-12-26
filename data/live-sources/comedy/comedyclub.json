@@ -2335,7 +2335,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "52ca097d540e73a137c7",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -2383,7 +2383,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "dd215d70f82db1b31827",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3007,7 +3007,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "ea845922270c1b7bee95",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3055,7 +3055,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "1c38d5bb5b6fe4ad18a5",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3103,7 +3103,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "2fc67a544c759fe7eca0",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3151,7 +3151,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "d8b84e6e306d6c327d35",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3882,7 +3882,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "36b9c8bc0d1dc988d106",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -3978,7 +3978,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "983d3cb6af624fc97004",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4074,7 +4074,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "5404e227d03795f9d665",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4122,7 +4122,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "0e11013b067974c45ef4",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4170,7 +4170,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "fb4a08e4a056716e7bb9",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4218,7 +4218,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "046d9d75803b27580617",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4266,7 +4266,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "63770947216f0f665153",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4314,7 +4314,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "fd3b94474c119f63c39f",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4362,7 +4362,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "8b717a119f0c80397746",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4410,7 +4410,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "385dec238ba03d7e64bb",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4458,7 +4458,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "5c4ee90fc63c447c6a70",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4506,7 +4506,7 @@
       "revisions": [],
       "source": "comedyclub",
       "id": "1a69c6e829b5e6e1150a",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "sourceRefs": [
         {
           "source": "comedyclub",
@@ -4520,29 +4520,29 @@
     "id": "comedyclub",
     "name": "卡米地官方主辦目錄",
     "url": "https://comedyclub.kktix.cc/",
-    "checkedAt": "2026-12-25T04:41:24+08:00",
+    "checkedAt": "2026-12-27T04:41:21+08:00",
     "mode": "daily-crawl",
     "discovered": 100,
-    "included": 20,
-    "excluded": 31,
-    "pending": 49,
+    "included": 18,
+    "excluded": 38,
+    "pending": 44,
     "failed": 0,
     "reasons": {
-      "INSUFFICIENT_STANDUP_EVIDENCE": 49,
-      "MULTIFIELD_STANDUP_EVIDENCE": 20,
-      "OTHER_PERFORMANCE_FORMAT": 9,
+      "INSUFFICIENT_STANDUP_EVIDENCE": 44,
+      "MULTIFIELD_STANDUP_EVIDENCE": 18,
+      "OTHER_PERFORMANCE_FORMAT": 10,
       "MULTI_DAY_PARENT_LISTING": 10,
-      "PAST_EVENT": 12
+      "PAST_EVENT": 18
     },
     "coverageComplete": false,
     "scope": "卡米地 KKTIX 主辦公開 events.json（最新100筆）；僅收明確單口／脫口秀，其餘待分類",
     "pagesVisited": 1,
     "expectedPages": null,
-    "reviewedAt": "2026-12-25",
+    "reviewedAt": "2026-12-27",
     "status": "ok",
-    "lastSuccess": "2026-12-25T04:41:24+08:00",
-    "lastSuccessfulIncluded": 20,
-    "message": "每日公開資料自動更新完成；納入 20 筆，待分類 49 筆；不代表完整目錄。",
+    "lastSuccess": "2026-12-27T04:41:21+08:00",
+    "lastSuccessfulIncluded": 18,
+    "message": "每日公開資料自動更新完成；納入 18 筆，待分類 44 筆；不代表完整目錄。",
     "retainedEventCount": 85
   },
   "records": [
